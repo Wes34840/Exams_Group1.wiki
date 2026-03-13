@@ -8,7 +8,7 @@ These are the requirements:
   > * Follows the project’s [Code Conventions](https://github.com/Wes34840/Exams_Group1/wiki/Code-Conventions) and [Art Conventions](https://github.com/Wes34840/Exams_Group1/wiki/Art-Conventions)
 
 * Documentation has been written, which includes:  
-  > * A section for the feature in the [Technical design document](https://github.com/Wes34840/Exams_Group1/wiki/Technisch-Ontwerp)
+  > * A section for the feature in the [Technical design document](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design)
   > * How the feature works/is used
   > * Sketches (Art only)
   > * Thumbnails (Art only)

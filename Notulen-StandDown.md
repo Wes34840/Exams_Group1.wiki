@@ -1,0 +1,1 @@
+Hier laat iedereen per dag zien wat er die dag is gemaakt, soms met een screenshot als bewijs of verduidelijking. Ook geven we aan wanneer iets die dag niet is gelukt.

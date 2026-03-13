@@ -10,9 +10,9 @@
 
 - [Definition of Done](https://github.com/Wes34840/Exams_Group1/wiki/Definition-of-Done)
 
-- [Functioneel Ontwerp](https://github.com/Wes34840/Exams_Group1/wiki/Functioneel-Ontwerp)
+- [Functional Design](https://github.com/Wes34840/Exams_Group1/wiki/Functional-Design)
 
-- [Technisch Ontwerp](https://github.com/Wes34840/Exams_Group1/wiki/Technisch-Ontwerp)
+- [Technical Design](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design)
 
 - [Gitflow](https://github.com/Wes34840/Exams_Group1/wiki/Gitflow)
 

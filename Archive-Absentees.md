@@ -1,1 +1,1 @@
-## In this document, we keep track of who was absent at what date, and why they were absent
+In this document, we keep track of who was absent at what date, and why they were absent

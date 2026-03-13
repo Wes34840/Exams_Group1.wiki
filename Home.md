@@ -20,16 +20,16 @@
 
 - [Testfootage](https://github.com/Wes34840/Exams_Group1/wiki/Testfootage)
 
-### Notes
-- [Notulen Sprints](https://github.com/Wes34840/Exams_Group1/wiki/Notulen)
+### Archive 
+- [Archive Sprints](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Sprints)
 
-- [Notulen Afwezigheid Meldingen](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-Afwezigheid-Meldingen)
+- [Archive Absentees](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Absentees)
 
-- [Notulen Meetings](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-Meetings)
+- [Archive Meetings](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings)
 
-- [Notulen StandUp](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandUp)
+- [Archive StandUp](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
 
-- [Notulen StandDown](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandDown)
+- [Archive StandDown](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
 
 
 # Who Did What?

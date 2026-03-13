@@ -20,7 +20,7 @@
 
 - [Testfootage](https://github.com/Wes34840/Exams_Group1/wiki/Testfootage)
 
-### Notulen
+### Notes
 - [Notulen Sprints](https://github.com/Wes34840/Exams_Group1/wiki/Notulen)
 
 - [Notulen Afwezigheid Meldingen](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-Afwezigheid-Meldingen)

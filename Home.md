@@ -36,7 +36,7 @@
 
 
 # Who Did What?
-## Devolopers
+## Developers
 ### Wessel
 ### Isaac
 ### Dylan

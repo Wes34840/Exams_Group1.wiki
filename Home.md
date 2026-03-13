@@ -1,8 +1,5 @@
 # Exams_Group1
 
-
-# Geproduceerde Game Onderdelen
-
 ## Wiki
 
 [Agile Planning](https://github.com/Wes34840/Exams_Group1/wiki/Agile-Planning)

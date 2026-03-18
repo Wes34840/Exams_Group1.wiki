@@ -81,10 +81,6 @@ Fixed missing categories, and spelling mistakes
 
 - Each MR starts with a link to the Trello card.  
 - Trello card tracks progress of user stories/tasks.  
-- MR description must include:  
-  1. What you did  
-  2. How to test  
-  3. Link to Trello task
 
 ---
 

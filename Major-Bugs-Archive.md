@@ -1,6 +1,6 @@
 This is where we keep track of major bugs we experienced and how we can fix them
 
-## Android build does not open on Android 14 because of Storage Permission
+## Application does not open on Android 14 because of Storage Permission
 This bug caused the application to not run on devices and display the message: 
 > Permission Required <br>
 > You must approve this permission in app settings: <br>
@@ -13,7 +13,7 @@ This was fixed by adding a file to override the build settings called ManifestRe
 
 This essentially forced the android device to configure the storage permissions when installed and fixed the pop-up
 
-## Android application crashes on startup on Android 14
+## Application crashes on startup on Android 14
 This bug was caused because of an issue with gradle, this was fixed by going into the Unreal Engine 5.5 directory and navigating to:
 > UE_5.5/Engine/Build/Android/Java/gradle/app/gradle.build <br>
 

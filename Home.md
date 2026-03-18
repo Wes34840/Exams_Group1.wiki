@@ -20,7 +20,7 @@
 
 - [Testfootage](https://github.com/Wes34840/Exams_Group1/wiki/Testfootage)
 
-### Archive 
+### Archives
 - [Archive Sprints](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Sprints)
 
 - [Archive Absentees](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Absentees)

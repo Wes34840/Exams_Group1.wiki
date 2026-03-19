@@ -20,6 +20,29 @@
 6. Check: win/verlies
 7. Herhaal tot de vijand verslagen is
 
+**Concept Idee – Story van de game**
+
+De wereld van onze game is een digitale ruimte die oorspronkelijk is gemaakt om menselijke herinneringen te bewaren en te beschermen. Deze plek functioneert als een soort archief van emoties, relaties en persoonlijke ervaringen.
+
+In de echte wereld hebben robots echter de controle overgenomen. Ze proberen niet alleen de fysieke wereld te domineren, maar ook de digitale. Daarom dringen ze deze herinneringswereld binnen om herinneringen te stelen en te gebruiken voor hun eigen doeleinden.
+
+Door deze invasie raakt de digitale wereld instabiel:
+
+* Omgevingen beginnen te glitch-en
+* Herinneringen vervormen
+* En veranderen in monsters
+
+De spelers zijn een groep mensen (vrienden/familie) die deze wereld binnengaan om verloren herinneringen terug te halen.
+Tijdens hun reis ontdekken ze dat de monsters niet zomaar vijanden zijn, maar vervormde herinneringen die zijn aangetast door de robots.
+
+Het doel van de spelers is:
+
+* Belangrijke herinneringen terugvinden
+* De invloed van de robots stoppen
+* En beslissen wat ze willen redden of loslaten
+
+De game combineert een emotioneel verhaal over menselijke connectie met een mysterieuze en vervreemdende digitale wereld.
+
 Concept Art (Place holder moodbord):
 
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/ff698219-84f4-4f86-8524-44035794ce37" />

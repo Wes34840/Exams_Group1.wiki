@@ -56,6 +56,7 @@ Concept Art (Place holder moodbord):
 **Environment & Art Style**
 
 We hebben er voor gekozen om de environment een soort futuristische en "digitale" versie te maken van een Tokyo geinspireerde stad. Hierbij kan je ook de corruption zien die de robots met hun meebrengen terwijl ze de wereld binnen vallen.
+Het doel is om ouders het gevoel van nostalgie te geven en de kinderen in te laten leven in dat gevoel van nostalgie, alsof het een soort tijdmachine is terug naar hun eigen jeugd. 
 
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/c742e35f-29ab-4d8b-8705-74c75c2481ba" />
 

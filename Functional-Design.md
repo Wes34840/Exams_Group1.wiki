@@ -37,12 +37,12 @@ Concept Art (Place holder moodbord):
 
 <img width="569" height="414" alt="image" src="https://github.com/user-attachments/assets/e7ca3ce9-526b-4124-a06a-feb575d9d36a" />
 
-<img width="3840" height="2160" alt="Mechas_y2k" src="https://github.com/user-attachments/assets/4541368c-333e-4c22-8611-3b8df60e8f97" />
+<img height="720" alt="Mechas_y2k" src="https://github.com/user-attachments/assets/4541368c-333e-4c22-8611-3b8df60e8f97" />
 
 
 <img width="275" height="464" alt="image" src="https://github.com/user-attachments/assets/fe82dcf7-0626-4c61-9441-cb5452bac723" />
 
-<img width="3840" height="2160" alt="enemies2_y2k" src="https://github.com/user-attachments/assets/b18c226e-48e1-4108-a6bc-bc8d5573c27e" />
+<img width="720" height="2160" alt="enemies2_y2k" src="https://github.com/user-attachments/assets/b18c226e-48e1-4108-a6bc-bc8d5573c27e" />
 
 
 ## 3. Gameplay Mechanics [↑](https://github.com/Wes34840/Exams_Group1/wiki/Functional-Design)

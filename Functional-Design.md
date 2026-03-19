@@ -85,7 +85,7 @@ Voor de enemies hebben we er voor gekozen om deze wat minder kleur te geven dan 
 
 De combat verloopt in beurten waarbij spelers strategisch abilities kiezen die mana kosten of een basic attack gebruiken om mana op te bouwen. Na de spelerfase voert de enemy aanvallen uit, waarbij de getroffen speler via quick time events kan reageren om schade te verminderen of volledig te ontwijken. Acties van spelers laden een ultimate ability op, wat zorgt voor een extra strategisch element binnen elke beurt.
 
-<img width="2110" height="1289" alt="image" src="https://github.com/user-attachments/assets/f7df9ca3-0e9d-4665-b749-faff7b7d5fb1" />
+<img height="600" alt="image" src="https://github.com/user-attachments/assets/f7df9ca3-0e9d-4665-b749-faff7b7d5fb1" />
 
 ### 3.2 player Abilities
 

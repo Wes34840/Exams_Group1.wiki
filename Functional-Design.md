@@ -54,6 +54,8 @@ Concept Art (Place holder moodbord):
 
 **Environment & Art Style**
 
+We hebben er voor gekozen om de environment een soort futuristische en "digitale" versie te maken van een Tokyo geinspireerde stad. Hierbij kan je ook de corruption zien die de robots met hun meebrengen terwijl ze de wereld binnen vallen.
+
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/c742e35f-29ab-4d8b-8705-74c75c2481ba" />
 
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/32e0d116-c27f-495e-9995-9d61ac77a32e" />

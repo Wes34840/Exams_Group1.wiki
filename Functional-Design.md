@@ -40,3 +40,21 @@ Concept Art (Place holder moodbord):
 <img width="275" height="464" alt="image" src="https://github.com/user-attachments/assets/fe82dcf7-0626-4c61-9441-cb5452bac723" />
 
 ## 3. Gameplay Mechanics [↑](https://github.com/Wes34840/Exams_Group1/wiki/Functional-Design)
+
+### 3.1 Turn Based Combat
+
+De combat verloopt in beurten waarbij spelers strategisch abilities kiezen die mana kosten of een basic attack gebruiken om mana op te bouwen. Na de spelerfase voert de enemy aanvallen uit, waarbij de getroffen speler via quick time events kan reageren om schade te verminderen of volledig te ontwijken. Acties van spelers laden een ultimate ability op, wat zorgt voor een extra strategisch element binnen elke beurt.
+
+<img width="636" height="367" alt="image" src="https://github.com/user-attachments/assets/045d6b1e-1228-4d05-ba37-08bb79611829" />
+
+### 3.2 player Abilities
+
+De speler gebruikt een overzichtelijke interface met vier abilities die mana kosten, een basic attack om mana op te bouwen en een ultimate ability die oplaadt door acties (zoals aanvallen of dodgen). De mana bar bovenin toont de beschikbare resources die nodig zijn om abilities te gebruiken.
+
+<img width="546" height="405" alt="image" src="https://github.com/user-attachments/assets/64706147-6d37-4aa8-ae16-bf24b1637762" />
+
+### 3.3 Quick Time Events
+
+Wanneer een enemy aanvalt, krijgt de getroffen speler één of meerdere quick time events op zijn scherm. Door deze inputs correct en op het juiste moment uit te voeren, kan de speler aanvallen dodgen of parrien en zo schade te vermijden of de enemy terug aanvallen. Bij sterkere aanvallen moeten spelers meerdere QTE’s achter elkaar succesvol uitvoeren, wat zorgt voor extra spanning en een hogere skill requirement tijdens combat.
+
+<img width="383" height="339" alt="image" src="https://github.com/user-attachments/assets/cb514c84-6ea2-4ecb-bc89-2bd0308f9e2d" />

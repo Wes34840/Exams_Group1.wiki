@@ -61,15 +61,23 @@ We hebben er voor gekozen om de environment een soort futuristische en "digitale
 
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/32e0d116-c27f-495e-9995-9d61ac77a32e" />
 
+
+**Character Concepts**
+
+Voor de 2 playable characters die we hebben gemaakt hebben we ervoor gekozen om deze visueel distinct van elkaar te maken (de kat is wat meer gericht naar de vrouwelijke doelgroep door schattig te zijn, en het konijn heeft iets meer cool-factor zodat de mannelijke doelgroep die eerder wilt spelen), zodat de players die de game spelen een keuze kunnen maken gebaseert op hun voorkeuren. Verder hebben we hun eigen kleur gegeven, zodat ze goed opvallen. 
+
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/c6a5976e-8372-4cec-8cb8-d6e71880c870" />
+
+
 **Enemy & Boss ideas**
 
 Voor de enemies hebben we er voor gekozen om deze wat minder kleur te geven dan de main characters, zodat ze een goed contrast hebben met de characters. Verder zijn ze bedoeld om er gevaarlijk en scherp eruit te zien, zodat de player(s) weet dat dat definitief de enemy is.
 
-<img width="569" height="414" alt="image" src="https://github.com/user-attachments/assets/e7ca3ce9-526b-4124-a06a-feb575d9d36a" />
+<img height="350" alt="image" src="https://github.com/user-attachments/assets/e7ca3ce9-526b-4124-a06a-feb575d9d36a" />
 
-<img height="400" alt="Mechas_y2k" src="https://github.com/user-attachments/assets/4541368c-333e-4c22-8611-3b8df60e8f97" />
+<img height="350" alt="Mechas_y2k" src="https://github.com/user-attachments/assets/4541368c-333e-4c22-8611-3b8df60e8f97" />
 
-<img height="400" alt="enemies2_y2k" src="https://github.com/user-attachments/assets/b18c226e-48e1-4108-a6bc-bc8d5573c27e" />
+<img height="350" alt="enemies2_y2k" src="https://github.com/user-attachments/assets/b18c226e-48e1-4108-a6bc-bc8d5573c27e" />
 
 
 ## 3. Gameplay Mechanics [↑](https://github.com/Wes34840/Exams_Group1/wiki/Functional-Design)

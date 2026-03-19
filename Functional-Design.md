@@ -73,7 +73,6 @@ Voor de 2 playable characters die we hebben gemaakt hebben we ervoor gekozen om 
 
 Voor de enemies hebben we er voor gekozen om deze wat minder kleur te geven dan de main characters, zodat ze een goed contrast hebben met de characters. Verder zijn ze bedoeld om er gevaarlijk en scherp eruit te zien, zodat de player(s) weet dat dat definitief de enemy is.
 
-<img height="350" alt="image" src="https://github.com/user-attachments/assets/e7ca3ce9-526b-4124-a06a-feb575d9d36a" />
 
 <img height="350" alt="Mechas_y2k" src="https://github.com/user-attachments/assets/4541368c-333e-4c22-8611-3b8df60e8f97" />
 

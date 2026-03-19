@@ -45,10 +45,12 @@ De game combineert een emotioneel verhaal over menselijke connectie met een myst
 
 Concept Art (Place holder moodbord):
 
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/ff698219-84f4-4f86-8524-44035794ce37" />
 
 
 ## 2. Art & Visuals [↑](https://github.com/Wes34840/Exams_Group1/wiki/Functional-Design)
+
+**Visual Style Guide**
+[Visual Style Guide Examen.pdf](https://github.com/user-attachments/files/26114720/Visual.Style.Guide.Examen.pdf)
 
 **Environment & Art Style**
 

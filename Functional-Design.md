@@ -27,7 +27,7 @@ Concept Art (Place holder moodbord):
 
 ## 2. Art & Visuals [↑](https://github.com/Wes34840/Exams_Group1/wiki/Functional-Design)
 
-**Envioroment/art style**
+**Environment & Art Style**
 
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/c742e35f-29ab-4d8b-8705-74c75c2481ba" />
 

@@ -1,6 +1,6 @@
 ## 1. Game Overview [↑](https://github.com/Wes34840/Exams_Group1/wiki/Functional-Design)
 
-**Titel:** ?
+**Titel:** Echo Protocol
 
 **Genre:** strategy / action / Co-Op 
 
@@ -9,7 +9,7 @@
 **Doelgroep:** Spelers 12+, liefhebbers van Statagy, visueel effects en actie  
 
 **Game Concept:**  
-? is een coöperatieve turn-based combat game voor 2–4 spelers, waarin spelers strategisch abilities gebruiken en mana beheren om vijanden te verslaan. Tijdens vijandelijke aanvallen moeten spelers quick-time events uitvoeren om aanvallen te dodgen of te pareren. Wanneer spelers acties uitvoeren, wordt hun ultieme aanval opgeladen. Het spel combineert strategie, timing en teamwork in uitdagende gevechten.
+Echo Protocol is een coöperatieve turn-based combat game voor 2–4 spelers, waarin spelers strategisch abilities gebruiken en mana beheren om vijanden te verslaan. Tijdens vijandelijke aanvallen moeten spelers quick-time events uitvoeren om aanvallen te dodgen of te pareren. Wanneer spelers acties uitvoeren, wordt hun ultieme aanval opgeladen. Het spel combineert strategie, timing en teamwork in uitdagende gevechten.
 
 **Core Gameplay Loop:**  
 1. Gevecht start
@@ -50,6 +50,7 @@ Concept Art (Place holder moodbord):
 ## 2. Art & Visuals [↑](https://github.com/Wes34840/Exams_Group1/wiki/Functional-Design)
 
 **Visual Style Guide**
+
 [Visual Style Guide Examen.pdf](https://github.com/user-attachments/files/26114720/Visual.Style.Guide.Examen.pdf)
 
 **Environment & Art Style**
@@ -60,7 +61,9 @@ We hebben er voor gekozen om de environment een soort futuristische en "digitale
 
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/32e0d116-c27f-495e-9995-9d61ac77a32e" />
 
-**enemy ideas**
+**Enemy & Boss ideas**
+
+Voor de enemies hebben we er voor gekozen om deze wat minder kleur te geven dan de main characters, zodat ze een goed contrast hebben met de characters. Verder zijn ze bedoeld om er gevaarlijk en scherp eruit te zien, zodat de player(s) weet dat dat definitief de enemy is.
 
 <img width="569" height="414" alt="image" src="https://github.com/user-attachments/assets/e7ca3ce9-526b-4124-a06a-feb575d9d36a" />
 

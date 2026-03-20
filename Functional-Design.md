@@ -2,7 +2,7 @@
 
 **Titel:** Echo Protocol
 
-**Genre:** strategy / action / Co-Op 
+**Genre:** Strategy / Action / Co-Op / Turn Based 
 
 **Platform:** Pc And Mobile  
 

@@ -1,1 +1,17 @@
-This is where we keep an archive of all meetings
+Hier staan alle meetings die we hebben gedaan.
+
+## 16/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings)
+
+### Meeting: Opzet van het project
+
+**Members**
+> Isaac, Wessel, Vash, Olesia, Jilenko en Dylan
+
+We hebben overlegd welke gameopdracht we wilden kiezen tussen Match & Combine, Co-op game voor Netflix en Missie Marine. Uiteindelijk hebben we gekozen voor Match & Combine, omdat we een leuk en interessant idee hadden voor mobile. Maar toen we de resultaten kregen, werden we op Co-op game voor Netflix gezet, dus hebben we ons originele idee iets aangepast zodat het multiplayer is.
+
+We hebben gekozen om Unreal Engine 5.5.4 te gebruiken als game engine. Deze keuze is vooral gemaakt door Isaac, Wessel en Dylan. Wij hebben al veel ervaring met Unreal en wilden hier graag verder in werken. We zijn van versie 5.7.3 naar 5.5.4 gegaan omdat we bij ons proefexamen niet konden builden voor oudere mobiele telefoons. Daardoor hadden we maar één mobiel apparaat om op te testen. Omdat we een multiplayergame maken, moesten we naar een oudere versie gaan.
+
+Ook hebben we een Discord-server aangemaakt. Hierin gaan we belangrijke zaken bijhouden, zoals stand-ups, belangrijke links, belangrijke informatie over het examen en onze voortgang.
+
+Daarnaast hebben we besloten de codeconventies en artconventies over te nemen van het proefexamen:
+https://github.com/Funadama/MonumentValley_Group1/wiki

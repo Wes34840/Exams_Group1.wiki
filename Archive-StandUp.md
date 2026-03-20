@@ -12,6 +12,7 @@ Vandaag:
 verder met de ui
 
 **Wies**
+
 Gisteren:
 Begonnen aan concepten maken voor character designs.
 Concepten gemaakt voor Ranged Character.
@@ -23,6 +24,7 @@ Concept afronden van Ranged Character
 Beginnen aan concepten maken voor Melee Character.
  
 **Jilenko**
+
 Gisteren
 Gewerkt aan de boss concept art
 Gewerkt aan de enemy concept art
@@ -33,6 +35,7 @@ Bespreken concepten artists
 Beginnen met het modelen van de enemy gebaseert op feedback/concepten van anderen
 
 **Olesia**
+
 Vorige keer:
 
 UI snel gesketcht van Player 1
@@ -46,6 +49,7 @@ Environment concept art
 bespreken over desing met de tëam
  
 **Dylan**
+
 vorige keer:
 documentatie van game design document
 gameplay ideen verzonnen en nu een goede plan om te doen
@@ -55,6 +59,7 @@ verder aan gdd
 mail ready maken voor edwin
 
 **Wessel**
+
 Vorige keer:
 - Research gedaan naar multiplayer features van UE
 - Project opgezet

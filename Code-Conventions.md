@@ -98,6 +98,17 @@ Example:
 <img width="165" height="162" alt="image" src="https://github.com/user-attachments/assets/511c0be8-953d-42ba-9859-847c02d47b7c" />
 <img width="239" height="162" alt="image" src="https://github.com/user-attachments/assets/25537173-15aa-4fe1-8aea-1b6ed5195710" />
 
+## 7. Print String
+
+For the print string node we have some standard colour and Duration.
+* ${\color{Red}Red}$ For error we use the colour red and 15 seconds for the duration.
+* ${\color{Yellow}Yellow}$ For warnings we use the colour yellow and 15 seconds for the duration.
+* ${\color{Lightblue}Blue}$ For Normal mesages we use the colour Blue and 5 seconds for the duration. (This is mostly used to give context about what's happening.
+
+Example:
+
+<img width="583" height="362" alt="image" src="https://github.com/user-attachments/assets/f45571a7-efd5-4efa-ace0-da8a33c9b7e2" />
+
 
 ## 8. Extra's
 * Collapsed nodes | Never use them.

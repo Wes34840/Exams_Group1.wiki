@@ -66,6 +66,7 @@ Het doel is om ouders het gevoel van nostalgie te geven en de kinderen in te lat
 **Muziek**
 
 We hebben ervoor gekozen om het dystopisch te laten klinken, zodat het goed aansluit op de setting van de game en hoe de game er visually uit ziet.
+Hier onder zijn een paar demos voor hoe de main muziek voor de game ongeveer zal klinken.
 
 https://github.com/user-attachments/assets/6e1ceffb-3a3a-456b-8f8b-6392e6494111
 

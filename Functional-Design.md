@@ -6,7 +6,7 @@
 
 **Platform:** Pc And Mobile  
 
-**Doelgroep:** Spelers 12+, liefhebbers van Statagy, visueel effects en actie  
+**Doelgroep:** Spelers 12+, liefhebbers van Strategy, flashy en unieke visual effects en actie  
 
 **Game Concept:**  
 Echo Protocol is een coöperatieve turn-based combat game voor 2–4 spelers, waarin spelers strategisch abilities gebruiken en mana beheren om vijanden te verslaan. Tijdens vijandelijke aanvallen moeten spelers quick-time events uitvoeren om aanvallen te dodgen of te pareren. Wanneer spelers acties uitvoeren, wordt hun ultieme aanval opgeladen. Het spel combineert strategie, timing en teamwork in uitdagende gevechten.

@@ -63,11 +63,21 @@ Het doel is om ouders het gevoel van nostalgie te geven en de kinderen in te lat
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/32e0d116-c27f-495e-9995-9d61ac77a32e" />
 
 
+**Muziek**
+
+We hebben ervoor gekozen om het dystopisch te laten klinken, zodat het goed aansluit op de setting van de game en hoe de game er visually uit ziet.
+
+[EchoProtocol_Demo2.mp3](https://github.com/user-attachments/files/26135052/EchoProtocol_Demo2.mp3)
+
+[EchoProtocol_Demo_1.mp3](https://github.com/user-attachments/files/26135053/EchoProtocol_Demo_1.mp3)
+
+
 **Character Concepts**
 
 Voor de 2 playable characters die we hebben gemaakt hebben we ervoor gekozen om deze visueel distinct van elkaar te maken (de kat is wat meer gericht naar de vrouwelijke doelgroep door schattig te zijn, en het konijn heeft iets meer cool-factor zodat de mannelijke doelgroep die eerder wilt spelen), zodat de players die de game spelen een keuze kunnen maken gebaseert op hun voorkeuren. Verder hebben we hun eigen kleur gegeven, zodat ze goed opvallen. 
 
 <img height="400" alt="image" src="https://github.com/user-attachments/assets/c6a5976e-8372-4cec-8cb8-d6e71880c870" />
+
 
 
 **Enemy & Boss ideas**

@@ -101,13 +101,19 @@ Example:
 ## 7. Print String
 
 For the print string node we have some standard colour and Duration.
-* ${\color{Red}Red}$ For error we use the colour red and 15 seconds for the duration.
-* ${\color{Yellow}Yellow}$ For warnings we use the colour yellow and 15 seconds for the duration.
-* ${\color{Lightblue}Blue}$ For Normal mesages we use the colour Blue and 5 seconds for the duration. (This is mostly used to give context about what's happening.
+* For error we use the color ${\color{Red}Red}$ and 15 seconds for the duration.
+> if this is called the game does not work
+
+* For warnings we use the colour ${\color{Yellow}Yellow}$ and 15 seconds for the duration.
+> This is used when something goes wrong but does not break the game
+
+* For Normal mesages we use the colour ${\color{Lightblue}Blue}$ and 5 seconds for the duration.
+> This is mostly used to give context about what's happening
 
 Example:
 
 <img width="583" height="362" alt="image" src="https://github.com/user-attachments/assets/f45571a7-efd5-4efa-ace0-da8a33c9b7e2" />
+<img width="561" height="327" alt="image" src="https://github.com/user-attachments/assets/0ec01b75-6d4b-47ad-88da-0453f64a2274" />
 
 
 ## 8. Extra's

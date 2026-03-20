@@ -62,6 +62,8 @@ Het doel is om ouders het gevoel van nostalgie te geven en de kinderen in te lat
 
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/32e0d116-c27f-495e-9995-9d61ac77a32e" />
 
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/7bddc874-818d-4603-9b36-8ff9f7d48739" />
+
 
 **Muziek**
 

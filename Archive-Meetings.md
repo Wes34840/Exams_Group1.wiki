@@ -15,3 +15,14 @@ Ook hebben we een Discord-server aangemaakt. Hierin gaan we belangrijke zaken bi
 
 Daarnaast hebben we besloten de codeconventies en artconventies over te nemen van het proefexamen:
 https://github.com/Funadama/MonumentValley_Group1/wiki
+
+## 20/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings)
+
+### Meeting: Codeconventies print strings
+
+**Members**
+> Isaac, Wessel en Dylan
+
+We hebben overlegd over de codeconventies voor print strings. Bij ons stagebedrijf was er een conventie waarbij error prints rood zijn en 15 seconden zichtbaar blijven, en warnings geel en ook 15 seconden zichtbaar blijven. Dit waren we vergeten op te nemen in de codeconventies van het proefexamen, dus hebben we dit toegevoegd.
+
+Daarnaast wilden we blauw toevoegen voor extra messages, die 5 seconden zichtbaar zijn.

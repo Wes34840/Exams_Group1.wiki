@@ -67,10 +67,9 @@ Het doel is om ouders het gevoel van nostalgie te geven en de kinderen in te lat
 
 We hebben ervoor gekozen om het dystopisch te laten klinken, zodat het goed aansluit op de setting van de game en hoe de game er visually uit ziet.
 
-https://github.com/user-attachments/files/26135052/EchoProtocol_Demo2.mp3
+https://github.com/user-attachments/assets/6e1ceffb-3a3a-456b-8f8b-6392e6494111
 
-https://github.com/user-attachments/files/26135053/EchoProtocol_Demo_1.mp3
-
+https://github.com/user-attachments/assets/57f195a8-970c-408f-96b0-6f0db0fd4f99
 
 **Character Concepts**
 

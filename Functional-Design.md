@@ -62,7 +62,7 @@ Het doel is om ouders het gevoel van nostalgie te geven en de kinderen in te lat
 
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/32e0d116-c27f-495e-9995-9d61ac77a32e" />
 
-<img height="300" alt="image" src="https://github.com/user-attachments/assets/7bddc874-818d-4603-9b36-8ff9f7d48739" />
+<img height="300" alt="Illustration24_4678" src="https://github.com/user-attachments/assets/121adf04-03a1-49e5-afc0-a7c2023d4914" />
 
 
 **Muziek**
@@ -101,7 +101,7 @@ Voor de enemies hebben we er voor gekozen om deze wat minder kleur te geven dan 
 
 De combat verloopt in beurten waarbij spelers strategisch abilities kiezen die mana kosten of een basic attack gebruiken om mana op te bouwen. Na de spelerfase voert de enemy aanvallen uit, waarbij de getroffen speler via quick time events kan reageren om schade te verminderen of volledig te ontwijken. Acties van spelers laden een ultimate ability op, wat zorgt voor een extra strategisch element binnen elke beurt.
 
-<img height="500" alt="image" src="https://github.com/user-attachments/assets/70b6cc95-536f-4023-8bd0-2d3d1edf4b8f" />
+<img height="500" alt="BlockoutGameplay2" src="https://github.com/user-attachments/assets/98642172-58ad-4ea7-956e-a1b97e85fd4d" />
 
 
 ### 3.2 player Abilities

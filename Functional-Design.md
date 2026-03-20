@@ -87,7 +87,7 @@ Voor de enemies hebben we er voor gekozen om deze wat minder kleur te geven dan 
 
 <img height="350" alt="Mechas_y2k" src="https://github.com/user-attachments/assets/4541368c-333e-4c22-8611-3b8df60e8f97" />
 
-<img height="350" alt="enemies2_y2k" src="https://github.com/user-attachments/assets/b18c226e-48e1-4108-a6bc-bc8d5573c27e" />
+<img height="350" alt="image" src="https://github.com/user-attachments/assets/662f81d6-3f32-455c-9f8b-e35a53cee475" />
 
 
 ## 3. Gameplay Mechanics [↑](https://github.com/Wes34840/Exams_Group1/wiki/Functional-Design)

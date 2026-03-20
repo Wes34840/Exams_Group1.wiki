@@ -84,10 +84,11 @@ Voor de 2 playable characters die we hebben gemaakt hebben we ervoor gekozen om 
 
 Voor de enemies hebben we er voor gekozen om deze wat minder kleur te geven dan de main characters, zodat ze een goed contrast hebben met de characters. Verder zijn ze bedoeld om er gevaarlijk en scherp eruit te zien, zodat de player(s) weet dat dat definitief de enemy is.
 
+<img height="350" alt="image" src="https://github.com/user-attachments/assets/a67f0dfb-4fe9-4507-9d9f-7a0d1ad3947a" />
 
-<img height="350" alt="Mechas_y2k" src="https://github.com/user-attachments/assets/ce46732f-5729-48ff-bd78-943da9bf6112" />
 
-<img height="350" alt="image" src="https://github.com/user-attachments/assets/662f81d6-3f32-455c-9f8b-e35a53cee475" />
+<img height="350" alt="Mechas_y2k" src="https://github.com/user-attachments/assets/7e94a461-0631-4338-987b-4f024fd48944" />
+
 
 
 ## 3. Gameplay Mechanics [↑](https://github.com/Wes34840/Exams_Group1/wiki/Functional-Design)

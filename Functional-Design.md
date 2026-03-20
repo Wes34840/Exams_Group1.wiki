@@ -9,13 +9,13 @@
 **Doelgroep:** Spelers 12+, liefhebbers van Strategy, flashy en unieke visual effects en actie  
 
 **Game Concept:**  
-Echo Protocol is een coöperatieve turn-based combat game voor 2–4 spelers, waarin spelers strategisch abilities gebruiken en mana beheren om vijanden te verslaan. Tijdens vijandelijke aanvallen moeten spelers quick-time events uitvoeren om aanvallen te dodgen of te pareren. Wanneer spelers acties uitvoeren, wordt hun ultieme aanval opgeladen. Het spel combineert strategie, timing en teamwork in uitdagende gevechten.
+Echo Protocol is een coöperatieve turn-based combat game voor 2–4 spelers, waarin spelers strategisch abilities gebruiken en mana krijgen om vijanden te verslaan. Tijdens vijandelijke aanvallen moeten spelers quick-time events uitvoeren om aanvallen te dodgen of te parry-en. Wanneer spelers acties uitvoeren, wordt hun ultieme aanval opgeladen. Het spel combineert strategie, timing en teamwork in uitdagende gevechten.
 
 **Core Gameplay Loop:**  
 1. Gevecht start
 2. Spelers kiezen en gebruiken abilities (mana beheren + ultimate opbouwen)
 3. Enemy valt aan
-4. Spelers doen quick-time events om te dodgen/pareren
+4. Spelers doen quick-time events om te dodgen/parry-en
 5. Damage wordt toegepast
 6. Check: win/verlies
 7. Herhaal tot de vijand verslagen is

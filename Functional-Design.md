@@ -77,6 +77,7 @@ We hebben ervoor gekozen om het dystopisch te laten klinken, zodat het goed aans
 Voor de 2 playable characters die we hebben gemaakt hebben we ervoor gekozen om deze visueel distinct van elkaar te maken (de kat is wat meer gericht naar de vrouwelijke doelgroep door schattig te zijn, en het konijn heeft iets meer cool-factor zodat de mannelijke doelgroep die eerder wilt spelen), zodat de players die de game spelen een keuze kunnen maken gebaseert op hun voorkeuren. Verder hebben we hun eigen kleur gegeven, zodat ze goed opvallen. 
 
 <img height="400" alt="image" src="https://github.com/user-attachments/assets/c6a5976e-8372-4cec-8cb8-d6e71880c870" />
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/ac5267d5-6644-4fcd-bf94-3923af9ce7b9" />
 
 
 

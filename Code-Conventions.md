@@ -107,7 +107,7 @@ For the print string node we have some standard colour and Duration.
 * For warnings we use the colour ${\color{Yellow}Yellow}$ and 15 seconds for the duration.
 > This is used when something goes wrong but does not break the game
 
-* For Normal mesages we use the colour ${\color{Lightblue}Blue}$ and 5 seconds for the duration.
+* For Normal mesages we use the colour ${\color{Lightblue}Blue}$ and the duration doesn't mater.
 > This is mostly used to give context about what's happening
 
 Example:

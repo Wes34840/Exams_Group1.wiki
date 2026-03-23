@@ -235,6 +235,19 @@ Vandaag:
 
 * Merge request van Wessel bekijken
 * werken aan QTE
+
+***
+
+**Vash**
+
+vorige keer:
+* Research gedaan voor shaders
+* Weapon Concepts gemaakt voor de characters
+
+vandaag:
+* Ranged character modelen
+* starten met shader work
+
 ## 25/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandUp)
 ## 26/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandUp)
 ## 27/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandUp)

@@ -12,11 +12,11 @@ In deze sprint willen we aan de volgende punten werken:
 * Één basic enemy maken die gebruikt wordt als tutorial van de game
 
 **Trello User stories**
-[Server](https://trello.com/c/adyQmNYq/17-7-server)
-[Player controller](https://trello.com/c/Ag5HsR60/2-0-player-controller)
-[Turn based combat](https://trello.com/c/70zkULYa/27-8turn-bassed-combat)
-[Ranged Character](https://trello.com/c/ODvdkImu/4-3-msgun)
-[Basic Enemy](https://trello.com/c/0ty2Zvgy/15-5-enemy-1)
+* [Server](https://trello.com/c/adyQmNYq/17-7-server)
+* [Player controller](https://trello.com/c/Ag5HsR60/2-0-player-controller)
+* [Turn based combat](https://trello.com/c/70zkULYa/27-8turn-bassed-combat)
+* [Ranged Character](https://trello.com/c/ODvdkImu/4-3-msgun)
+* [Basic Enemy](https://trello.com/c/0ty2Zvgy/15-5-enemy-1)
 
 # Sprint retro
 Tijdens de sprint retrospective kijken we samen terug op de afgelopen sprint. We bespreken wat goed ging, wat beter kan en welke verbeteringen we willen doorvoeren. De focus ligt op processen en systemen buiten de game zelf, zodat we als team efficiënter en effectiever kunnen samenwerken in de volgende sprint.

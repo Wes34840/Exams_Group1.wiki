@@ -3,7 +3,7 @@ The technical design is the description of how a feature is made, such as the sy
 ## SkillCheck Widget
 * For the skill check, we wanted to have a system where we can easily edit the visuals, so I made a material to create the skill check by first creating the bar donut and taking out a slice, then adding the small donut in the middle of the bar, and as the last step, I create another small donut, and take a slice, and subtract that.
 
-<img height="250" src="https://github.com/user-attachments/assets/eda1a350-9a3b-4e23-a96f-1d9f87c06df4" />
+<img height="250" src="https://github.com/user-attachments/assets/ff8c642d-508e-42d2-9bf1-24f0efa3c63a" />
 <img height="250" src="https://github.com/user-attachments/assets/45a2b8e9-af37-445e-89e2-40b94537b186" />
 
 We also wanted to be able to quickly change the difficulty of the skill check, so we added sliders and a test button in the editor to test the values. The arrow rotation works by using Unreal’s transform settings, setting the pivot and position so that the rotation happens on the lrft side of the images instead of the middle. When we want the start rotation, we start a timer on a loop that adds to the angle of the image to simulate rotation. When the arrow stops, we have a simple event dispatcher that sends out the result.

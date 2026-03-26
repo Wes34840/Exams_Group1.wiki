@@ -7,6 +7,6 @@ The technical design is the description of how a feature is made, such as the sy
 <img width="30" height="250" alt="Transparent" src="https://github.com/user-attachments/assets/7a8f7989-f488-4e30-9868-23de510dbe7a" />
 <img height="250" src="https://github.com/user-attachments/assets/45a2b8e9-af37-445e-89e2-40b94537b186" />
 
-We also wanted to be able to quickly change the difficulty of the skill check, so we added sliders and a test button in the editor to test the values. The arrow rotation works by using Unreal’s transform settings, setting the pivot and position so that the rotation happens on the lrft side of the images instead of the middle. When we want the start rotation, we start a timer on a loop that adds to the angle of the image to simulate rotation. When the arrow stops, we have a simple event dispatcher that sends out the result.
+We also wanted to be able to quickly change the difficulty of the skill check, so we added sliders and a test button in the editor to test the values. The arrow rotation works by using Unreal’s transform settings, setting the pivot and position so that the rotation happens on the left side of the images instead of the middle. When we want the start rotation, we start a timer on a loop that adds to the angle of the image to simulate rotation. When the arrow stops, we have a simple event dispatcher that sends out the result.
 
 <img height="250" src="https://github.com/user-attachments/assets/eae22717-48e5-48dc-b8ef-94fa53a54bbb" />

@@ -22,12 +22,25 @@ In deze sprint willen we aan de volgende punten werken:
 Tijdens de sprint review laten we zien wat we hebben bereikt in de afgelopen sprint. We laten zien welke functionaliteiten of onderdelen zijn opgeleverd.
  
 ## Sprint 1
-* Hier is onze sprint 1 [PowerPoint])
+* Hier is onze sprint 1 [PowerPoint]()
 * Hier onze [Sprint 1 Debriefing]()
 
 
 # Sprint retro
 Tijdens de sprint retrospective kijken we samen terug op de afgelopen sprint. We bespreken wat goed ging, wat beter kan en welke verbeteringen we willen doorvoeren. De focus ligt op processen en systemen buiten de game zelf, zodat we als team efficiënter en effectiever kunnen samenwerken in de volgende sprint.
 
+## Sprint 1
 
+**Wat ging goed:**
+* Productief gewerkt en goede voortgang geboekt.
+* documentatie opgezet en gestructureerd.
+* Duidelijke communicatie gehad over wat iedereen heeft gedaan.
+* Het probleem met Phone connectie opgelost.
+
+**Wat kan beter:**
+* Communicatie met de klant.
+* De presentatie beter voorbereiden.
+
+**Wat willen we niet meer doen:**
+* Geen feedback vragen aan mensen uit de doelgroep.
 

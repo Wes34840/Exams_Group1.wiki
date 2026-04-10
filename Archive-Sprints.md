@@ -22,8 +22,8 @@ In deze sprint willen we aan de volgende punten werken:
 Tijdens de sprint review laten we zien wat we hebben bereikt in de afgelopen sprint. We laten zien welke functionaliteiten of onderdelen zijn opgeleverd.
  
 ## Sprint 1
-* Hier is onze sprint 1 [PowerPoint]()
-* Hier onze [Sprint 1 Debriefing]()
+* Hier is onze sprint 1 [PowerPoint](https://mediacollegeamsterdam-my.sharepoint.com/:p:/r/personal/31801_ma-web_nl/Documents/Presentation.pptx?d=wc39786e9c15e40138b6e1ac2c0cef2dc&csf=1&web=1&e=XFRtAm)
+* Hier onze [Sprint 1 Debriefing](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings#meeting-sprint-1-review)
 
 
 # Sprint retro

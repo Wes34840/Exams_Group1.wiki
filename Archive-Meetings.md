@@ -26,3 +26,54 @@ https://github.com/Funadama/MonumentValley_Group1/wiki
 We hebben overlegd over de codeconventies voor print strings. Bij ons stagebedrijf was er een conventie waarbij error prints rood zijn en 15 seconden zichtbaar blijven, en warnings geel en ook 15 seconden zichtbaar blijven. Dit waren we vergeten op te nemen in de codeconventies van het proefexamen, dus hebben we dit toegevoegd.
 
 Daarnaast wilden we blauw toevoegen voor extra messages.
+
+
+# 10/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings)
+## Meeting Sprint 1 review
+
+**Members**
+> Isaac, Jilenko, Olesia, Vash, Wessel, Wies
+
+Feedback from Sprint review
+- Gameplay loop is good.
+- Environment & setting are cool ideas.
+- Too much contrast between the Server's view and Client's view.
+- Enemy designs have too many sharp edges and are too scary for a "family" game.
+- Players designs are too sleek and sharp to fit the Y2K style.
+- Text on UI buttons are very hard to read.
+
+What are we going to focus on
+- We are going to edit the player characters to fit the Y2K style
+- Try to find a way to edit the Enemy designs to make them both fit the Y2K style and remain scary
+- We are going to edit the environment effects (I.E. Post-Process, Lighting, etc)
+
+
+## Meeting with the client after sprint review
+
+**Members**
+> Edwin, Olesia, Vash, Wessel, Wies
+
+Edwin visited the classrooms the exams were held in and provided some much-needed feedback that was not shared during the review because of time restraints.
+These are some of the bullet points of the feedback we got, with ideas of how to improve on those topics.
+
+Changes UI
+- Cluttered UI, too high risk that players keep staring at the phone/controller
+        - Idea: Move bars to main screen
+- Font for text on buttons
+        - Idea: Font redesign
+- Buttons felt like they didn't represent their function
+        - Idea:  
+
+Feedback Gameplay
+- Gameplay was too slow, as you had infinite time to choose your move
+        - Idea: Give the enemy the ability to pull an uno skip card
+            - Timer that ticks down during PlayerTurn, when it hits zero, the gamestate skips to EnemyAction immediately
+- There is no reason to co-operate in the game
+        - Idea: Give people a reason to support eachother
+            - Increasing player performance when supporting
+            - Punish players for letting another die
+            - Two-player combo move
+            
+Feedback development
+- More player input on the game
+        - Idea: more playtests, simple as.

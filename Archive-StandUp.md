@@ -249,5 +249,502 @@ vandaag:
 * starten met shader work
 
 ## 25/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandUp)
+
+**Wessel**
+
+Vorige keer:
+* Tested sessions with vash
+* Fully fixed session connection over both networks and hotspot using the AdvancedSession plugin
+* Started research into replication, host and client logic
+
+Vandaag:
+* Research naar replication en client-to-host en host-to-client event calling
+* Simpele implementatie in de game zetten
+
+***
+
+**Vash**
+
+Vorige keer:
+* Tested sessions with Wes
+* Ranged character gemodeled
+
+Vandaag:
+* Verder met character modelen en misschien riggen
+* Manga shaders uit testen
+
+***
+
+**Dylan**
+
+Vorige keer:
+* Entity hierarchy gemaakt
+* Health system
+* Documentatie
+
+Vandaag:
+* Documentatie checken of alles klopt
+* Scrum update
+* Game manager maken
+
+***
+
+**Isaac**
+
+Vorige keer:
+* Merge request van Wessel bekijken
+* Werken aan QTE
+
+Vandaag:
+* QTE event afmaken
+* Merge requests checken
+
+***
+
+**Jilenko**
+
+Vorige keer:
+* Laatste touches gedaan aan de game design document
+* Enemy uitgesketched en blockout gemaakt
+* Begonnen aan environment blockout
+
+Vandaag:
+* Concepten enemies/bosses aanpassen op environment
+* 3D model enemy maken + UV unwrappen en riggen (als tijd)
+
+***
+
+**Olesia**
+
+Vorige keer:
+* Environment kleuren gekozen
+* Environment concept afgemaakt
+* Moodboard 2e character gemaakt
+* UI verder gesketcht en maten besproken
+* Team overleg over kleuren
+
+Vandaag:
+* Focus op UI
+* UI character verder afmaken
+* UI button placement bespreken
+* Test 2D animatie sturen
+
+***
+
+**Wies**
+
+Vorige keer:
+* Begonnen aan melee character concept
+* Feedback gevraagd over kleurenpalet
+* Concept uitgewerkt
+
+Vandaag:
+* Melee character concept verder uitwerken en afronden
+* Daarna environment props starten
+
+---
+
 ## 26/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandUp)
+
+**Wessel**
+
+Vorige keer:
+* Client-to-host en host-to-client connection geïmplementeerd
+* Mobile UI client-side gemaakt
+* Network/travel error handling toegevoegd
+* Gameplay loop opgezet
+
+Vandaag:
+* Merge request feedback verwerken
+* Gameplay loop verder implementeren
+
+***
+
+**Wies**
+
+Gisteren:
+* Melee character concept afgerond
+* Start 3D environment props
+* Overleg met artists over benodigde props
+
+Vandaag:
+* Engels examen
+* Verder werken aan 3D props
+
+***
+
+**Jilenko**
+
+Gisteren:
+* Enemy concept + color updates
+* Enemy gemodeld, gerigged, UV’d, half getextured
+
+Vandaag:
+* Enemy textures afmaken + feedback
+* Start animaties (idle/attack/hit/death)
+
+***
+
+**Isaac**
+
+Vorige keer:
+* Merge requests bekeken
+* QTE skill check widget afgemaakt
+
+Vandaag:
+* Technical design QTE
+* Character select werken
+* Merge requests
+
+***
+
+**Olesia**
+
+Gisteren:
+* UI icons afgerond
+* UI background af
+* Mobile UI placement research
+* Team overleg 3D models
+
+Vandaag:
+* UI character afmaken
+* UI button placement bespreken
+* Test 2D animatie sturen
+
+***
+
+**Vash**
+
+Gisteren:
+* Ranged character verder gewerkt
+* Shader plugin rebuild met Wessel
+
+Vandaag:
+* Ranged character afmaken + weapon
+* Shader testing met Jilenko
+* Eventueel player riggen
+
+---
+
 ## 27/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandUp)
+
+**Olesia**
+
+Gisteren:
+* UI character bijna af
+* HP bar besproken
+* Animatie export research
+
+Vandaag:
+* UI character icon + HP bar afmaken
+* Animatie storyboard character 1
+* VFX UI sketches
+
+***
+
+**Jilenko**
+
+Gisteren:
+* Enemy texture af
+* Idle/Hit/Attack animations gemaakt
+
+Vandaag:
+* Death animation afmaken
+* Environment modelling/UV/texturing starten
+
+***
+
+**Wessel**
+
+Vorige keer:
+* Merge request feedback
+* PlayerInput/PlayerAction states werkend
+
+Vandaag:
+* Player lineup + input queue updates
+* EnemyInput/EnemyAction states maken
+
+***
+
+**Isaac**
+
+Vorige keer:
+* Merge requests bekeken
+* Technical design QTE
+* Character select
+
+Vandaag:
+* Character select verder
+* Merge requests
+
+***
+
+**Wies**
+
+Gisteren:
+* Environment props modeling + UV unwrap
+* Notulen document gestart
+
+Vandaag:
+* Props (bricks/cables/engine)
+* Referentie sketches
+* Documentatie (notulen/persona)
+
+---
+
+## 30/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandUp)
+
+**Wies**
+
+Vorige keer:
+* Environment prop sketches afgerond
+* Player UI ranged icon gestart
+* Trello bijgewerkt
+
+Vandaag:
+* UI ranged icon verder
+* Documentatie
+
+***
+
+**Olesia**
+
+Vorige keer:
+* UI character af
+* Animatie storyboard gestart
+* Character naming besproken
+* Font research
+
+Vandaag:
+* UI apart exporteren
+* Storyboards 2D/3D VFX
+* Camera angle bepalen
+
+***
+
+**Isaac**
+
+Vorige keer:
+* Merge requests
+* QTE technical design
+* Character select
+
+Vandaag:
+* Merge request Wes checken
+
+***
+
+**Vash**
+
+Vorige keer:
+* Ranged character gewerkt
+* Shader testing
+
+Vandaag:
+* Rigging + animaties
+* UV unwrapping
+
+***
+
+**Wessel**
+
+Vorige keer:
+* GameManager states werkend
+* Disconnect/connect handling
+* Merge request GameManager
+* EntityAction system gestart
+
+Vandaag:
+* EntityAction system verder
+
+---
+
+## 08/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandUp)
+
+**Jilenko**
+
+Vorige keer:
+* Enemy death animation
+* Environment rechterkant af
+
+Vandaag:
+* Linkerkant environment modelleren
+* UV unwrap + textures
+* Enemy export (indien tijd)
+
+***
+
+**Vash**
+
+Vorige keer:
+* Rig ranged character
+* UV work
+* Shader tests
+
+Vandaag:
+* Rig tweaken + weightpaint
+* UV unwrapping
+* SFX/music
+
+***
+
+**Wies**
+
+Vorige keer:
+* UI ranged icon afgerond
+* UI melee icon gestart
+* Notulen bijgewerkt
+
+Vandaag:
+* Color decisions props/environment
+* Textures Substance Painter
+* UI melee bespreken
+* Documentatie
+
+***
+
+**Olesia**
+
+Vorige keer:
+* UI zip klaar
+* Attack storyboard Mimi gestart
+* Camera angle besproken
+
+Vandaag:
+* Team bespreken concept + kleuren
+* Substance Painter uitleg
+* Animatie storyboard afmaken
+* VFX basic attack
+* Eventueel presentatie
+
+***
+
+**Wessel**
+
+Vorige keer:
+* Merge request feedback
+* PlayerAction systeem
+
+Vandaag:
+* PlayerAction verder
+
+***
+
+**Isaac**
+
+Vorige keer:
+* Merge request check
+
+Vandaag:
+* QTE manager
+* Setup/install
+* Merge requests
+
+***
+
+**Wies (9/4/2026)**
+
+Vorige keer:
+* Merge request turn-based system
+* PlayerAction MR
+* Mimi UI gestart
+
+Vandaag:
+* Engels mondeling
+* Mimi UI implementatie
+* Enemy model + animation presentatie
+
+***
+
+**Olesia**
+
+Gisteren:
+* Concept + colors besproken
+* Substance Painter uitleg
+* VFX start
+
+Vandaag:
+* Presentatie
+* VFX basic attack verder
+
+***
+
+**Wessel**
+
+Vorige keer:
+* Turn-based system MR
+* PlayerAction MR
+* UI Mimi start
+
+Vandaag:
+* Engels examen
+* UI implementatie
+* Enemy visuals presentatie
+
+***
+
+**Wies (10/04/2026)**
+
+Vorige keer:
+* Environment textures afgerond (basis)
+* Ranged character texturing gestart
+* Billboard poster afgerond
+* FBX gedeeld
+
+Vandaag:
+* Sprint presentatie
+* Feedback verwerken
+
+***
+
+**Isaac**
+
+Vorige keer:
+* Merge requests
+* QTE manager
+
+Vandaag:
+* Sprint review/retro
+* Documentatie
+* Base widget upgrade
+
+***
+
+**Wessel**
+
+Vorige keer:
+* Exam
+* UI Mimi
+* Enemy visuals
+* Android/Windows build
+* Test footage
+
+Vandaag:
+* Sprint review
+* Feedback verwerken
+* Planning update
+
+***
+
+**Jilenko**
+
+Vorige keer:
+* Environment + textures
+* Presentation help
+
+Vandaag:
+* Environment verder
+* Enemy texture update
+
+***
+
+**Olesia**
+
+Vorige keer:
+* Presentation
+* VFX progress
+
+Vandaag:
+* Sprint presentation
+* Feedback verwerken
+* VFX afmaken

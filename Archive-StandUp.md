@@ -557,8 +557,6 @@ Vorige keer:
 Vandaag:
 * EntityAction system verder
 
----
-
 ## 08/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandUp)
 
 **Jilenko**
@@ -640,9 +638,9 @@ Vandaag:
 * Setup/install
 * Merge requests
 
-***
+## 09/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandUp)
 
-**Wies (9/4/2026)**
+**Wies**
 
 Vorige keer:
 * Merge request turn-based system
@@ -681,9 +679,9 @@ Vandaag:
 * UI implementatie
 * Enemy visuals presentatie
 
-***
+## 10/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandUp)
 
-**Wies (10/04/2026)**
+**Wies**
 
 Vorige keer:
 * Environment textures afgerond (basis)

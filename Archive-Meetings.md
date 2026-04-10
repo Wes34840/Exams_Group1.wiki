@@ -25,4 +25,4 @@ https://github.com/Funadama/MonumentValley_Group1/wiki
 
 We hebben overlegd over de codeconventies voor print strings. Bij ons stagebedrijf was er een conventie waarbij error prints rood zijn en 15 seconden zichtbaar blijven, en warnings geel en ook 15 seconden zichtbaar blijven. Dit waren we vergeten op te nemen in de codeconventies van het proefexamen, dus hebben we dit toegevoegd.
 
-Daarnaast wilden we blauw toevoegen voor extra messages, die 5 seconden zichtbaar zijn.
+Daarnaast wilden we blauw toevoegen voor extra messages.

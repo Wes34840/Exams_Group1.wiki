@@ -17,6 +17,9 @@ Story points are shown at the bottom of a card; one point represents approximate
 |${\color{Purple}Purple}$|Sound|ToDo|
 
 ## Trello Images Backups
+### 10/04/2026
+
+<img width="500" src="https://github.com/user-attachments/assets/29b87c3e-92e6-4c65-ac30-241df24bf267" />
 
 
 ## Trello Activity Backup

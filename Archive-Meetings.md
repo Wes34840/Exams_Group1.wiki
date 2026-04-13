@@ -86,7 +86,7 @@ Uit de playtest werd vooral gezegd dat de teksten niet goed leesbaar zijn.
 
 Na de eerste turn, wanneer player 2 een ability had gekozen, werd er geen signaal meer naar de server gestuurd.
 
-Het join-menu is nu één standaard knop; daar moet meer UI voor gemaakt worden.
+Het join-menu is nu één standaard knop. daar moet meer UI voor gemaakt worden.
 
 De vraag "Kon je de texts goed lezen?" was niet echt een goede vraag, omdat het geen open vraag is.
 

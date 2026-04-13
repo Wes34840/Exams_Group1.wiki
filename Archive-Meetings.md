@@ -77,3 +77,18 @@ Feedback Gameplay
 Feedback development
 - More player input on the game
         - Idea: more playtests, simple as.
+
+# 20/03/2026
+
+## Meeting: Playtest sprint 1
+
+Uit de playtest werd vooral gezegd dat de teksten niet goed leesbaar zijn.
+
+Na de eerste turn, wanneer player 2 een ability had gekozen, werd er geen signaal meer naar de server gestuurd.
+
+Het join-menu is nu één standaard knop; daar moet meer UI voor gemaakt worden.
+
+De vraag "Kon je de texts goed lezen?" was niet echt een goede vraag, omdat het geen open vraag is.
+
+**Nieuwe To-Do's**
+* https://trello.com/c/WlzRAIYm/82-dedesign-van-ui

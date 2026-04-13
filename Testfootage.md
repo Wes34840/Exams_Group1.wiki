@@ -35,21 +35,33 @@ Persoon1: de controls vielen te begrijpen alleen was het eerst wel verwarrend wa
 Persoon2: goed en zagen er leuk uit
 
 4. Kon je de text's goed lezen?
+
 Persoon1: nee
+
 Persoon2: Ik kon alleen de tekst van de special attack niet lezen
 
+
 5. Was het makelijk om de game te joinen?
+
 Persoon1: ja dat ging vrij snel en makkelijk 
+
 Persoon2: De join button was duidelijk alleen nogmaals de server joinen kan misschien onduidelijk zijn.
 
+
 6. Wat vond je het leukste onderdeel?
+
 Persoon1: van wat ik op het eerste gezicht zag waren de characters enorm cute
+
 Persoon2: De enemy en UI zag er leuk uit
 
+
 7. Wat vond je het minst leuke onderdeel?
+
 Persoon2: Het join scherm was nog leeg dus daarom zou ik dat zeggen.
 
+
 8. Als je iets zou verandere wat zou dat zijn?
+
 Persoon1: de grootte van de letters en het type veranderen 
 
 

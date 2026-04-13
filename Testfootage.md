@@ -82,4 +82,8 @@ Video:
 
 * [File](https://github.com/Wes34840/Exams_Group1/blob/release/0_UserTestMedia/Media/UserTest1.mp4)
 
+Meeting:
+
+* https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings#meeting-playtest-sprint-1
+
 ***

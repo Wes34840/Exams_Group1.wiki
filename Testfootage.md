@@ -23,16 +23,25 @@ Hieronder staan wat vragen die gebruikt kunnen/gaan gebruikt worden in de vragen
 **Test 1**
 
 1. Wat viel je als eerste op (visueel of qua gameplay)?
+
 Persoon1: visueel was het goed alleen waren de letters van de attacks minder goed leesbaar
+
 Persoon2: Leuke artstyle, Special attack button te laag in contrast(moeilijk leesbaar), animatie van enemy loopt niet helemaal goed.
 
+
 2. Was het meteen duidelijk wat je moest doen?
+
 Persoon1: het was wel duidelijk 
+
 Persoon2: De buttons waren duidelijk, alleen dat je op de server moest klikken kan voor sommige misschien onduidelijk zijn.
 
+
 3. Waren de controls intuïtief?
+
 Persoon1: de controls vielen te begrijpen alleen was het eerst wel verwarrend wat welke attack was doormiddel dat het niet leesbaar was
+
 Persoon2: goed en zagen er leuk uit
+
 
 4. Kon je de text's goed lezen?
 

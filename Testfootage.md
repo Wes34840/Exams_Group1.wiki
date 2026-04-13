@@ -20,6 +20,8 @@ Hieronder staan wat vragen die gebruikt kunnen/gaan gebruikt worden in de vragen
 ## User testing
 
 ### Game demo test
+Meeting: https://trello.com/c/WlzRAIYm/82-dedesign-van-ui
+
 **Test 1**
 
 1. Wat viel je als eerste op (visueel of qua gameplay)?

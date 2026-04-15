@@ -78,7 +78,7 @@ Feedback development
 - More player input on the game
         - Idea: more playtests, simple as.
 
-# 20/03/2026
+# 13/04/2026
 
 ## Meeting: Playtest sprint 1
 
@@ -92,3 +92,15 @@ De vraag "Kon je de texts goed lezen?" was niet echt een goede vraag, omdat het 
 
 **Nieuwe To-Do's**
 * https://trello.com/c/WlzRAIYm/82-dedesign-van-ui
+
+
+## 15/04/2026 
+
+### Meeting: Animation Trigger Rework
+
+**Members**
+> Isaac, Dylan
+
+Hoe nu elke entity animatie wordt geactiveerd, is door een parent state machine met (Hurt, Dead, Attack, Special1, Special2, Special3, Buff en Protect) en een animation map. Maar dat vonden we niet clean, want wat als een enemy maar twee van die states gebruikt, of juist meer? Dan moeten we allemaal dingen aanpassen.
+
+Dus zochten we naar een betere manier. Uiteindelijk kwamen we erop dat we de animatie starten met Play Animation (Skeletal Mesh), met een Play Length node, zodat we een manier hebben om een exec te krijgen wanneer de animatie klaar is.

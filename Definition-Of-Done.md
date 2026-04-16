@@ -10,8 +10,6 @@ These are the requirements:
 * Documentation has been written, which includes:  
   > * A section for the feature in the [Technical design document](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design)
   > * How the feature works/is used
-  > * Sketches (Art only)
-  > * Thumbnails (Art only)
 * Tests have been conducted with people outside the group, and new to-dos have been created if new issues or ideas were found.
   > * Gameplay has to be fun and interactive
   > * All interactions in-game function in the way they were designed to.

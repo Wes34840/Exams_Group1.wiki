@@ -25,6 +25,7 @@
 |Sprite|SP_
 |Niagara System|NS_
 |Animation Blueprint|ABP_
+|Anim Notify|AN_
 
 ## 2. Variable Naming Conventions
 

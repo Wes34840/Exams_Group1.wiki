@@ -19,7 +19,7 @@ We also wanted to be able to quickly change the difficulty of the skill check,ns
 
 The ability to host servers, or sessions as they're called in Unreal Engine 5, comes with the engine itself, but we also use an external session plugin.
 There were issues with hosting on the local school network due to it's network ports being closed for security reasons, making testing extremely difficult.
-That's where the AdvancedSession plugin comes in. 
+That's where the [AdvancedSession plugin](https://vreue4.com/advanced-sessions-binaries) comes in. 
 
 It allows us to give parameters to the CreateSession function in blueprints instead of having to do it in C++, it also allows us to "advertise" our session on any network, even a mobile hotspot.
 This allowed us to more easily playtest the game on actual phones instead of either constantly playing in-editor, which could cause us to miss bugs that are obvious on actual mobile hardware, or moving our entire setup to a place closer to a network that did have open ports but was too far away to connect to.

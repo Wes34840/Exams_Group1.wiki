@@ -26,10 +26,14 @@ This allowed us to more easily playtest the game on actual phones instead of eit
 
 <img height="300" alt="Image of the difference between default CreateSession and CreateAdvancedSession" src="https://github.com/user-attachments/assets/add8859e-f529-4fde-8d06-d32e1c8151bb" />
 
-Sessions are hosted on any machine that clicks the "Create Session" button on the main screen.
-When a client clicks on the "Join Session" button, the application starts searching for active sessions. When finished getting these sessions, it displays them under eachother in a list while displaying the machine's hostname (In this case DESKTOP-RFATJMP) and the sessionID.
+Sessions are hosted by clicking the "Create Session" button and inputting the session name.
+When a client clicks on the "Join Session" button, the application starts searching the connected network for active sessions. When finished getting these sessions, it displays them in a series of buttons using the session's name as identifier.
 
-<img height="300" alt="Image of server browser" src="https://github.com/user-attachments/assets/71d4cd3f-b484-4963-8850-5559f39d72a1" />
+The host inputting their session name <br>
+<img height="250" alt="Image of host on the InputSessionName screen" src="https://github.com/user-attachments/assets/7a568e16-2e4f-4421-90cc-f4b8df8741a9" />
+
+The client sees the sessions displayed with the specified names <br>
+<img height="250" alt="image" src="https://github.com/user-attachments/assets/fbadaad0-be61-437d-b314-20546434bc32" />
 
 When clicking on this button, it attempts to join the session. When completed, the device that joined the session is always treated as a client.
 When an error occurs due to either the network or traveling towards the correct map fails, the session is destroyed and every connected client is returned to the starting screen.
@@ -125,5 +129,5 @@ Design in Children <br>
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/b425d08d-061b-42ec-bb80-be8fc4f1f5cd" />
 
 Children set the refs updated by the parent's logic to the desired UI elements
-<img width="793" height="285" alt="image" src="https://github.com/user-attachments/assets/e0c47a6d-1912-4b56-acd5-31bcadc8ecdd" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/e0c47a6d-1912-4b56-acd5-31bcadc8ecdd" />
 

@@ -15,7 +15,7 @@ We also wanted to be able to quickly change the difficulty of the skill check,ns
 
 <img height="250" src="https://github.com/user-attachments/assets/eae22717-48e5-48dc-b8ef-94fa53a54bbb" />
 
-# Server hosting
+## Server hosting
 
 The ability to host servers, or sessions as they're called in Unreal Engine 5, comes with the engine itself, but we also use an external session plugin.
 There were issues with hosting on the local school network due to it's network ports being closed for security reasons, making testing extremely difficult.
@@ -38,10 +38,6 @@ This allowed us to more easily playtest the game on actual phones instead of eit
 8. Once joined, the device is treated as a client.
 9. If an error occurs (network issues or map loading failure), the session is destroyed.
 
-# GameManager
-
-The GameManager handles the logic for the GameLoop, players joining, players leaving, and Entity world locations
-
 ## EntitySpawning
 
 We wanted a way to easily edit the spawn transforms of the camera, enemies, and players. That’s why we have two arrays inside the GameManager that allow us to change the position, rotation, and size.
@@ -61,7 +57,8 @@ For the camera, we use the first index of the player array.
 ## GameLoop
 
 The Gameloop consists of the following GameStates: Lobby, PlayerTurn, PlayerAction and EnemyAction.
-And follows this loop
+
+It follows this loop:
 
 ```mermaid
 flowchart LR
@@ -85,22 +82,20 @@ check_end -->|yes| end_game((End Game))
 ```
 
 ### Lobby
-In this state, the host waits until players have joined the game is ready to start.
-The clients will be able to select their class/character. When this is done, the selected character is spawned in on the host's machine and placed on the position specified for the owning client.
-When all clients have chosen their character, the host gets the ability to start the game using a button on their UI.
+
+The host manages player connections and setup. Players select their class/character, after which their character is spawned on the host and positioned according to predefined spawn locations.
 
 ### PlayerTurn
-This is where the Players have their AttackScreens activated and are allowed to choose their actions to perform.
-The GameManager initiates a map called the PlayerInputQueue, giving a slot to all valid PlayerPawns to select an action to perform.
-When a client selects an action, the server checks if all slots of the InputQueue have valid choices. When this check returns true, the GameState continues to PlayerAction.
+
+The GameManager initializes a `PlayerInputQueue`, assigning each valid player a slot to submit an action. The server validates inputs as they are submitted.
 
 ### PlayerAction
-In this action, the input queue that was filled during PlayerTurn is used to perform the players' selected actions one-by-one until the queue has been run through completely.
-When all players have performed their actions, the GameState continues to EnemyAction.
+
+The queued actions are executed sequentially using the `PlayerInputQueue`, ensuring a consistent and deterministic order of execution.
 
 ### EnemyAction
-In this state, the enemy chooses their action and performs it in the same state.
-When all enemies have performed their action, the GameState goes back to PlayerTurn.
+
+In this state, the enemy chooses their action and performs it in the same state. When all enemies have performed their action, the GameState goes back to PlayerTurn.
 
 ## SessionUpdate
 Joining or leaving the game has different logic depending on the current active GameState to prevent unintended behavior from both the server and client sides.

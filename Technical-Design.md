@@ -56,8 +56,8 @@ The red box is the first transform of the array and is specifically for the host
 
 ## GameLoop
 
-The Gameloop consists of the following GameStates: Lobby, PlayerTurn, PlayerAction and EnemyTurn.
-It starts at the Lobby state, then loops through PlayerTurn, PlayerAction and EnemyTurn in that order until all players or enemies are defeated.
+The Gameloop consists of the following GameStates: Lobby, PlayerTurn, PlayerAction and EnemyAction.
+It starts at the Lobby state, then loops through PlayerTurn, PlayerAction and EnemyAction in that order until all players or enemies are defeated.
 
 ### Lobby
 In this state, the host waits until players have joined the game is ready to start.
@@ -71,9 +71,9 @@ When a client selects an action, the server checks if all slots of the InputQueu
 
 ### PlayerAction
 In this action, the input queue that was filled during PlayerTurn is used to perform the players' selected actions one-by-one until the queue has been run through completely.
-When all players have performed their actions, the GameState continues to EnemyTurn.
+When all players have performed their actions, the GameState continues to EnemyAction.
 
-### EnemyTurn
+### EnemyAction
 In this state, the enemy chooses their action and performs it in the same state.
 When all enemies have performed their action, the GameState goes back to PlayerTurn.
 

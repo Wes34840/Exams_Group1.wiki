@@ -1,10 +1,3 @@
-```mermaid
-
----
-title: Mermaid Sizing
-format:
-    revealjs
----
 
 # Width 1
 

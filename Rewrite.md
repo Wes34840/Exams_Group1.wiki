@@ -100,6 +100,7 @@ In this state, the enemy chooses their action and performs it in the same state.
 ## SessionUpdate
 Joining or leaving the game has different logic depending on the current active GameState to prevent unintended behavior from both the server and client sides.
 
+### Joining 
 ```mermaid
 %%| fig-width: 1
 flowchart LR
@@ -111,7 +112,6 @@ B -->|PlayerAction| P[Queue for Next Turn Spawn]
 B -->|EnemyAction| E[Queue for Next Turn Spawn]
 ```
 
-### Joining 
 - Lobby: 
 	- Spawns the pawn and waits until a class is chosen before greenlighting the host to start the game.
 - PlayerTurn:

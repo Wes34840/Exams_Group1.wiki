@@ -100,12 +100,11 @@ In this state, the enemy chooses their action and performs it in the same state.
 ## SessionUpdate
 Joining or leaving the game has different logic depending on the current active GameState to prevent unintended behavior from both the server and client sides.
 
-### Joining 
-```mermaid
-%%| fig-width: 1
-flowchart LR
-A((Join Request)) --> B{GameState}
+<h3 align="center">JOINING</h3>
 
+```mermaid
+flowchart TD
+A[Join Request] --> B{GameState}
 B -->|Lobby| L[Await Class Selection]
 B -->|PlayerTurn| T[Assign InputQueue Slot]
 B -->|PlayerAction| P[Queue for Next Turn Spawn]
@@ -115,11 +114,20 @@ B -->|EnemyAction| E[Queue for Next Turn Spawn]
 - Lobby: 
 	- Spawns the pawn and waits until a class is chosen before greenlighting the host to start the game.
 - PlayerTurn:
-	- Has almost the same behavior, except it skips the greenlighting dispatcher and adds the pawn to the InputQueue and waits until the joined client has chosen their class and selected their actions for the turn before moving on to the PlayerAction state.
+	- Has almost the same behavior, except it skips the greenlighting dispatcher and adds the pawn to the `InputQueue` and waits until the joined client has chosen their class and selected their actions for the turn before moving on to the PlayerAction state.
 - PlayerAction/EnemyAction:
 	- Instead of being spawned in immediately, the player is put inside of a queue that will be spawned upon the start of the next PlayerTurn state.
 
-### Leaving
+<h3 align="center">LEAVING</h3>
+
+```mermaid
+flowchart TD
+A[Leave Request] --> B{GameState}
+B -->|Lobby| L[Remove Pawn]
+B -->|PlayerTurn| T[Remove InputQueue Slot]
+B -->|PlayerAction| P[Remove Queue Entry]
+B -->|EnemyAction| E[Update Target List]
+```
 - Lobby: 
 	- Removes the client's pawn and/or character
 - PlayerTurn:
@@ -130,35 +138,3 @@ B -->|EnemyAction| E[Queue for Next Turn Spawn]
 	- Skips waiting for the player's FinishedAnimation dispatcher, even when not actively listening to it. This is to prevent the GameManager waiting forever in the situation where the removed player was performing their action.
 - EnemyAction:
 	- Removes the player's character from the available targets for the enemies to perform their attacks on.
-		
-When a player joins in and selects their class/character, it is spawned in alongside a UI element on the host's machine that links to their health values, acting as a healthbar until the player either leaves or the game ends.
-
-<img height="200" alt="GameManager event OnClientChoseClass" src="https://github.com/user-attachments/assets/0fc6ff1b-21ba-4de2-a346-a860062e4273" />
-<img height="200" alt="HostUI event InitPlayerHealthDisplay" src="https://github.com/user-attachments/assets/eb9450a7-febc-4f35-a239-3f5075b69ba1" />
-
-# Health component
-
-The health system is a simple component that is implemented on BP_BaseEntity.
-It has functions to Set, get and change the Current- and MaxHealth variables.
-
-<img height="301" alt="image" src="https://github.com/user-attachments/assets/01aae086-ce34-4eb3-a72d-54747770d0f8" />
-
-It also has a damage resistance variable that is taken into account when the ApplyHealthChange function is called and the Amount parameter is a negative integer.
-
-# Health display
-
-The healthbars in the game function off of a single base class that houses all of the logic for setting defaults, linking to entities and updating the health value, but no visual.
-The healthbars shown in-game inherit from it, while having their own designs that don't get muddied up by any widgets from the base class.
-
-Logic inside of base class
-
-<img width="700" alt="Logic inside of base class" src="https://github.com/user-attachments/assets/224d32ca-0ed8-47ff-9c74-2764bcc0974e" />
-
-Design in Children
-
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/b425d08d-061b-42ec-bb80-be8fc4f1f5cd" />
-
-Children set the refs updated by the parent's logic to the desired UI elements
-
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/e0c47a6d-1912-4b56-acd5-31bcadc8ecdd" />
-

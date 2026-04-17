@@ -61,7 +61,28 @@ For the camera, we use the first index of the player array.
 ## GameLoop
 
 The Gameloop consists of the following GameStates: Lobby, PlayerTurn, PlayerAction and EnemyAction.
-It starts at the Lobby state, then loops through PlayerTurn, PlayerAction and EnemyAction in that order until all players or enemies are defeated.
+And follows this loop
+
+```mermaid
+flowchart TD
+lobby((Lobby)) -->|all players ready| start_game(Start Game)
+start_game --> playerturn(Player Turn)
+
+playerturn -->|players choose actions| check_inputs{All players have select move?}
+check_inputs -->|no| playerturn
+check_inputs -->|yes| playeraction(Player Action)
+
+playeraction -->|execute player action| player_done{All players attacked?}
+player_done -->|no| playeraction
+player_done -->|yes| enemyaction(Enemy Action)
+
+enemyaction -->|execute enemy action| enemy_done{All enemies attacked?}
+enemy_done -->|no| enemyaction
+enemy_done -->|yes| check_end{All players or enemies defeated?}
+
+check_end -->|no| playerturn
+check_end -->|yes| end_game((End Game))
+```
 
 ### Lobby
 In this state, the host waits until players have joined the game is ready to start.

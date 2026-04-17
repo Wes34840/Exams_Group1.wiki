@@ -100,7 +100,7 @@ In this state, the enemy chooses their action and performs it in the same state.
 ## SessionUpdate
 Joining or leaving the game has different logic depending on the current active GameState to prevent unintended behavior from both the server and client sides.
 
-<h3 align="center">JOINING</h3>
+<h2 align="center">JOINING</h2>
 
 ```mermaid
 flowchart TD
@@ -118,7 +118,7 @@ B -->|EnemyAction| E[Queue for Next Turn Spawn]
 - PlayerAction/EnemyAction:
 	- Instead of being spawned in immediately, the player is put inside of a queue that will be spawned upon the start of the next PlayerTurn state.
 
-<h3 align="center">LEAVING</h3>
+<h2 align="center">LEAVING</h2>
 
 ```mermaid
 flowchart TD

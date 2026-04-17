@@ -8,27 +8,17 @@ That's where the [AdvancedSession plugin](https://vreue4.com/advanced-sessions-b
 It allows us to give parameters to the CreateSession function in blueprints instead of having to do it in C++, it also allows us to "advertise" our session on any network, even a mobile hotspot.
 This allowed us to more easily playtest the game on actual phones instead of either constantly playing in-editor, which could cause us to miss bugs that are obvious on actual mobile hardware, or moving our entire setup to a place closer to a network that did have open ports but was too far away to connect to.
 
-<img height="300" alt="Image of the difference between default CreateSession and CreateAdvancedSession" src="https://github.com/user-attachments/assets/add8859e-f529-4fde-8d06-d32e1c8151bb" />
+<img width="500" src="https://github.com/user-attachments/assets/af56d0c7-ab1b-4529-a48c-3e9a49146273" />
 
-Sessions are hosted by clicking the "Create Session" button and inputting the session name.
-When a client clicks on the "Join Session" button, the application starts searching the connected network for active sessions. When finished getting these sessions, it displays them in a series of buttons using the session's name as identifier.
-
-The host inputting their session name
-
-<img height="250" alt="Image of host on the InputSessionName screen" src="https://github.com/user-attachments/assets/7a568e16-2e4f-4421-90cc-f4b8df8741a9" />
-
-The client sees the sessions displayed with the specified names
-
-<img height="250" alt="image" src="https://github.com/user-attachments/assets/fbadaad0-be61-437d-b314-20546434bc32" />
-
-When clicking on this button, it attempts to join the session. When completed, the device that joined the session is always treated as a client.
-When an error occurs due to either the network or traveling towards the correct map fails, the session is destroyed and every connected client is returned to the starting screen.
-
-<img height="300" alt="Image of network handling events" src="https://github.com/user-attachments/assets/86761a8a-5d09-4805-80ab-76d43d2e98ee" />
-
-# GameMode
-
-The Gamemode blueprint we use is only used as a way to handle notifying the GameManager that a player has joined or left the session.
+1. Click the "Create Session" button.
+2. Enter a session name to host a session.
+3. On another device, click the "Join Session" button.
+4. The application searches the network for active sessions.
+5. After the search is complete, available sessions are displayed as buttons using their names.
+6. Select a session by clicking its button.
+7. The application attempts to join the selected session.
+8. Once joined, the device is treated as a client.
+9. If an error occurs (e.g., network issues or map loading failure), the session is destroyed.
 
 # GameManager
 

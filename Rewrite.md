@@ -1,3 +1,19 @@
+The technical design is the description of how a feature is made, such as the systems, logic, dependencies and required components behind it, so it is clear how it is going to be implemented.
+
+## SkillCheck Widget
+For the skill check, we wanted to have a system where we can easily edit the visuals. The system for creating the material works like this:<br>
+1. Create the bar donut and take out a slice.
+2. Add the small donut in the middle of the bar.
+3. Create another small donut and take out a slice.
+4. Take a slice from the newly created donut and subtract it from the total.
+
+<img height="250" src="https://github.com/user-attachments/assets/ff8c642d-508e-42d2-9bf1-24f0efa3c63a" />
+<img width="30" height="250" alt="Transparent" src="https://github.com/user-attachments/assets/7a8f7989-f488-4e30-9868-23de510dbe7a" />
+<img height="250" src="https://github.com/user-attachments/assets/45a2b8e9-af37-445e-89e2-40b94537b186" />
+
+We also wanted to be able to quickly change the difficulty of the skill check,nso we added sliders and a test button in the editor to test the values.bThe arrow rotation works by using Unreal’s transform settings, setting the pivot and position so that the rotation happens on the left side of the images instead of the middle. When we want to start rotation, we start a timer on a loop that adds to the angle of the image to simulate rotation. When the arrow stops, we have a simple event dispatcher that sends out the result.
+
+<img height="250" src="https://github.com/user-attachments/assets/eae22717-48e5-48dc-b8ef-94fa53a54bbb" />
 
 # Server hosting
 
@@ -8,7 +24,9 @@ That's where the [AdvancedSession plugin](https://vreue4.com/advanced-sessions-b
 It allows us to give parameters to the CreateSession function in blueprints instead of having to do it in C++, it also allows us to "advertise" our session on any network, even a mobile hotspot.
 This allowed us to more easily playtest the game on actual phones instead of either constantly playing in-editor, which could cause us to miss bugs that are obvious on actual mobile hardware, or moving our entire setup to a place closer to a network that did have open ports but was too far away to connect to.
 
-<img width="500" src="https://github.com/user-attachments/assets/af56d0c7-ab1b-4529-a48c-3e9a49146273" />
+<img height="300" src="https://github.com/user-attachments/assets/63117609-e230-47ec-af1c-c5e9d8088306" />
+<img height="300" width="30" src="https://github.com/user-attachments/assets/7a8f7989-f488-4e30-9868-23de510dbe7a" />
+<img height="300" src="https://github.com/user-attachments/assets/5460c9d7-03a1-4993-9d90-c9e41fc1887d" />
 
 1. Click the "Create Session" button.
 2. Enter a session name to host a session.
@@ -18,7 +36,7 @@ This allowed us to more easily playtest the game on actual phones instead of eit
 6. Select a session by clicking its button.
 7. The application attempts to join the selected session.
 8. Once joined, the device is treated as a client.
-9. If an error occurs (e.g., network issues or map loading failure), the session is destroyed.
+9. If an error occurs (network issues or map loading failure), the session is destroyed.
 
 # GameManager
 
@@ -26,9 +44,10 @@ The GameManager handles most of the logic of the GameLoop, players joining, play
 The transforms for determining where the player pawns are placed are specified here as well.
 The red box is the first transform of the array and is specifically for the host machine's pawn
 
-<img height="300" alt="Displayed player spawn transform" src="https://github.com/user-attachments/assets/d32e72cd-8671-4f05-b0c5-99c1f30274be" />
+<img height="350" alt="Transforms" src="https://github.com/user-attachments/assets/da6639d5-ef6f-4c2b-bf09-06e829b2bad9" />
+<img width="30" height="250" alt="Transparent" src="https://github.com/user-attachments/assets/7a8f7989-f488-4e30-9868-23de510dbe7a" />
+<img height="350" src="https://github.com/user-attachments/assets/f09892e1-308f-4fb2-a627-73de5114c636" />
 
-<img height="300" alt="Data for the pawn spawn set in the inspector" src="https://github.com/user-attachments/assets/5a0cd032-be05-40cb-a84a-b22f26dd2558" />
 
 ## GameLoop
 

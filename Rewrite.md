@@ -64,7 +64,7 @@ The Gameloop consists of the following GameStates: Lobby, PlayerTurn, PlayerActi
 And follows this loop
 
 ```mermaid
-flowchart TD
+flowchart TR
 lobby((Lobby)) -->|all players ready| start_game(Start Game)
 start_game --> playerturn(Player Turn)
 

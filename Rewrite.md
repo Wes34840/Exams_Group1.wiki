@@ -99,8 +99,16 @@ In this state, the enemy chooses their action and performs it in the same state.
 
 ## SessionUpdate
 Joining or leaving the game has different logic depending on the current active GameState to prevent unintended behavior from both the server and client sides.
-<img height="200" alt="Image of the OnPlayerJoin event" src="https://github.com/user-attachments/assets/22b7ebf6-d8d9-4969-aa98-4969211d4a03" />
-<img height="200" alt="Image of the OnPlayerLeave event" src="https://github.com/user-attachments/assets/2b7e43a6-1902-4164-b8f6-97cf93f60e53" />
+
+```mermaid
+flowchart LR
+A[Join Request] --> B{GameState}
+
+B -->|Lobby| L[Spawn Pawn, Await Class Selection]
+B -->|PlayerTurn| T[Spawn Pawn + Assign InputQueue Slot]
+B -->|PlayerAction| P[Queue for Next Turn Spawn]
+B -->|EnemyAction| E[Queue for Next Turn Spawn]
+```
 
 ### Joining 
 - Lobby: 

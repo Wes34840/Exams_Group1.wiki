@@ -7,9 +7,9 @@ For the skill check, we wanted to have a system where we can easily edit the vis
 3. Create another small donut and take out a slice.
 4. Take a slice from the newly created donut and subtract it from the total.
 
-<img height="200" src="https://github.com/user-attachments/assets/ff8c642d-508e-42d2-9bf1-24f0efa3c63a" />
+<img height="250" src="https://github.com/user-attachments/assets/ff8c642d-508e-42d2-9bf1-24f0efa3c63a" />
 <img width="30" height="200" alt="Transparent" src="https://github.com/user-attachments/assets/7a8f7989-f488-4e30-9868-23de510dbe7a" />
-<img height="200" src="https://github.com/user-attachments/assets/45a2b8e9-af37-445e-89e2-40b94537b186" />
+<img height="250" src="https://github.com/user-attachments/assets/45a2b8e9-af37-445e-89e2-40b94537b186" />
 
 We also wanted to be able to quickly change the difficulty of the skill check,nso we added sliders and a test button in the editor to test the values.bThe arrow rotation works by using Unreal’s transform settings, setting the pivot and position so that the rotation happens on the left side of the images instead of the middle. When we want to start rotation, we start a timer on a loop that adds to the angle of the image to simulate rotation. When the arrow stops, we have a simple event dispatcher that sends out the result.
 
@@ -44,9 +44,9 @@ The GameManager handles most of the logic of the GameLoop, players joining, play
 The transforms for determining where the player pawns are placed are specified here as well.
 The red box is the first transform of the array and is specifically for the host machine's pawn
 
-<img height="350" alt="Transforms" src="https://github.com/user-attachments/assets/da6639d5-ef6f-4c2b-bf09-06e829b2bad9" />
+<img height="300" alt="Transforms" src="https://github.com/user-attachments/assets/da6639d5-ef6f-4c2b-bf09-06e829b2bad9" />
 <img width="30" height="250" alt="Transparent" src="https://github.com/user-attachments/assets/7a8f7989-f488-4e30-9868-23de510dbe7a" />
-<img height="350" src="https://github.com/user-attachments/assets/f09892e1-308f-4fb2-a627-73de5114c636" />
+<img height="300" src="https://github.com/user-attachments/assets/f09892e1-308f-4fb2-a627-73de5114c636" />
 
 
 ## GameLoop

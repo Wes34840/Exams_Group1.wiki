@@ -40,9 +40,18 @@ This allowed us to more easily playtest the game on actual phones instead of eit
 
 # GameManager
 
-The GameManager handles most of the logic of the GameLoop, players joining, players leaving and players spawning their chosen characters.
-The transforms for determining where the player pawns are placed are specified here as well.
-The red box is the first transform of the array and is specifically for the host machine's pawn
+The GameManager handles the logic for the GameLoop, players joining, players leaving, and Entity world locations
+
+## EntitySpawning
+
+We wanted a way to easily edit the spawn transforms of the camera, enemies, and players. That’s why we have two arrays inside the GameManager that allow us to change the position, rotation, and size.
+
+- Blue squares are players
+- Red squares are enemies
+- White square is the camera
+
+For enemies, we added a class type so we can also easily change what enemy spawns at that location.  
+For the camera, we use the first index of the player array.
 
 <img height="300" alt="Transforms" src="https://github.com/user-attachments/assets/da6639d5-ef6f-4c2b-bf09-06e829b2bad9" />
 <img width="30" height="250" alt="Transparent" src="https://github.com/user-attachments/assets/7a8f7989-f488-4e30-9868-23de510dbe7a" />

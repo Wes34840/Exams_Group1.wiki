@@ -16,6 +16,7 @@
 |Sprite|SP_
 |Niagara System|NS_
 |Animation Blueprint|ABP_
+|Paper Flipbook|FB_
 
 ## 2. NO N-GONS
 

@@ -101,11 +101,12 @@ In this state, the enemy chooses their action and performs it in the same state.
 Joining or leaving the game has different logic depending on the current active GameState to prevent unintended behavior from both the server and client sides.
 
 ```mermaid
+%%| fig-width: 1
 flowchart LR
-A[Join Request] --> B{GameState}
+A((Join Request)) --> B{GameState}
 
-B -->|Lobby| L[Spawn Pawn, Await Class Selection]
-B -->|PlayerTurn| T[Spawn Pawn + Assign InputQueue Slot]
+B -->|Lobby| L[Await Class Selection]
+B -->|PlayerTurn| T[Assign InputQueue Slot]
 B -->|PlayerAction| P[Queue for Next Turn Spawn]
 B -->|EnemyAction| E[Queue for Next Turn Spawn]
 ```

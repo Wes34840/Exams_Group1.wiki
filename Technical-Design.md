@@ -1,7 +1,7 @@
 The technical design is the description of how a feature is made, such as the systems, logic, dependencies and required components behind it, so it is clear how it is going to be implemented.
 
 ## SkillCheck Widget
-* For the skill check, we wanted to have a system where we can easily edit the visuals. The system for creating the material works like this:<br>
+For the skill check, we wanted to have a system where we can easily edit the visuals. The system for creating the material works like this:<br>
 1. Create the bar donut and take out a slice.
 2. Add the small donut in the middle of the bar.
 3. Create another small donut and take out a slice.
@@ -29,10 +29,12 @@ This allowed us to more easily playtest the game on actual phones instead of eit
 Sessions are hosted by clicking the "Create Session" button and inputting the session name.
 When a client clicks on the "Join Session" button, the application starts searching the connected network for active sessions. When finished getting these sessions, it displays them in a series of buttons using the session's name as identifier.
 
-The host inputting their session name <br>
+The host inputting their session name
+
 <img height="250" alt="Image of host on the InputSessionName screen" src="https://github.com/user-attachments/assets/7a568e16-2e4f-4421-90cc-f4b8df8741a9" />
 
-The client sees the sessions displayed with the specified names <br>
+The client sees the sessions displayed with the specified names
+
 <img height="250" alt="image" src="https://github.com/user-attachments/assets/fbadaad0-be61-437d-b314-20546434bc32" />
 
 When clicking on this button, it attempts to join the session. When completed, the device that joined the session is always treated as a client.
@@ -79,10 +81,8 @@ When all enemies have performed their action, the GameState goes back to PlayerT
 
 ## SessionUpdate
 Joining or leaving the game has different logic depending on the current active GameState to prevent unintended behavior from both the server and client sides.
-
-<img width="400" alt="Image of the OnPlayerJoin event" src="https://github.com/user-attachments/assets/65d217d1-ae27-43f0-b0b7-de816ff95bd3" /> 
-<img width="400" alt="Image of the OnPlayerLeave event"src="https://github.com/user-attachments/assets/eb33268c-93ad-4026-abf5-c35203d9c234" />
-
+<img height="200" alt="Image of the OnPlayerJoin event" src="https://github.com/user-attachments/assets/22b7ebf6-d8d9-4969-aa98-4969211d4a03" />
+<img height="200" alt="Image of the OnPlayerLeave event" src="https://github.com/user-attachments/assets/2b7e43a6-1902-4164-b8f6-97cf93f60e53" />
 
 ### Joining 
 - Lobby: 
@@ -106,13 +106,14 @@ Joining or leaving the game has different logic depending on the current active 
 		
 When a player joins in and selects their class/character, it is spawned in alongside a UI element on the host's machine that links to their health values, acting as a healthbar until the player either leaves or the game ends.
 
-<img width="400" alt="GameManager event OnClientChoseClass" src="https://github.com/user-attachments/assets/0fc6ff1b-21ba-4de2-a346-a860062e4273" />
-<img width="600" alt="HostUI event InitPlayerHealthDisplay" src="https://github.com/user-attachments/assets/eb9450a7-febc-4f35-a239-3f5075b69ba1" />
+<img height="200" alt="GameManager event OnClientChoseClass" src="https://github.com/user-attachments/assets/0fc6ff1b-21ba-4de2-a346-a860062e4273" />
+<img height="200" alt="HostUI event InitPlayerHealthDisplay" src="https://github.com/user-attachments/assets/eb9450a7-febc-4f35-a239-3f5075b69ba1" />
 
 # Health component
 
 The health system is a simple component that is implemented on BP_BaseEntity.
 It has functions to Set, get and change the Current- and MaxHealth variables.
+
 <img height="301" alt="image" src="https://github.com/user-attachments/assets/01aae086-ce34-4eb3-a72d-54747770d0f8" />
 
 It also has a damage resistance variable that is taken into account when the ApplyHealthChange function is called and the Amount parameter is a negative integer.
@@ -122,12 +123,15 @@ It also has a damage resistance variable that is taken into account when the App
 The healthbars in the game function off of a single base class that houses all of the logic for setting defaults, linking to entities and updating the health value, but no visual.
 The healthbars shown in-game inherit from it, while having their own designs that don't get muddied up by any widgets from the base class.
 
-Logic inside of base class <br>
+Logic inside of base class
+
 <img width="700" alt="Logic inside of base class" src="https://github.com/user-attachments/assets/224d32ca-0ed8-47ff-9c74-2764bcc0974e" />
 
-Design in Children <br>
+Design in Children
+
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/b425d08d-061b-42ec-bb80-be8fc4f1f5cd" />
 
 Children set the refs updated by the parent's logic to the desired UI elements
+
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/e0c47a6d-1912-4b56-acd5-31bcadc8ecdd" />
 

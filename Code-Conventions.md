@@ -12,6 +12,8 @@
 |Components(Blueprint/Actor)|Comp_|
 |Curve Float/Linear Color/Table/Vector|Curve_|
 |Data Table|DT_|
+|Primary Data Asset| PDA_
+|Data Asset| DA_
 |Physical Material|PM_|
 |Particle System|PS_|
 |Physics Asset|Phys_|

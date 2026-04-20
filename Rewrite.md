@@ -13,7 +13,10 @@ For the skill check, we wanted to have a system where we can easily edit the vis
 
 We also wanted to be able to quickly change the difficulty of the skill check, so we added sliders and a test button in the editor to test the values. The arrow rotation works by using Unreal’s transform settings, setting the pivot and position so that the rotation happens on the left side of the images instead of the middle. When we want to start rotating, we start a timer on a loop that adds to the angle of the image to simulate rotation. When the arrow stops, we have a simple event dispatcher that sends out the result.
 
-<img height="250" src="https://github.com/user-attachments/assets/eae22717-48e5-48dc-b8ef-94fa53a54bbb" />
+<img width="450" src="https://github.com/user-attachments/assets/8e641a67-8086-461a-af09-7116d7a6b088" /><br>
+
+<img width="450" src="https://github.com/user-attachments/assets/eae22717-48e5-48dc-b8ef-94fa53a54bbb" />
+
 
 ## Server hosting
 

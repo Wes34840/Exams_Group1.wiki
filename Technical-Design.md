@@ -8,14 +8,17 @@ For the skill check, we wanted to have a system where we can easily edit the vis
 4. Take a slice from the newly created donut and subtract it from the total.
 
 <img height="250" src="https://github.com/user-attachments/assets/ff8c642d-508e-42d2-9bf1-24f0efa3c63a" />
-<img width="30" height="250" alt="Transparent" src="https://github.com/user-attachments/assets/7a8f7989-f488-4e30-9868-23de510dbe7a" />
+<img width="30" height="200" alt="Transparent" src="https://github.com/user-attachments/assets/7a8f7989-f488-4e30-9868-23de510dbe7a" />
 <img height="250" src="https://github.com/user-attachments/assets/45a2b8e9-af37-445e-89e2-40b94537b186" />
 
-We also wanted to be able to quickly change the difficulty of the skill check,nso we added sliders and a test button in the editor to test the values.bThe arrow rotation works by using Unreal’s transform settings, setting the pivot and position so that the rotation happens on the left side of the images instead of the middle. When we want to start rotation, we start a timer on a loop that adds to the angle of the image to simulate rotation. When the arrow stops, we have a simple event dispatcher that sends out the result.
+We also wanted to be able to quickly change the difficulty of the skill check, so we added sliders and a test button in the editor to test the values. The arrow rotation works by using Unreal’s transform settings, setting the pivot and position so that the rotation happens on the left side of the images instead of the middle. When we want to start rotating, we start a timer on a loop that adds to the angle of the image to simulate rotation. When the arrow stops, we have a simple event dispatcher that sends out the result.
 
-<img height="250" src="https://github.com/user-attachments/assets/eae22717-48e5-48dc-b8ef-94fa53a54bbb" />
+<img width="450" src="https://github.com/user-attachments/assets/8e641a67-8086-461a-af09-7116d7a6b088" /><br>
 
-# Server hosting
+<img width="450" src="https://github.com/user-attachments/assets/eae22717-48e5-48dc-b8ef-94fa53a54bbb" />
+
+
+## Server hosting
 
 The ability to host servers, or sessions as they're called in Unreal Engine 5, comes with the engine itself, but we also use an external session plugin.
 There were issues with hosting on the local school network due to it's network ports being closed for security reasons, making testing extremely difficult.
@@ -24,75 +27,110 @@ That's where the [AdvancedSession plugin](https://vreue4.com/advanced-sessions-b
 It allows us to give parameters to the CreateSession function in blueprints instead of having to do it in C++, it also allows us to "advertise" our session on any network, even a mobile hotspot.
 This allowed us to more easily playtest the game on actual phones instead of either constantly playing in-editor, which could cause us to miss bugs that are obvious on actual mobile hardware, or moving our entire setup to a place closer to a network that did have open ports but was too far away to connect to.
 
-<img height="300" alt="Image of the difference between default CreateSession and CreateAdvancedSession" src="https://github.com/user-attachments/assets/add8859e-f529-4fde-8d06-d32e1c8151bb" />
+<img height="300" src="https://github.com/user-attachments/assets/63117609-e230-47ec-af1c-c5e9d8088306" />
+<img height="300" width="30" src="https://github.com/user-attachments/assets/7a8f7989-f488-4e30-9868-23de510dbe7a" />
+<img height="300" src="https://github.com/user-attachments/assets/5460c9d7-03a1-4993-9d90-c9e41fc1887d" />
 
-Sessions are hosted by clicking the "Create Session" button and inputting the session name.
-When a client clicks on the "Join Session" button, the application starts searching the connected network for active sessions. When finished getting these sessions, it displays them in a series of buttons using the session's name as identifier.
+1. Click the "Create Session" button.
+2. Enter a session name to host a session.
+3. On another device, click the "Join Session" button.
+4. The application searches the network for active sessions.
+5. After the search is complete, available sessions are displayed as buttons using their names.
+6. Select a session by clicking its button.
+7. The application attempts to join the selected session.
+8. Once joined, the device is treated as a client.
+9. If an error occurs (network issues or map loading failure), the session is destroyed.
 
-The host inputting their session name
+## EntitySpawning
 
-<img height="250" alt="Image of host on the InputSessionName screen" src="https://github.com/user-attachments/assets/7a568e16-2e4f-4421-90cc-f4b8df8741a9" />
+We wanted a way to easily edit the spawn transforms of the camera, enemies, and players. That’s why we have two arrays inside the GameManager that allow us to change the position, rotation, and size.
 
-The client sees the sessions displayed with the specified names
+- Blue squares are players
+- Red squares are enemies
+- White square is the camera
 
-<img height="250" alt="image" src="https://github.com/user-attachments/assets/fbadaad0-be61-437d-b314-20546434bc32" />
+For enemies, we added a class type so we can also easily change what enemy spawns at that location.  
+For the camera, we use the first index of the player array.
 
-When clicking on this button, it attempts to join the session. When completed, the device that joined the session is always treated as a client.
-When an error occurs due to either the network or traveling towards the correct map fails, the session is destroyed and every connected client is returned to the starting screen.
+<img height="300" alt="Transforms" src="https://github.com/user-attachments/assets/da6639d5-ef6f-4c2b-bf09-06e829b2bad9" />
+<img width="30" height="250" alt="Transparent" src="https://github.com/user-attachments/assets/7a8f7989-f488-4e30-9868-23de510dbe7a" />
+<img height="300" src="https://github.com/user-attachments/assets/3422a096-71c3-432b-851a-cdd7c8150907" />
 
-<img height="300" alt="Image of network handling events" src="https://github.com/user-attachments/assets/86761a8a-5d09-4805-80ab-76d43d2e98ee" />
-
-# GameMode
-
-The Gamemode blueprint we use is only used as a way to handle notifying the GameManager that a player has joined or left the session.
-
-# GameManager
-
-The GameManager handles most of the logic of the GameLoop, players joining, players leaving and players spawning their chosen characters.
-The transforms for determining where the player pawns are placed are specified here as well.
-The red box is the first transform of the array and is specifically for the host machine's pawn
-
-<img height="300" alt="Displayed player spawn transform" src="https://github.com/user-attachments/assets/d32e72cd-8671-4f05-b0c5-99c1f30274be" />
-
-<img height="300" alt="Data for the pawn spawn set in the inspector" src="https://github.com/user-attachments/assets/5a0cd032-be05-40cb-a84a-b22f26dd2558" />
 
 ## GameLoop
 
 The Gameloop consists of the following GameStates: Lobby, PlayerTurn, PlayerAction and EnemyAction.
-It starts at the Lobby state, then loops through PlayerTurn, PlayerAction and EnemyAction in that order until all players or enemies are defeated.
+
+It follows this loop:
+
+```mermaid
+flowchart LR
+lobby((Lobby)) -->|all players ready| start_game(Start Game)
+start_game --> playerturn(Player Turn)
+
+playerturn -->|players choose actions| check_inputs{All players have select move?}
+check_inputs -->|no| playerturn
+check_inputs -->|yes| playeraction(Player Action)
+
+playeraction -->|execute player action| player_done{All players attacked?}
+player_done -->|no| playeraction
+player_done -->|yes| enemyaction(Enemy Action)
+
+enemyaction -->|execute enemy action| enemy_done{All enemies attacked?}
+enemy_done -->|no| enemyaction
+enemy_done -->|yes| check_end{All players or enemies defeated?}
+
+check_end -->|no| playerturn
+check_end -->|yes| end_game((End Game))
+```
 
 ### Lobby
-In this state, the host waits until players have joined the game is ready to start.
-The clients will be able to select their class/character. When this is done, the selected character is spawned in on the host's machine and placed on the position specified for the owning client.
-When all clients have chosen their character, the host gets the ability to start the game using a button on their UI.
+
+The host manages player connections and setup. Players select their class/character, after which their character is spawned on the host and positioned according to predefined spawn locations.
 
 ### PlayerTurn
-This is where the Players have their AttackScreens activated and are allowed to choose their actions to perform.
-The GameManager initiates a map called the PlayerInputQueue, giving a slot to all valid PlayerPawns to select an action to perform.
-When a client selects an action, the server checks if all slots of the InputQueue have valid choices. When this check returns true, the GameState continues to PlayerAction.
+
+The GameManager initializes a `PlayerInputQueue`, assigning each valid player a slot to submit an action. The server validates inputs as they are submitted.
 
 ### PlayerAction
-In this action, the input queue that was filled during PlayerTurn is used to perform the players' selected actions one-by-one until the queue has been run through completely.
-When all players have performed their actions, the GameState continues to EnemyAction.
+
+The queued actions are executed sequentially using the `PlayerInputQueue`, ensuring a consistent and deterministic order of execution.
 
 ### EnemyAction
-In this state, the enemy chooses their action and performs it in the same state.
-When all enemies have performed their action, the GameState goes back to PlayerTurn.
+
+In this state, the enemy chooses their action and performs it in the same state. When all enemies have performed their action, the GameState goes back to PlayerTurn.
 
 ## SessionUpdate
 Joining or leaving the game has different logic depending on the current active GameState to prevent unintended behavior from both the server and client sides.
-<img height="200" alt="Image of the OnPlayerJoin event" src="https://github.com/user-attachments/assets/22b7ebf6-d8d9-4969-aa98-4969211d4a03" />
-<img height="200" alt="Image of the OnPlayerLeave event" src="https://github.com/user-attachments/assets/2b7e43a6-1902-4164-b8f6-97cf93f60e53" />
 
-### Joining 
+<h2 align="center">JOINING</h2>
+
+```mermaid
+flowchart TD
+A[Join Request] --> B{GameState}
+B -->|Lobby| L[Await Class Selection]
+B -->|PlayerTurn| T[Assign InputQueue Slot]
+B -->|PlayerAction| P[Queue for Next Turn Spawn]
+B -->|EnemyAction| E[Queue for Next Turn Spawn]
+```
+
 - Lobby: 
 	- Spawns the pawn and waits until a class is chosen before greenlighting the host to start the game.
 - PlayerTurn:
-	- Has almost the same behavior, except it skips the greenlighting dispatcher and adds the pawn to the InputQueue and waits until the joined client has chosen their class and selected their actions for the turn before moving on to the PlayerAction state.
+	- Has almost the same behavior, except it skips the greenlighting dispatcher and adds the pawn to the `InputQueue` and waits until the joined client has chosen their class and selected their actions for the turn before moving on to the PlayerAction state.
 - PlayerAction/EnemyAction:
 	- Instead of being spawned in immediately, the player is put inside of a queue that will be spawned upon the start of the next PlayerTurn state.
 
-### Leaving
+<h2 align="center">LEAVING</h2>
+
+```mermaid
+flowchart TD
+A[Leave Request] --> B{GameState}
+B -->|Lobby| L[Remove Pawn]
+B -->|PlayerTurn| T[Remove InputQueue Slot]
+B -->|PlayerAction| P[Remove Queue Entry]
+B -->|EnemyAction| E[Update Target List]
+```
 - Lobby: 
 	- Removes the client's pawn and/or character
 - PlayerTurn:
@@ -103,11 +141,6 @@ Joining or leaving the game has different logic depending on the current active 
 	- Skips waiting for the player's FinishedAnimation dispatcher, even when not actively listening to it. This is to prevent the GameManager waiting forever in the situation where the removed player was performing their action.
 - EnemyAction:
 	- Removes the player's character from the available targets for the enemies to perform their attacks on.
-		
-When a player joins in and selects their class/character, it is spawned in alongside a UI element on the host's machine that links to their health values, acting as a healthbar until the player either leaves or the game ends.
-
-<img height="200" alt="GameManager event OnClientChoseClass" src="https://github.com/user-attachments/assets/0fc6ff1b-21ba-4de2-a346-a860062e4273" />
-<img height="200" alt="HostUI event InitPlayerHealthDisplay" src="https://github.com/user-attachments/assets/eb9450a7-febc-4f35-a239-3f5075b69ba1" />
 
 # Health component
 

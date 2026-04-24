@@ -19,7 +19,7 @@ Gisteren:
 * Begonnen aan concepten maken voor character designs.
 * Concepten gemaakt voor Ranged Character.
 * Taken verdeelt tussen Devs en Artists.
-* Feedback gevraagd van Felis voor concept design (Ranged Character).
+* Feedback gevraagd van Olesia voor concept design (Ranged Character).
 
 Vandaag:
 * Concept afronden van Ranged Character
@@ -85,12 +85,12 @@ Gisteren:
 * Gewerkt aan concepten maken voor de Melee Character.
 * Besproken met de team welke concepten het beste uitzien.
 * Besloten om elementen uit de concept 2 als basis te gebruiken, maar wel wat elementen combineert van concept 4.
-* Verder gewerkt met de gekozen basis concept. En samen met Felis gediscussieerd over welke elementen leuk zijn en welke kleuren tryout het beste eruit ziet.
+* Verder gewerkt met de gekozen basis concept. En samen met Olesia gediscussieerd over welke elementen leuk zijn en welke kleuren tryout het beste eruit ziet.
 * Gewerkt aan Ranged Character concept met de gekozen basis concept.
 
 Vandaag:
 * Concept Ranged Character afmaken.
-* Met Felis design keuzes nog bespreken.
+* Met Olesia design keuzes nog bespreken.
  
 ***
 
@@ -124,7 +124,7 @@ Gisteren:
 Vandaag:
 * laatste art dingetjes van de functional design document erin zetten zodat Dylan het later kan mailen
 * even kijken of ik nog wat in de trello kan zetten voor sprint 1
-* als Felis klaar is met de environment sketch, aan de blockout/model beginnen van de environment
+* als Olesia klaar is met de environment sketch, aan de blockout/model beginnen van de environment
 
 ***
 
@@ -219,7 +219,7 @@ Vorige keer:
 
 Vandaag:
 * Bespreken met de artists waar ik verder kan gaan werken.
-* Wachten tot Felis een moodboard voor de Melee karakter afmaakt en door stuurt.
+* Wachten tot Olesia een moodboard voor de Melee karakter afmaakt en door stuurt.
 * Met  de gegeven moodboard verder werken aan de concept voor de Melee karakter.
 
 ***

@@ -27,7 +27,6 @@ We hebben overlegd over de codeconventies voor print strings. Bij ons stagebedri
 
 Daarnaast wilden we blauw toevoegen voor extra messages.
 
-
 # 10/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings)
 ### Meeting: Sprint 1 review
 
@@ -47,6 +46,7 @@ What are we going to focus on
 - Try to find a way to edit the Enemy designs to make them both fit the Y2K style and remain scary
 - We are going to edit the environment effects (I.E. Post-Process, Lighting, etc)
 
+***
 
 ### Meeting: with the client after sprint review
 

@@ -46,7 +46,7 @@ Tijdens de sprint review laten we zien wat we hebben bereikt in de afgelopen spr
 
 ## Sprint 2 
 * Hier is onze sprint 2 [PowerPoint](https://mediacollegeamsterdam-my.sharepoint.com/:p:/g/personal/31801_ma-web_nl/IQAk6oAJ56zsS5KTXPnc1azoARjYai2vJzvjuuR2auGMgWM?e=uPTiks)
-* Hier onze [Sprint 1 Debriefing]()
+* Hier onze [Sprint 1 Debriefing](
 
 
 # Sprint retro

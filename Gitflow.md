@@ -25,7 +25,7 @@ We follow a 3-part versioning system: `{0}.{1}.{2}`
 
 **Example:**
 
-- `1.5.0` → public release with weekly features  
+- `1.5.0` → public release with new features  
 - `0.6.1` → bugfix only
 
 ---
@@ -58,7 +58,7 @@ How to Test:
 ```
 
 - Only after approval, merge into `develop`.  
-- **Release branches** are created weekly from `develop`. All changes in that sprint go into the release.
+- **Release branches** are created every sprint from `develop`. All changes in that sprint go into the release.
 
 ### Code Review
 
@@ -88,7 +88,7 @@ Fixed missing categories, and spelling mistakes
 
 1. At the end of the sprint, create a **release branch** from `develop`:
 ```
-release/{weekly-version}
+release/{date}
 ```
 2. QA test the release branch.  
 3. Merge release branch into `main`.  

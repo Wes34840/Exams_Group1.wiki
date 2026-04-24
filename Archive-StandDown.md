@@ -693,9 +693,9 @@ Vandaag:
 * Aanpassingen aan Mimi gedaan (klaar) zal later inkleuren als 3d model klaar is omdat niet honderd ptocent zal aangepaast, afhankelijk van tijd
 * sketch aan redesign van Orbit gemaakt
 * Vash gegolpen met 3d model design
-<img height="500" alt="image" src="https://github.com/user-attachments/assets/c89b4332-905e-45b3-bdbe-22c257b1b7c9" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/c89b4332-905e-45b3-bdbe-22c257b1b7c9" />
 
-<img height="500" alt="image" src="https://github.com/user-attachments/assets/f30126e5-105b-43ef-9760-183996543ffe" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/f30126e5-105b-43ef-9760-183996543ffe" />
 
 
 ***

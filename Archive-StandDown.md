@@ -898,13 +898,13 @@ Niet gelukt:
 * Het enige wat ik eerst wou doen was poster design, maar besloot om meer prioriteit te stellen in de andere Environment Props. Sinds ik daarmee sneller ben.
 * Ik ben van plan om morgen verder te gaan met texturen van de andere props en misschien de Ranged Character.
 
-<img height="500" src="https://github.com/user-attachments/assets/664b583f-86e4-44e0-8622-0ef1219db50f" />
+<img width="300" src="https://github.com/user-attachments/assets/664b583f-86e4-44e0-8622-0ef1219db50f" />
 
-<img height="500" src="https://github.com/user-attachments/assets/bb99c4c6-9a68-4a2b-947e-528a1bd5f2af" />
+<img width="300" src="https://github.com/user-attachments/assets/bb99c4c6-9a68-4a2b-947e-528a1bd5f2af" />
 
-<img height="500" src="https://github.com/user-attachments/assets/24a98ad4-0726-4a1b-8624-4b8796c211cf" />
+<img width="300" src="https://github.com/user-attachments/assets/24a98ad4-0726-4a1b-8624-4b8796c211cf" />
 
-<img height="500" src="https://github.com/user-attachments/assets/773af768-0e64-4b27-b50a-220864d05f89" />
+<img width="300" src="https://github.com/user-attachments/assets/773af768-0e64-4b27-b50a-220864d05f89" />
 
 ***
 

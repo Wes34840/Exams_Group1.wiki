@@ -28,14 +28,17 @@ In deze sprint willen we aan de volgende punten werken:
 * UI redesign
 * Mimi hero redesign
 * Ememy redesign
-* enemy waves
+* Enemy waves
 * Status effects
 
 **Trello User stories**
-* [Status Effects](https://trello.com/c/piNssBjk/88-11-status-effects)
+* [Environment](https://trello.com/c/HOt8lWmI/54-8-environment-props)
 * [Echo hero](https://trello.com/c/ODvdkImu/4-3-echo-ranger-player)
-* [Mimi Redesign](https://trello.com/c/Z48sErjZ/80-3-character-mimi-redesign)
+* [Animaties](https://trello.com/c/7qhx3LQi/24-5-enemy-1-rig-animations)
 * [UI redesign](https://trello.com/c/WvBexKU8/79-23-ui-icons-player-characters-redesign)
+* [Mimi Redesign](https://trello.com/c/Z48sErjZ/80-3-character-mimi-redesign)
+* [Enemy Waves](https://trello.com/c/QuLyZEo2/98-8-enemy-waves)
+* [Status Effects](https://trello.com/c/piNssBjk/88-11-status-effects)
 
 # Sprint review
 Tijdens de sprint review laten we zien wat we hebben bereikt in de afgelopen sprint. We laten zien welke functionaliteiten of onderdelen zijn opgeleverd.

@@ -127,6 +127,6 @@ Scene:
 > werd gezegt dat als we de fov van de camera aanpasen dat het er mischien al beter uit ziet
 
 General feedback:
-* Erwin zei dat hij het nog niet duidelijk is waarom deze game leuk gaat zijn voraal omdat hij de game niet kon spelen.
+* Edwin zei dat hij het nog niet duidelijk is waarom deze game leuk gaat zijn voraal omdat hij de game niet kon spelen.
 
 ***

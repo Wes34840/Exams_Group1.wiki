@@ -693,8 +693,10 @@ Vandaag:
 * Aanpassingen aan Mimi gedaan (klaar) zal later inkleuren als 3d model klaar is omdat niet honderd ptocent zal aangepaast, afhankelijk van tijd
 * sketch aan redesign van Orbit gemaakt
 * Vash gegolpen met 3d model design
-Image https://media.discordapp.net/attachments/1483092524515065977/1493243260599009430/image.png?ex=69ec1a68&is=69eac8e8&hm=2b739645f14a23b68ffe64d047d09b7390dee651d184daaa6a2e6db833e3e027&=&format=webp&quality=lossless&width=887&height=856
-Image https://media.discordapp.net/attachments/1483092524515065977/1493243260972306432/image.png?ex=69ec1a68&is=69eac8e8&hm=036cc2ad4cb966392fc2dfb5593d652f15dbd1a5dbb0dbdbd7e24b9e5db276cf&=&format=webp&quality=lossless&width=697&height=856
+<img height="500" alt="image" src="https://github.com/user-attachments/assets/c89b4332-905e-45b3-bdbe-22c257b1b7c9" />
+
+<img height="500" alt="image" src="https://github.com/user-attachments/assets/f30126e5-105b-43ef-9760-183996543ffe" />
+
 
 ***
 
@@ -789,7 +791,8 @@ Vandaag:
 Niet Gelukt:
 * aan de environment werken
  
-Image https://media.discordapp.net/attachments/1483092524515065977/1493965548332126219/image.png?ex=69ec1817&is=69eac697&hm=cf4fec4b69e5f53e89afdbb6a9217e8e5b4b99b42adbeaee5dd89cb01f913609&=&format=webp&quality=lossless&width=1376&height=917
+<img width="500" src="https://github.com/user-attachments/assets/f62ac58c-ba31-48d1-b439-d1919b06e7a2" />
+
 
 ***
 
@@ -805,10 +808,15 @@ Niet Gelukt:
 * Mijn doelen van vandaag zijn grotendeels behaald.
 * Ik wilde alleen nog de tamagotchi en poster design afmaken, maar had daar niet genoeg tijd voor.
 * Morgen ga ik hieraan verder.
-Image https://media.discordapp.net/attachments/1483092524515065977/1493967572486459593/image.png?ex=69ec19f9&is=69eac879&hm=d3647695c40c3b96887964a44a23779b9f741a31e02c983f770596537851f7d7&=&format=webp&quality=lossless
-Image https://media.discordapp.net/attachments/1483092524515065977/1493967573015072809/image.png?ex=69ec19f9&is=69eac879&hm=c3c524a8f396d45b56e4350bef6c028e41164bd80aeab5f42c3d038ab4b72dd5&=&format=webp&quality=lossless
-Image https://media.discordapp.net/attachments/1483092524515065977/1493967573463728249/image.png?ex=69ec19fa&is=69eac87a&hm=e06ee27202bebff0a1fc723c1f7f598bd5471b35b35d16ffaa450f734378875c&=&format=webp&quality=lossless
-Image https://media.discordapp.net/attachments/1483092524515065977/1493967574210183321/environment_props_cables_01_blue_cable_BaseColor.png?ex=69ec19fa&is=69eac87a&hm=edfa9c6089bf0b6a91ea709c5118affeccd7a5ab1db14772f04e9c791c00e4d2&=&format=webp&quality=lossless&width=856&height=856
+
+<img height="250" alt="image" src="https://github.com/user-attachments/assets/0976977f-891a-4f88-9b3c-c86ebae8fb09" />
+
+<img height="250" alt="image" src="https://github.com/user-attachments/assets/0cae6f1a-7bd5-4959-98b5-a3d56255b3a7" />
+
+<img height="250" alt="image" src="https://github.com/user-attachments/assets/e9b7b5c8-323f-446b-9ef2-5b8e23c79779" />
+
+<img height="250" alt="image" src="https://github.com/user-attachments/assets/29074db6-004d-442f-bfde-5ab39deccad6" />
+
 
 ***
 
@@ -837,7 +845,9 @@ Vandaag:
 * Derde gebouw ge-uv'd en getextured
 * Texture van het eerste gebouw aangepast zodat het bij de enemy past
 * De environment goed gezet met ongeveer de juiste camera angle
-Image https://media.discordapp.net/attachments/1483092524515065977/1494328690950144030/image.png?ex=69ec18cb&is=69eac74b&hm=65ce7e9b8a3a001a76a03d00d3dc0f0c530309a7c88b369883cfe19131114d6d&=&format=webp&quality=lossless&width=550&height=343
+
+<img width="500" src="https://github.com/user-attachments/assets/1bc387e3-1cf7-4da3-b19c-8bdcfb0b9b38" />
+
 
 ***
 
@@ -887,10 +897,14 @@ Niet gelukt:
 * Ik heb mijn doelen voor vandaag grotendeels voltooid.
 * Het enige wat ik eerst wou doen was poster design, maar besloot om meer prioriteit te stellen in de andere Environment Props. Sinds ik daarmee sneller ben.
 * Ik ben van plan om morgen verder te gaan met texturen van de andere props en misschien de Ranged Character.
-Image https://media.discordapp.net/attachments/1483092524515065977/1494329377138278531/image.png?ex=69ec196e&is=69eac7ee&hm=e041268a101f6080f9ce1a8eca3dd8ff16176161f9c65497e3d04038117ac7e9&=&format=webp&quality=lossless&width=1521&height=856
-Image https://media.discordapp.net/attachments/1483092524515065977/1494329377457176818/image.png?ex=69ec196e&is=69eac7ee&hm=2f7de09a017c399a070df8bd1c1faa19e7f1a9308d551e024cd60f333f5c3159&=&format=webp&quality=lossless
-Image https://media.discordapp.net/attachments/1483092524515065977/1494329377725349948/image.png?ex=69ec196e&is=69eac7ee&hm=5d042c6dd15fa270b37e6a04ac9f185c0ba1bcd1770123d3c3e58d50bbf7cdf6&=&format=webp&quality=lossless
-Image https://media.discordapp.net/attachments/1483092524515065977/1494329377989595216/image.png?ex=69ec196f&is=69eac7ef&hm=33d83710b7f111dee4bb1a442473c339f148afc753e40fa4ecb8ec085ee67f3a&=&format=webp&quality=lossless
+
+<img height="500" src="https://github.com/user-attachments/assets/664b583f-86e4-44e0-8622-0ef1219db50f" />
+
+<img height="500" src="https://github.com/user-attachments/assets/bb99c4c6-9a68-4a2b-947e-528a1bd5f2af" />
+
+<img height="500" src="https://github.com/user-attachments/assets/24a98ad4-0726-4a1b-8624-4b8796c211cf" />
+
+<img height="500" src="https://github.com/user-attachments/assets/773af768-0e64-4b27-b50a-220864d05f89" />
 
 ***
 
@@ -935,10 +949,15 @@ Niet gelukt:
 * Ik heb mijn doelen grotendeels voltooid vandaag. Ik heb een volledige texture gemaakt voor de Environment Props: Cassette tape.
 * Ik heb alleen niet aan de Ranged Character gewerkt. Sinds er nog een bodypart  mistte in het model en het opnieuw geUV-Unwrapt moest worden erdoor.
 * Dus ik ben van plan om op maandag de Ranged Character te texturen.
-Image https://media.discordapp.net/attachments/1483092524515065977/1494691402565554347/image.png?ex=69ec1918&is=69eac798&hm=cf270cec5e10e873d680240d4808c8465f042b2f8270dad798533233fc6fd06f&=&format=webp&quality=lossless
-Image https://media.discordapp.net/attachments/1483092524515065977/1494691403106746489/image.png?ex=69ec1918&is=69eac798&hm=a6255365f602e701c84122150676b627c052819bac364bcdb77c14b178d26b14&=&format=webp&quality=lossless
-Image https://media.discordapp.net/attachments/1483092524515065977/1494691403429843094/image.png?ex=69ec1918&is=69eac798&hm=3394ed49d106eacea1dc0f1b1a6f9f0fa0521f61d7fa8a01d7a9dcf955f3ffe7&=&format=webp&quality=lossless&width=856&height=856
-Image https://media.discordapp.net/attachments/1483092524515065977/1494691403786096802/image.png?ex=69ec1918&is=69eac798&hm=25da77ce8f4ef868638d2971501b1200cc1c0c7ce1f952548590e2a80365d23b&=&format=webp&quality=lossless&width=856&height=856
+
+<img width="250" src="https://github.com/user-attachments/assets/df5d9d07-e9b7-4c2e-a2d1-253658673505" />
+
+<img width="250" src="https://github.com/user-attachments/assets/60055b3b-2b1b-483a-beed-ff9954f7e43c" />
+
+<img width="250" src="https://github.com/user-attachments/assets/cfb82b2f-2f6b-4bc0-bfa4-d3ec58f8f6fe" />
+
+<img width="250" src="https://github.com/user-attachments/assets/d2c6b378-2a4a-4b42-8921-9a71851972d6" />
+
 
 ***
 
@@ -948,7 +967,7 @@ Vandaag:
 * merge request feeback geven
 * UI redesign
 * Technical-Design update
-Image https://media.discordapp.net/attachments/1483092524515065977/1494691600276787411/F5F228D6-FCAC-41EA-BED6-628CE26C8DE6.png?ex=69ec1947&is=69eac7c7&hm=5ea5ed68ec9b0153582f0165f8542957f13b7d3570aa64c18d3ef09c1b355f37&=&format=webp&quality=lossless
+<img  height="500" src="https://github.com/user-attachments/assets/2e6dec92-2ec0-46d8-b615-7cca4941e6a1" />
 
 ***
 
@@ -1000,7 +1019,8 @@ Vandaag:
 Vandaag:
 * UI bijna af, morgen nog in elkaar zetten en sturen aan dev
 * beetje verder gewerkt aan UI character seleckt
-Image https://media.discordapp.net/attachments/1483092524515065977/1495782139541590026/image.png?ex=69ec1c6c&is=69eacaec&hm=a55fefffbc75d30a85d9fcf8b172cede86a284a8b3b64cd6a9e6528c1e9358b9&=&format=webp&quality=lossless&width=525&height=350
+<img width="500" src="https://github.com/user-attachments/assets/f5d61295-03b1-4932-81ce-783431099ba9" />
+
 
 ***
 
@@ -1013,7 +1033,7 @@ Vandaag:
 
 Niet gelukt:
 * De grond en het middenstuk afmaken voor de environment, maar dat komt morgen
-Image https://media.discordapp.net/attachments/1483092524515065977/1495782379439132743/image.png?ex=69ec1ca5&is=69eacb25&hm=bfccbcde15688476e2c1392924cfe2e610a7a30d57ab27fb031984f54ca50697&=&format=webp&quality=lossless&width=550&height=309
+<img width="500" src="https://github.com/user-attachments/assets/0032b681-6b38-49b0-81b0-366a2ca5c390" />
 
 ***
 

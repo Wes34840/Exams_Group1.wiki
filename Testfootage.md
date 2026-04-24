@@ -19,10 +19,9 @@ Hieronder staan wat vragen die gebruikt kunnen/gaan gebruikt worden in de vragen
 
 ## User testing
 
-### Game demo test
-Meeting: https://trello.com/c/WlzRAIYm/82-dedesign-van-ui
+### **Test 1** 06/04/2026
 
-**Test 1**
+Meeting: https://trello.com/c/WlzRAIYm/82-dedesign-van-ui
 
 1. Wat viel je als eerste op (visueel of qua gameplay)?
 
@@ -87,3 +86,51 @@ Meeting:
 * https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings#meeting-playtest-sprint-1
 
 ***
+
+### **Test 2** 24/04/2026
+
+Meeting: 
+
+1. Wat vond je het leukst?
+
+**Persoon1**: de characters de movement van de levende wezens miss ook leuk dat de achtergrond ook een beetje beweging heeft
+
+**Persoon2**: de animaties
+
+
+2. wat vond je het minst leuk?
+
+**Persoon1**: dat je niet persies kan zien als je het bv stund dat je niet weet hoeveel als het werkt en voor hoeveel turns zelfde met de andere mischien ook wel handing als gebruiks aanwazing staat met wat welke skill doen en hoeveel
+
+**Persoon2**: block werkte niet?
+
+
+3. was het meteen duidelijk wat je moest doen?
+
+**Persoon1**: het was dudlijkt met mondeling instruksies met miss om dudelijker te maken met een glow om de knop of met de point die je hebt om te gebruiken
+
+**Persoon2**: ja aan vallen blocken en buffen
+
+
+4. waren de controlls intuïtief?
+
+**Persoon1**: ja opzig wel meer uitleg kan er bij of dudelijkheid voor mensen die totaal niet gamen dus overdudlijk maken zodat zelf een baby het snapt
+
+**Persoon2**: ja wist alleen niet wie je buffed of wie je blockte maar de rest snapte ik
+
+
+5.als je iets zo veranderen wat zou dat zijn?
+
+**Persoon1**: wat ik er aan zal veranderen als je points hebt je klikt er een aan en daarna heb je points over geef de opsie om meedere dingen/attacks als opsie miss ook een putten met end turn en als er meerde er achter aan komen dat het ook ergens in een hoekje staat met UI bv 1/2 waves en daarna 2/2 waves bv
+
+**Persoon2**: block voledig maken niet een klein procent enemies geven aan wat ze doen ( nu fallen ze alleen aan waardoor het een race wordt van de het meeste aanvalt aan geven wie je buff/blocked
+
+Video:
+
+* [Youtube](
+
+* [File](
+
+Meeting:
+
+*

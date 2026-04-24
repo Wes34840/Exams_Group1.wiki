@@ -20,7 +20,7 @@ After the category, you should add `_` followed by the user story number and the
 We follow a 3-part versioning system: `{0}.{1}.{2}`
 
 - **{0}** – Public release  
-- **{1}** – Weekly sprint release  
+- **{1}** – sprint release  
 - **{2}** – Bugfix release outside of regular sprint  
 
 **Example:**

@@ -29,7 +29,7 @@ Daarnaast wilden we blauw toevoegen voor extra messages.
 
 
 # 10/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings)
-## Meeting Sprint 1 review
+### Meeting: Sprint 1 review
 
 **Members**
 > Isaac, Jilenko, Olesia, Vash, Wessel, Wies
@@ -48,7 +48,7 @@ What are we going to focus on
 - We are going to edit the environment effects (I.E. Post-Process, Lighting, etc)
 
 
-## Meeting with the client after sprint review
+### Meeting: with the client after sprint review
 
 **Members**
 > Edwin, Olesia, Vash, Wessel, Wies
@@ -78,9 +78,9 @@ Feedback development
 - More player input on the game
         - Idea: more playtests, simple as.
 
-# 13/04/2026
+# 13/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings)
 
-## Meeting: Playtest sprint 1
+### Meeting: Playtest sprint 1
 
 Uit de playtest werd vooral gezegd dat de teksten niet goed leesbaar zijn.
 
@@ -94,7 +94,7 @@ De vraag "Kon je de texts goed lezen?" was niet echt een goede vraag, omdat het 
 * https://trello.com/c/WlzRAIYm/82-dedesign-van-ui
 
 
-## 15/04/2026 
+## 15/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings)
 
 ### Meeting: Animation Trigger Rework
 
@@ -104,3 +104,29 @@ De vraag "Kon je de texts goed lezen?" was niet echt een goede vraag, omdat het 
 Hoe nu elke entity animatie wordt geactiveerd, is door een parent state machine met (Hurt, Dead, Attack, Special1, Special2, Special3, Buff en Protect) en een animation map. Maar dat vonden we niet clean, want wat als een enemy maar twee van die states gebruikt, of juist meer? Dan moeten we allemaal dingen aanpassen.
 
 Dus zochten we naar een betere manier. Uiteindelijk kwamen we erop dat we de animatie starten met Play Animation (Skeletal Mesh), met een Play Length node, zodat we een manier hebben om een exec te krijgen wanneer de animatie klaar is.
+
+## 24/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings)
+
+### Meeting: Sprint 2 review
+We hadden feedback gekregen over wat we gemaakt hebben in sprint 2.
+
+Powerpoint:
+* begin met demo daarna progress powerpoint
+* Vond de video bij het begin confusing.
+> Tip hiervoor was meer praten over wat er gebeurt implaatsvan de video zonder uitleg later afspelen
+
+Redesigns:
+* Nieuwe UI van de players ziet er heel goed uit.
+* De UI om de gameplay screen moet nog een stuk beter. Het staat nu ook op de character waardoor het niet makelijk te zien is.
+* Nieuwe character models zien er beter uit maar was nog moeilijk om te zien tijdens gameplay.
+
+Scene:
+* Als er nu 2 spelers spawnen zijn ze alebij aan de linker kant. Word gezegt dat we ze beter 1 links 1 rechts kunnen doen.
+* In de scene is de lighting nog niet goed en alles valt beetje in elkaar weg.
+* Camera moet geinproved worden is namelijk niet een leuke angle om naar te kijken.
+> werd gezegt dat als we de fov van de camera aanpasen dat het er mischien al beter uit ziet
+
+General feedback:
+* Erwin zei dat hij het nog niet duidelijk is waarom deze game leuk gaat zijn voraal omdat hij de game niet kon spelen.
+
+***

@@ -43,11 +43,12 @@ Tijdens de sprint review laten we zien wat we hebben bereikt in de afgelopen spr
 ## Sprint 1
 * Hier is onze sprint 1 [PowerPoint](https://mediacollegeamsterdam-my.sharepoint.com/:p:/r/personal/31801_ma-web_nl/Documents/Presentation.pptx?d=wc39786e9c15e40138b6e1ac2c0cef2dc&csf=1&web=1&e=XFRtAm)
 * Hier onze [Sprint 1 Debriefing](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings#meeting-sprint-1-review)
+* Hier onze Sprint 1 Review [Youtube](https://www.youtube.com/watch?v=mycBJiuX3ww), [File](
 
 ## Sprint 2 
 * Hier is onze sprint 2 [PowerPoint](https://mediacollegeamsterdam-my.sharepoint.com/:p:/g/personal/31801_ma-web_nl/IQAk6oAJ56zsS5KTXPnc1azoARjYai2vJzvjuuR2auGMgWM?e=uPTiks)
 * Hier onze [Sprint 1 Debriefing](
-
+* Hier onze Sprint 2 Review [Youtube](https://www.youtube.com/watch?v=-xgIS95BYt0), [File](
 
 # Sprint retro
 Tijdens de sprint retrospective kijken we samen terug op de afgelopen sprint. We bespreken wat goed ging, wat beter kan en welke verbeteringen we willen doorvoeren. De focus ligt op processen en systemen buiten de game zelf, zodat we als team efficiënter en effectiever kunnen samenwerken in de volgende sprint.
@@ -73,10 +74,12 @@ Tijdens de sprint retrospective kijken we samen terug op de afgelopen sprint. We
 **Wat ging goed:**
 * Productief gewerkt en goede voortgang geboekt.
 * documentatie opgezet en gestructureerd.
-* Duidelijke communicatie gehad over wat iedereen heeft gedaan.
+* Feedback verwerkt en toegepast
 
 **Wat kan beter:**
 * Demo beter voorbereiden.
+* Communicatie over wie aan wat werkt 
+* Eerder de presentatie voorbereiden
 
 **Wat willen we niet meer doen:**
-
+* Niet beginnen met welke mechanics er in de game zitten

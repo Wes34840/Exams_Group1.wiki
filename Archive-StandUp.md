@@ -1,6 +1,6 @@
 This is where we keep an archive of our daily StandUps
 
-## 19/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandUp)
+## 19/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
 
 **Isaac**
 
@@ -76,7 +76,7 @@ Vandaag:
 * Multiplayer werkend maken via de PIE optie op PC
 * De server connection tussen Windows en Android werkend maken
 
-## 20/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandUp)
+## 20/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
 
 **Wies**
 
@@ -165,7 +165,7 @@ Vandaag:
 * Veder idee uitbrengen voor muziek
 * Veder shader research doen
 
-## 23/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandUp)
+## 23/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
 
 **Dylan**
 
@@ -248,7 +248,7 @@ vandaag:
 * Ranged character modelen
 * starten met shader work
 
-## 25/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandUp)
+## 25/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
 
 **Wessel**
 
@@ -344,7 +344,7 @@ Vandaag:
 
 ---
 
-## 26/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandUp)
+## 26/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
 
 **Wessel**
 
@@ -426,7 +426,7 @@ Vandaag:
 
 ---
 
-## 27/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandUp)
+## 27/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
 
 **Olesia**
 
@@ -492,7 +492,7 @@ Vandaag:
 
 ---
 
-## 30/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandUp)
+## 30/03/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
 
 **Wies**
 
@@ -557,7 +557,7 @@ Vorige keer:
 Vandaag:
 * EntityAction system verder
 
-## 08/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandUp)
+## 08/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
 
 **Jilenko**
 
@@ -638,7 +638,7 @@ Vandaag:
 * Setup/install
 * Merge requests
 
-## 09/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandUp)
+## 09/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
 
 **Wies**
 
@@ -679,7 +679,7 @@ Vandaag:
 * UI implementatie
 * Enemy visuals presentatie
 
-## 10/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Notulen-StandUp)
+## 10/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
 
 **Wies**
 

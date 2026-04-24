@@ -746,3 +746,664 @@ Vandaag:
 * Sprint presentation
 * Feedback verwerken
 * VFX afmaken
+
+## 13/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
+
+**Wessel**
+
+Vorige keer:
+* Sprint 1 review
+* Feedback van de klant verwerkt
+* Buttons op de Android build gefixed
+* Showcase voor de klant gedaan
+* Building gefixed door een lijn aan code te deleten
+* Mimi UI in de correcte branch gemaakt
+
+Vandaag:
+* Health system
+* NL mondeling om 14:10
+
+***
+
+**Dylan**
+
+Vorige keer (2 weken terug)
+* entity heirarchy gemaakt
+* documentatie
+
+Vandaag:
+* Recap krijgen wat er alemaal gebeurt is
+* kijken waar ik aan kan werken
+* documentatie
+
+***
+
+**Wies**
+
+Vorige keer:
+* Sprint 1 Presentatie.
+* Bespreken met team over gegeven feedback.
+* Met de artists een meeting gehouden om te nieuwe prioriteiten bespreken.
+* Met klant praten en feedback vragen over de game samen met Wessel, Felis & Vash.
+* Met Wessel feedback noteren van de klant.
+* Begin van nieuwe Environment props maken. Voorbeelden: Mp3-player, DvD / CD  speler, DvD / CD houder, DvD / CD , Tamagotchi, Cassette tape.
+* Begonnen met de Mp3-player prop modellen.
+
+Vandaag:
+* Mp3-player prop afmaken.
+* Beginnen aan één van deze props: DvD / CD  speler, DvD / CD houder, DvD / CD , Tamagotchi of Cassette tape.
+* Ik hoop vandaag minstens 2 props af te maken.
+
+***
+
+**Vash**
+
+Vorige keer:
+* Sprint presentatie
+* Veder werken aan muziek
+* feedback verwerken
+
+Vandaag:
+* Ranged Character redesign doorvoeren in 3D
+* Weightpaints aanpassen en op de existing rig rebinden
+
+***
+
+**Olesia**
+
+Vorige keer:
+
+heel veel gepraat over de sprint en feedback en vandaar was veel dingen besloten
+snel gesketch aanpassingen van de character
+gesproken met Wessen wat beste kan aanpassen aan UI
+kleine onderzoek gedaan aan skill check van andere games
+
+Gisteren: (in de weekend)
+* redesign gedaan aan Mimi
+* onderzoek aan UI van andere netflix games
+
+Vandaag:
+* icon frame maken voor de selectie van character ылуесрут
+* redesing van Mimi afmaken
+* goed onderzoeken voor de kleuren van hele game
+* UI opnieuw sketchen en verder overleggen
+* skill check desingen of sketchen
+
+***
+
+**Isaac**
+Vorige keer:
+* sprint review/sprint retro
+* documentatie checken
+* base widget button upgraden
+
+Vandaag:
+* merge request feeback geven
+* user test doen
+* smart targeting
+
+## 15/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
+
+**Wessel**
+
+Vorige keer:
+* Begonnen aan het Health systeem
+* Voorbereid op een examen die niet doorging
+
+Vandaag:
+* Doorgaan met het Health systeem
+* Documentatie maken voor de playercontroller en server/client functionaliteit
+
+***
+
+**Dylan**
+
+Vorige keer:
+* Recap krijgen wat er alemaal gebeurt is
+* kijken waar ik aan kan werken
+* documentatie door gelezen
+* kijken hoe de server in elkaar zit om documentatie ervan te maken
+
+Vandaag:
+* merge request checken van enemy attacking
+* documentatie schrijven over hoe de server werkt
+
+***
+
+**Wies**
+
+Vorige keer: 
+* Mijn Trello taken geüpdatet en aangepast.
+* De Environment Prop: Mp3-player afgemaakt.
+* Begonnen aan de Environment props: CD, Cassette Tape, CD/Cassette boombox & Tamagotchi.
+* De Environment props: CD, Cassette Tape, CD/Cassette boombox & Tamagotchi geUV-Unwrapped.
+* De Environment props: CD, Cassette Tape, CD/Cassette boombox & Tamagotchi afgemaakt.
+
+Vandaag:
+* Laatste Environment Props afmaken. De Environment props zijn: Bricks/Kabels.
+* Beginnen met het basis texturen van de Environment Props.
+* Verder werken aan poster design voor de billboard/pole Props.
+
+***
+
+**Vash**
+
+Vorige keer
+* Ranged Character redesign doorvoeren in 3D
+* Weightpaints aanpassen en op de existing rig rebinden
+
+Vandaag
+* Door gaan met de ranged character redesign af krijgen
+* Opnieuw binden aan de rig
+* Ranged character weight painten
+* Starten met Melee character modelen
+* Demos maken voor intro/main theme van de game
+
+***
+
+**Jilenko**
+Vorige keer:
+* Gewerkt aan wat (nieuwe) kleur iteraties voor de enemy, sinds rood te ""eng"" was
+* Een klein beetje gewerkt aan de textures van de environment
+
+Vandaag:
+* Feedback van de proef proeve beoordeling verwerken, samenvatten, documenteren, bespreken, en uitvoeren met het Art team
+* Vragen over de beoordeling naar de docent sturen zodat ik wat meer context heb over bepaalde onderdelen
+* Verder gaan met textures voor de environment
+* Feedback vragen aan het team, en andere teams, over de (nieuwe) kleuren van de enemy
+
+***
+
+**Olesia**
+
+Vorige keer:
+* Aanpassingen aan Mimi gedaan (klaar) zal later inkleuren als 3d model klaar is omdat niet honderd ptocent zal aangepaast, afhankelijk van tijd
+* sketch aan redesign van Orbit gemaakt
+* Vash gegolpen met 3d model design
+
+Vandaag:
+* werken aan VFX van mimi
+* verder onderzoeken van concept van Orbit
+* Sketch van UI redesign
+
+## 16/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
+
+**Wies**
+
+Gisteren:
+* Alle Environment Props afgemaakt in blender.
+* Alle Environment Props geUV-Unwrapped.
+* Textures afgemaakt in Substance Painter voor de Environment Prop: Kabels.
+* Begonnen aan tamagotchi designs voor poster design voor de Environment props: Tamagotchi en billboard.
+
+Vandaag:
+* Verder werken met tamagotchi designs voor poster design voor de Environment props: Tamagotchi en billboard maken.
+* Vandaag vooral designs maken en texturen.
+
+***
+
+**Olesia**
+
+Gisteren:
+* gewerkt aan nieuwe idee van VFX, had eerder gesproken met developers
+* erover wat zal beste optie zijn voor 4 characters
+* Verder verwerkt de redesign van Orbit
+* UI beetje verder onderzoek
+* IU sketch aangepast en verder verwerkt
+* gesproken over de kleuren van enemie concept
+* idee gedeld met Wies over tamagochi
+
+Vandaag:
+* Proef vfx afmaken
+* UI proberen afmaken
+
+***
+
+**Wessel**
+
+Gisteren:
+* gewerkt aan nieuwe idee van VFX, had eerder gesproken met developers
+* erover wat zal beste optie zijn voor 4 characters
+* Verder verwerkt de redesign van Orbit
+* UI beetje verder onderzoek
+* IU sketch aangepast en verder verwerkt
+* gesproken over de kleuren van enemie concept
+* idee gedeld met Wies over tamagochi
+
+Vandaag
+* Proef vfx afmaken
+* UI proberen afmaken
+
+***
+
+**Vash**
+
+Vorige Keer:
+* Door gaan met de ranged character redesign af krijgen
+* Opnieuw binden aan de rig
+* Ranged character weight painten
+* Starten met Melee character modelen
+* Demos maken voor intro/main theme van de game
+
+Vandaag:
+* Main theme music demo maken
+* Ranged Character af maken
+* Melee Character Starten
+
+***
+
+**Jilenko**
+
+Vorige Keer:
+* Gewerkt aan de nieuwe colors en textures voor de enemy aan de hand van feedback en nieuwe inspiratie
+* Overlegt met docenten over hoe de documentatie opgeschreven moet worden
+
+Vandaag:
+* echt aan de environment en de textures ervan werken en zorgen dat in ieder geval de rechterkant vandaag af is, en misschien het middenstuk aan de hand van de nieuwe enemy textures (de corruption)
+
+***
+
+**Dylan**
+
+Vorige keer:
+* Merge feedback gegeven
+* nieuw idee verzonen met isaac hoe we de animations makelijker kunnen inplementen
+
+Vandaag:
+* Merge feedback gegeven
+* Trello Updaten
+* Beginnen aan quick time event manager/sequencer 
+
+## 17/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
+
+**Wessel**
+
+Vorige keer:
+* Merge request feedback geimplementeerd en gegeven
+* Documentatie geschreven voor de HealthSystem en HP bars
+* Session name input gemaakt
+* Environment's CustomPostProcessing plugin in develop gezet
+
+Vandaag:
+* Invalid player bug oplossen
+* Minor bugfixes
+
+***
+
+**Isaac**
+
+Vorige keer:
+* merge request feeback geven en verwerken
+* UI redesign
+* Bug fixes
+
+Vandaag:
+* merge request feeback geven
+* UI redesign
+* Technical-Design update
+
+***
+
+**Olesia**
+
+Vorige keer:
+* VFX eerste proef afgemaakt en gepusht
+* UI verder uitgewerkt
+
+Vandaag:
+* Character Orbit redesign afmaken
+* UI redesign afmaken
+* schijven over redesign (voor klant mail)
+* kleuren bepalen voor Mimi
+
+***
+
+**Vash**
+
+Vorige keer:
+* Ranged player model af gemaakt
+* Uv unwrapped en klaar gemaakt voor texture werk
+* Main theme demo voor de game gemaakt
+
+Vandaag:
+* Melee character in blender modelen
+* Feedback nog vragen over de music
+
+***
+
+**Wies**
+
+Gisteren:
+* Verder gewerkt aan de designs voor de Environment Prop: Tamagotchi.
+* Begonnen aan het texturen van de Mp3-player.
+* De textures van de Environment Props: Tamagotchi & Mp3-player zijn afgemaakt.
+* Vash heeft de nieuwe 3D model van de Ranged Character met mij gedeeld en geUv-Unwrapped.
+
+Vandaag:
+* Beginnen aan het texturen van de Environment Props (CD, Cassette Tape & CD/Cassette boombox).
+* Vragen aan Felis of hij vandaag de kleuren referentie kan maken voor de Ranged Character. En misschien ook vandaag het zou kunnen opsturen.
+* Beginnen aan het texturen van de Ranged Character.
+
+***
+
+**Jilenko**
+
+Gisteren:
+* Textures van het tweede rechter gebouw afgemaakt
+* Derde gebouw ge-uv'd en getextured
+* Texture van het eerste gebouw aangepast zodat het bij de enemy past
+* De environment goed gezet met ongeveer de juiste camera angle
+
+Vandaag:
+* De linker kant van de environment modelen (hopelijk krijg ik het grotendeels af vandaag)
+* Als ik daarna tijd over heb die gebouwen UVen
+
+## 20/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
+
+**Wessel**
+
+Vorige keer: 
+* Invalid player bug oplossen
+* Sessions namen geven
+* Gefixed dat de enemies kunnen aanvallen tijdens de PlayerTurn state als een speler het spel verlaat
+* Verslagen players en enemies kunnen niet meer de target zijn van actions
+* Als alle players of enemies verslagen zijn, triggered de game een endstate
+
+Vandaag:
+* Merge request voor 8_recognize-dead-enemies mergen
+* Rewrite van Technical Design proofreaden
+* Enemy waves implementeren
+* Status effect framework opzetten
+
+**Wies**
+
+Vorige keer:
+* Begonnen aan het texturen van de Environment Prop: Cassette Tape.
+* Ik heb twee textures gemaakt voor de cassette tape. Ene design is gebaseerd op de oude Ranged Character design en de andere is gebaseerd op het oude Melee Character design.
+* Textures van de Environment Prop: Cassette Tape afgemaakt.
+* Kleuren referentie sheet van Felis gekregen.
+* GeUV-Unwrapte nieuwe model gekregen van de Ranged character om te texturen.
+
+Vandaag:
+* Beginnen met het texturen van de Ranged character.
+* Beginnen met het texturen van de Environment Props: CD, Boombox.
+
+***
+
+**Isaac**
+Vorige keer:
+* merge request feeback geven
+* UI redesign
+* Technical-Design update
+
+Vandaag:
+* merge request feeback geven
+* targeting-screen
+
+***
+
+**Osesia**
+
+Vorige keer
+* Character Orbit redesign
+* UI redesign verder gewerkt
+* beetje geholpen powerpoint maken voor de klant
+* kleuren bepalen voor MImi
+
+Vandaag:
+* Character Orbit redesign afmaken
+* UI redesign afmaken
+* UI chracter select uitwerken
+
+***
+
+**Vash**
+
+Vorige Keer:
+* Melee character in blender modelen
+* Feedback nog vragen over de music
+
+Vandaag:
+* Melee character 3d model af maken
+* Feedback van music doorvoeren
+
+***
+
+**Jilenko**
+
+Vorige keer:
+* Gewerkt aan de environment (linkerzijde)
+
+Vandaag:
+* Laatste models aanpassen voor de environment en het uv-unwrappen en texturen
+
+## 22/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
+
+**Wessel**
+
+Vorige keer:
+* Rewrite technical design gelezen
+* 8_recognize-dead-enemy merged
+* Feedback gekregen en geimplementeerd op WaveSystem
+* StatusEffect system opgezet
+
+Vandaag:
+* Status effect system afmaken
+* Speelbare build maken met features van andere devs
+
+***
+
+**Wies**
+
+Vorige keer:
+* Begonnen aan het texturen van de Ranged Character.
+* De basis kleuren toegevoegd aan het model.
+
+Vandaag:
+* Ik ben van plan om vandaag verder te gaan met de properties aanpassen van de textures
+* En als ik dan tijd hebt nog detail textures maken en toepassen.
+
+***
+
+**Olesia**
+
+Gisteren:
+* gewerkt aan UI van mimi
+* Ui voo Orbit
+
+Vandaag:
+* folder met alle UI van Orbit en Mimi voorbereiden en dturen aan dev
+* lettertypen uitzoeken voor UI
+* karacter select UI uitwerken
+* UI voor de spase baar uitwerken
+
+***
+
+**Isaac**
+
+Vorige keer:
+* merge request feeback geven
+* targeting-screen
+
+Vandaag:
+* merge request feeback geven
+* targeting-screen
+* meeting sprint planning
+
+***
+
+**Vash**
+
+Vorige keer:
+* Melee character 3d model af maken
+* Feedback van music doorvoeren
+
+Vandaag:
+* Melee character UV unwrappen
+* Melee character riggen
+* Melee character weightpainten
+* Als het lukt, beginnen aan animaties van beide melee en ranged
+
+***
+
+**Jilenko**
+
+Vorige keer:
+* linkerkant van de environment afgemodeled, geuv-d en getextured
+* de scalings aangepast zodat ze correct zijn
+* wat pixel art UI elements gemaakt voor de UI van mimi
+
+Vandaag:
+* De vloer en het middenstuk van de environment modelen en texturen
+* Zorgen dat de environment en nieuwe enemy textures geexport zijn zodat ze in de build gebruikt kunnen worden
+* Als ik al klaar ben daarmee de boss modelen
+
+***
+
+**Dylan**
+
+Vorige keer:
+* aan de quick time event sequencer
+
+Vandaag:
+* Verder aan de qte sequencer specifiec de spawning
+
+## 23/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
+
+**Olesia**
+
+Vandaag:
+* Presentatie voorbereiden voor de 2de sprint morgen
+* verder werken aan UI karacter select en spase bar
+
+***
+
+**Wies**
+
+Gisteren:
+* Ik heb alle textures afgemaakt voor de Ranged Character.
+
+Vandaag:
+* Properties aanpassen van de Ranged Character.
+* De aanpassing afmaken en goedgekeurd worden door Felis.
+* De bestaande textures van de Environment Props en de Ranged Character in een ZIP-bestand zetten en delen in de kanaal: textures.
+* Als ik tijd heb nog verder werken aan de textures van de Environment Props: CD & boombox.
+
+***
+
+**Vash**
+
+Vorige keer:
+* Orbit Uv unwrappen
+* Orbit mesh aangepast
+* Orbit and Mimi proportions aangepast
+
+Vandaag:
+* Rig voor Orbit and Mimi
+* weighpainting voor Orbit
+* Animations voor orbit and mimi
+
+***
+
+**Wessel**
+
+Vorige keer:
+* Status effect system afgemaakt, geïmplementeerd en MR gemaakt
+* Merge request feedback gegeven
+* Merge conflicts gefixed
+
+Vandaag:
+* Art en dev branches bij elkaar zetten in Showcase build
+* Speelbare build maken
+* Showcase video maken
+* Een paar temp textures maken voor showcase build features
+
+***
+
+**Isaac**
+
+Vorige keer:
+* merge request feeback geven
+* targeting-screen
+* meeting sprint planning
+
+Vandaag:
+* New ui in unreal zetten
+* merge request feeback geven
+
+## 24/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
+
+**Wies**
+
+Gisteren:
+* Properties van de Ranged Character aangepast.
+* Aanpassing is goedgekeurd door Felis.
+* Alle afgemaakte textures zijn gedeeld in de kanaal: Textures. Alle bestanden zijn ingeleverd in een ZIP-bestand.
+* Begonnen aan het texturen van de Environment Props: Rocket.
+* De texture van de Environment Props: Rocket afgemaakt.
+* Begonnen aan het texturen van de Environment Prop: Boombox.
+
+Vandaag:
+* Sprint 2 presentatie
+* Met Felis bespreken, waar nu de hoogste prioriteit is. Taken: textures & UI Intro art.
+* Aan de hoogste prioriteit werken.
+* Verder werken aan het model probleem met de Environment Prop: Boombox.
+* Verder gaan texturen van de Environment Prop: Boombox.
+
+***
+
+**Isaac**
+
+Vorige keer:
+* merge request feeback geven
+
+Vandaag:
+* Wiki updaten
+* play test
+
+***
+
+**Olesia**
+
+Vandaag:
+* Sprint 2 presentatie
+* Uitzoeken van betere camera pozitie
+* Belichting proberen uitwerken
+
+***
+
+**Vash**
+
+vandaag:
+* Spelen met belichting and post processing shaders in the unreal scene
+* Planning bespreken voor sprint 3
+* Spelen met camera angles en hoe wide/ingezoomed mag de camera zijn
+***
+
+**Wessel**
+
+Vorige keer:
+* Merging all currently added art- and dev branches into release/23-4-2026
+* Reverted changes in environment branch that made certain uassets unreadable by UE5.5
+* Made playable build
+* Made showcase video
+* Made a release page on github for v0.2.0
+* Added features to release/23-4-2026 that fixed certain nullref bugs
+* Added some temporary slides to the presentation for screenshots to show dev additions
+
+Vandaag:
+* Sprint review feedback verwerken
+* Voorbereiden voor NL examen
+
+***
+
+**Dylan**
+
+vorige keer:
+* verder met de spawning van qte in de sequencer
+* veranderd waneer de sequensing gecalled word. implaats van dat het synced met de enemy attack animation is ervoor dat we waneer de attack animation iets doet kunnen we instellen of de player geattacked, blocked of paried.
+
+Vandaag:
+* Sprint review
+* Documentatie updaten
+* implement de quick time events voor de attack van de enemy

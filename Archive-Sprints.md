@@ -18,12 +18,35 @@ In deze sprint willen we aan de volgende punten werken:
 * [Ranged Character](https://trello.com/c/ODvdkImu/4-3-msgun)
 * [Basic Enemy](https://trello.com/c/0ty2Zvgy/15-5-enemy-1)
 
+## Sprint 2
+
+In deze sprint willen we aan de volgende punten werken:
+
+* Environment afmaken​
+* Tweede character in 3D zetten​
+* Animaties voor de Characters​
+* UI redesign
+* Mimi hero redesign
+* Ememy redesign
+* enemy waves
+* Status effects
+
+**Trello User stories**
+* [Status Effects](https://trello.com/c/piNssBjk/88-11-status-effects)
+* [Echo hero](https://trello.com/c/ODvdkImu/4-3-echo-ranger-player)
+* [Mimi Redesign](https://trello.com/c/Z48sErjZ/80-3-character-mimi-redesign)
+* [UI redesign](https://trello.com/c/WvBexKU8/79-23-ui-icons-player-characters-redesign)
+
 # Sprint review
 Tijdens de sprint review laten we zien wat we hebben bereikt in de afgelopen sprint. We laten zien welke functionaliteiten of onderdelen zijn opgeleverd.
  
 ## Sprint 1
 * Hier is onze sprint 1 [PowerPoint](https://mediacollegeamsterdam-my.sharepoint.com/:p:/r/personal/31801_ma-web_nl/Documents/Presentation.pptx?d=wc39786e9c15e40138b6e1ac2c0cef2dc&csf=1&web=1&e=XFRtAm)
 * Hier onze [Sprint 1 Debriefing](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings#meeting-sprint-1-review)
+
+## Sprint 2 
+* Hier is onze sprint 2 [PowerPoint](https://mediacollegeamsterdam-my.sharepoint.com/:p:/g/personal/31801_ma-web_nl/IQAk6oAJ56zsS5KTXPnc1azoARjYai2vJzvjuuR2auGMgWM?e=uPTiks)
+* Hier onze [Sprint 1 Debriefing]()
 
 
 # Sprint retro
@@ -43,4 +66,17 @@ Tijdens de sprint retrospective kijken we samen terug op de afgelopen sprint. We
 
 **Wat willen we niet meer doen:**
 * Geen feedback vragen aan mensen uit de doelgroep.
+
+
+## Sprint 2 
+
+**Wat ging goed:**
+* Productief gewerkt en goede voortgang geboekt.
+* documentatie opgezet en gestructureerd.
+* Duidelijke communicatie gehad over wat iedereen heeft gedaan.
+
+**Wat kan beter:**
+* Demo beter voorbereiden.
+
+**Wat willen we niet meer doen:**
 

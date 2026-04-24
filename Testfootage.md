@@ -22,7 +22,7 @@ Hieronder staan wat vragen die gebruikt kunnen/gaan gebruikt worden in de vragen
 ### Game demo test
 Meeting: https://trello.com/c/WlzRAIYm/82-dedesign-van-ui
 
-**Test 1** 06/04/2026
+**Test 1**
 
 1. Wat viel je als eerste op (visueel of qua gameplay)?
 
@@ -78,14 +78,12 @@ Meeting: https://trello.com/c/WlzRAIYm/82-dedesign-van-ui
 
 Video:
 
-* [Youtube](
+* [Youtube](https://youtu.be/Qmpr97vxx_w)
 
-* [File](
+* [File](https://github.com/Wes34840/Exams_Group1/blob/release/0_UserTestMedia/Media/UserTest1.mp4)
 
 Meeting:
 
-* 
+* https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings#meeting-playtest-sprint-1
 
 ***
-
-

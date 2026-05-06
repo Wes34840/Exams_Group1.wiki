@@ -133,4 +133,4 @@ Video:
 
 Meeting:
 
-* https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings#24042026--1
+* https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings#meeting-playtest-sprint-2

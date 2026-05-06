@@ -130,3 +130,21 @@ General feedback:
 * Edwin zei dat hij het nog niet duidelijk is waarom deze game leuk gaat zijn voraal omdat hij de game niet kon spelen.
 
 ***
+
+## 24/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings)
+
+### Meeting: Playtest sprint 2
+
+Uit de playtest kwam vooral naar voren dat meer duidelijkheid nodig is in de UI. Spelers willen beter kunnen zien wat status effects doen, hoeveel turns ze duren en op wie acties worden gebruikt.
+
+De snelle mana system die we hadden toegevoegd werd als een goede addition ervaren. Hiervoor is een issue aangemaakt.
+
+Daarnaast kwam naar voren dat de wave count duidelijker zichtbaar moet zijn in de UI. Hiervoor is ook een issue aangemaakt.
+
+Nieuwe To-Do's
+
+- [UI verbeteren voor status effects en target clarity](https://trello.com/c/qpDUEERs/112-11-status-effect-turn-counter)
+- [mana system](https://trello.com/c/hKKQCD3b/120-1-mana-costs)
+- [wave counter](https://trello.com/c/jq2R2Yy2/121-8-wave-counter)
+***
+

@@ -145,6 +145,6 @@ Nieuwe To-Do's
 
 - [UI verbeteren voor status effects en target clarity](https://trello.com/c/qpDUEERs/112-11-status-effect-turn-counter)
 - [mana system](https://trello.com/c/hKKQCD3b/120-1-mana-costs)
-- [wave counter](https://trello.com/c/jq2R2Yy2/121-8-wave-counter)
+- [wave counter](https://trello.com/c/ojJv4XKZ/108-8wave-counter)
 ***
 

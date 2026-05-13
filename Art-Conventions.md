@@ -17,6 +17,8 @@
 |Niagara System|NS_
 |Animation Blueprint|ABP_
 |Paper Flipbook|FB_
+|Font| F_
+|Font Face| FF_
 
 ## 2. NO N-GONS
 

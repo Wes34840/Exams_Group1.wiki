@@ -247,4 +247,4 @@ To display the Mana, we used the [Entity Display](https://github.com/Wes34840/Ex
 ### Getters
 * GetCurrentMana
 
-We have the mana stored server side, and the client gets the current mana at the beginning of a new round to do fast checks if there is enough mana to use a certain ability. If not, the mana indicator goes off.
+We have the mana stored server-side, and the client caches the current mana at the beginning of a new round to update the player UI and perform fast checks to see if there is enough mana to use a certain abilities. If not, the mana indicator turns off.

@@ -168,3 +168,57 @@ Children set the refs updated by the parent's logic to the desired UI elements
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/e0c47a6d-1912-4b56-acd5-31bcadc8ecdd" />
 
+```mermaid
+classDiagram
+
+WBP_EntityHealthBar <|-- WBP_PlayerHealthBar
+WBP_EntityHealthBar <|-- WBP_BaseEnemyHealthBar
+
+WBP_PlayerHealthBar <|-- WBP_OrbitHealthBar
+WBP_PlayerHealthBar <|-- WBP_MiniHealthBar
+
+WBP_BaseEnemyHealthBar <|-- WBP_EnemyHealthBar
+WBP_BaseEnemyHealthBar <|-- WBP_BossHealthBar
+
+class WBP_EntityHealthBar {
+    +RPC_Client_OnStatusEffectAdded()
+    +NewStatusEffect()
+    +SetHPBar()
+    +SetManaBar()
+}
+
+class WBP_PlayerHealthBar {
+    +NewStatusEffect() override
+    +PlayerNameText
+    +WrapBox
+}
+
+class WBP_OrbitHealthBar {
+    +HPBar
+    +ManaBar
+    +PlayerNameText
+    +WrapBox
+}
+
+class WBP_MiniHealthBar {
+    +HPBar
+    +ManaBar
+    +PlayerNameText
+    +WrapBox
+}
+
+class WBP_BaseEnemyHealthBar {
+    +NewStatusEffect() override
+    +HorizontalBox
+}
+
+class WBP_EnemyHealthBar {
+    +HPBar
+    +HorizontalBox
+}
+
+class WBP_BossHealthBar {
+    +HPBar
+    +HorizontalBox
+}
+```

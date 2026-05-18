@@ -142,7 +142,7 @@ B -->|EnemyAction| E[Update Target List]
 - EnemyAction:
 	- Removes the player's character from the available targets for the enemies to perform their attacks on.
 
-# Health component
+# Health Component
 The health system is a simple component that is implemented on BP_BaseEntity.
 It has functions to set, get, and change the CurrentHealth and MaxHealth variables.
 
@@ -166,7 +166,7 @@ To display the health, we used the [Entity Display](https://github.com/Wes34840/
 It also has a damage resistance variable that is taken into account when the ApplyHealthChange function is called and the Amount parameter is a negative integer.
 
 
-# Entity display
+# Entity Display
 
 The EntityDisplays in the game functions off of a single base class that houses all of the logic for setting defaults, linking to entities, and updating health values, mana values, and status effects, but not the visuals.
 

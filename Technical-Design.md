@@ -147,26 +147,34 @@ B -->|EnemyAction| E[Update Target List]
 The health system is a simple component that is implemented on BP_BaseEntity.
 It has functions to Set, get and change the Current- and MaxHealth variables.
 
-<img height="301" alt="image" src="https://github.com/user-attachments/assets/01aae086-ce34-4eb3-a72d-54747770d0f8" />
+To display the heath we used the Entity display
+<img height="200" alt="Healthbar" src="https://github.com/user-attachments/assets/5b9ba08d-0363-4fc2-8c7c-929ac8f562c7" />
+
+### Reset
+* ResetHealth
+### Setters
+* SetHealth
+* SetMaxHealth
+* ApplyHealthChange
+* ApplyMaxHealthChange
+* SetDamageResistance
+### Getters
+* GetCurrentHealth
+* GetMaxHealth
+* GetIsDead
 
 It also has a damage resistance variable that is taken into account when the ApplyHealthChange function is called and the Amount parameter is a negative integer.
 
-# Health display
 
-The healthbars in the game function off of a single base class that houses all of the logic for setting defaults, linking to entities and updating the health value, but no visual.
-The healthbars shown in-game inherit from it, while having their own designs that don't get muddied up by any widgets from the base class.
+# Entity display
 
-Logic inside of base class
+The Entitydisplays in the game function off of a single base class that houses all of the logic for setting defaults, linking to entities and updating the health values, mana values, status effects, but not the visual.
+The Entitydisplays shown in-game inherit from it, while having their own designs that don't get muddied up by any widgets from the base class.
 
-<img width="700" alt="Logic inside of base class" src="https://github.com/user-attachments/assets/224d32ca-0ed8-47ff-9c74-2764bcc0974e" />
+<img  height="100" alt="HealthbarBoss" src="https://github.com/user-attachments/assets/5ccacf7c-0a9e-4973-93dd-00b14ae321e9" />
 
-Design in Children
 
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/b425d08d-061b-42ec-bb80-be8fc4f1f5cd" />
-
-Children set the refs updated by the parent's logic to the desired UI elements
-
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/e0c47a6d-1912-4b56-acd5-31bcadc8ecdd" />
+## Class Diagram of the Entitydisplays:
 
 ```mermaid
 classDiagram

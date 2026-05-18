@@ -147,6 +147,7 @@ The health system is a simple component that is implemented on BP_BaseEntity.
 It has functions to set, get, and change the CurrentHealth and MaxHealth variables.
 
 To display the health, we used the [Entity Display](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design#entity-display).
+
 <img height="200" alt="Healthbar" src="https://github.com/user-attachments/assets/5b9ba08d-0363-4fc2-8c7c-929ac8f562c7" />
 
 ### Reset

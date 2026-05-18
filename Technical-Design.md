@@ -236,7 +236,7 @@ The health system is a simple component that is implemented on BP_BaseEntity.
 
 To display the Mana, we used the [Entity Display](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design#entity-display).
 
-<img height="200" alt="Healthbar" src="https://github.com/user-attachments/assets/5b9ba08d-0363-4fc2-8c7c-929ac8f562c7" />
+<img height="400" alt="ManaIncicator" src="https://github.com/user-attachments/assets/8dd3297c-488f-4674-9925-d48f88556b56" />
 
 ### Regen
 * RegenMana
@@ -246,3 +246,5 @@ To display the Mana, we used the [Entity Display](https://github.com/Wes34840/Ex
 * RemoveMana
 ### Getters
 * GetCurrentMana
+
+We have the mana stored server side, and the client gets the current mana at the beginning of a new round to do fast checks if there is enough mana to use a certain ability. If not, the mana indicator goes off.

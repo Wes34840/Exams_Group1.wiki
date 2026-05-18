@@ -232,7 +232,7 @@ class WBP_BossHealthBar {
 ```
 
 # Mana Component
-The health system is a simple component that is implemented on BP_BaseEntity.
+The mana system is a simple component that is implemented on BP_BaseEntity. It has been bound to the GameManager, checking the GameState enum. If the GameState changes to PlayerTurn, the RegenMana function gets triggered.
 
 To display the Mana, we used the [Entity Display](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design#entity-display).
 

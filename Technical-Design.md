@@ -143,11 +143,10 @@ B -->|EnemyAction| E[Update Target List]
 	- Removes the player's character from the available targets for the enemies to perform their attacks on.
 
 # Health component
-
 The health system is a simple component that is implemented on BP_BaseEntity.
-It has functions to Set, get and change the Current- and MaxHealth variables.
+It has functions to set, get, and change the CurrentHealth and MaxHealth variables.
 
-To display the heath we used the Entity display
+To display the health, we used the [Entity Display](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design#entity-display).
 <img height="200" alt="Healthbar" src="https://github.com/user-attachments/assets/5b9ba08d-0363-4fc2-8c7c-929ac8f562c7" />
 
 ### Reset
@@ -168,13 +167,13 @@ It also has a damage resistance variable that is taken into account when the App
 
 # Entity display
 
-The Entitydisplays in the game function off of a single base class that houses all of the logic for setting defaults, linking to entities and updating the health values, mana values, status effects, but not the visual.
-The Entitydisplays shown in-game inherit from it, while having their own designs that don't get muddied up by any widgets from the base class.
+The EntityDisplays in the game functions off of a single base class that houses all of the logic for setting defaults, linking to entities, and updating health values, mana values, and status effects, but not the visuals.
 
-<img  height="100" alt="HealthbarBoss" src="https://github.com/user-attachments/assets/5ccacf7c-0a9e-4973-93dd-00b14ae321e9" />
+The EntityDisplays shown in-game inherit from it while having their own designs that do not get muddied up by widgets from the base class.
 
+<img height="100" alt="HealthbarBoss" src="https://github.com/user-attachments/assets/5ccacf7c-0a9e-4973-93dd-00b14ae321e9" />
 
-## Class Diagram of the Entitydisplays:
+## Class Diagram of the EntityDisplays:
 
 ```mermaid
 classDiagram

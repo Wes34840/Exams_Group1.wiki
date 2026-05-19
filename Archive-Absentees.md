@@ -50,8 +50,6 @@ Isaac — 07:32
 
 Ik ben wat later
 
-<img height="250" alt="image" src="https://github.com/user-attachments/assets/6c9eee01-7a6b-4df2-99ae-0176072dadae" />
-
 Wessel — 08:03
 
 Ik ben ~20 min later, bussen rijden niet

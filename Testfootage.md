@@ -21,8 +21,6 @@ Hieronder staan wat vragen die gebruikt kunnen/gaan gebruikt worden in de vragen
 
 ### **Test 1** 06/04/2026
 
-Meeting: https://trello.com/c/WlzRAIYm/82-dedesign-van-ui
-
 1. Wat viel je als eerste op (visueel of qua gameplay)?
 
 **Persoon1**: visueel was het goed alleen waren de letters van de attacks minder goed leesbaar
@@ -88,8 +86,6 @@ Meeting:
 ***
 
 ### **Test 2** 24/04/2026
-
-Meeting: 
 
 1. Wat vond je het leukst?
 

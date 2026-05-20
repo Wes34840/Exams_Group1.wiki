@@ -76,7 +76,7 @@ playeraction -->|execute player action| player_done{All players attacked?}
 player_done -->|no| playeraction
 player_done -->|yes| enemyaction(Enemy Action)
 
-enemyaction -->|QTE| Target_QuickTimeEvent(Execute QTE On Target Player)
+enemyaction -->|Target Player| Target_QuickTimeEvent(Execute QTE On Target Player)
 Target_QuickTimeEvent -->|execute enemy action| enemy_done{All enemies attacked?}
 enemy_done -->|no| enemyaction
 enemy_done -->|yes| check_end{All players or enemies defeated?}

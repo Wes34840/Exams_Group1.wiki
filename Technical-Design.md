@@ -101,6 +101,8 @@ The queued actions are executed sequentially using the `PlayerInputQueue`, ensur
 
 In this state, the enemy chooses their action and performs it in the same state. When all enemies have performed their action, the GameState goes back to PlayerTurn.
 
+### Player's Quick Time Event
+
 ## SessionUpdate
 Joining or leaving the game has different logic depending on the current active GameState to prevent unintended behavior from both the server and client sides.
 

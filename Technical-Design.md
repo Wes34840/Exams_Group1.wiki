@@ -267,10 +267,13 @@ This allows status effects to trigger at different times and makes it quick to l
 
 The `WaveCounter` counts up to determine when to remove the status effect, and `StackCount` keeps track of how many stacks of the status effect are applied.
 
-<img width="500" src="https://github.com/user-attachments/assets/93b777c7-e507-4587-938b-8ee07acf790d" />
-
 When creating a status effect, we added these options to create more interesting effects.
 
-<img width="250" src="https://github.com/user-attachments/assets/7f10ee43-81d0-4239-a275-1b94d97c5960" />
+<img height="300" src="https://github.com/user-attachments/assets/93b777c7-e507-4587-938b-8ee07acf790d" />
+<img height="300" src="https://github.com/user-attachments/assets/7f10ee43-81d0-4239-a275-1b94d97c5960" />
+
+
+
+
 
 

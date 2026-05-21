@@ -15,10 +15,10 @@
   
 **2. Development Phase**
 
-### Code (C++ / Blueprints) [↑](https://github.com/Wes34840/Exams_Group1/wiki/Pipeline)
+### Code Blueprints [↑](https://github.com/Wes34840/Exams_Group1/wiki/Pipeline)
 
 The developer then follows the [Code Conventions](https://github.com/Wes34840/Exams_Group1/wiki/Code-Conventions) 
-to implement the required changes in C++ or Blueprints.
+to implement the required changes in Blueprints.
 
 **3. Testing**
 

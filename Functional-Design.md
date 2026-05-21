@@ -83,6 +83,10 @@ Voor de enemies hebben we er voor gekozen om deze wat minder kleur te geven dan 
 
 <img Height="220" alt="image" src="https://github.com/user-attachments/assets/ec01d56c-86ee-4d05-95b8-5f60ee5b3045" />
 
+
+***
+
+
 #### Abysal Monarch
 
 <img height="250" alt="Mechas_y2k" src="https://github.com/user-attachments/assets/7e94a461-0631-4338-987b-4f024fd48944" />
@@ -124,4 +128,3 @@ Wanneer een enemy aanvalt, krijgt de getroffen speler één of meerdere quick ti
 Het punt van de UI design is om kinderen terug te brengen naar het verleden, waar je allemaal verschillende soorten controllers en gadgets had die er heel gedetaileerd uit zagen, en vreemde vormen hadden vergeleken met nu waar alles er modern en hetzelfde uit ziet.
 
 <img height="400" alt="image" src="https://github.com/user-attachments/assets/c35f1cd5-bdb1-4925-936c-3f5c5c00ab2a" />
-

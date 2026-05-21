@@ -70,18 +70,18 @@ Voor de 2 playable characters die we hebben gemaakt hebben we ervoor gekozen om 
 
 #### Orbit
 
-<img height="400" alt="image" src="https://github.com/user-attachments/assets/c6a5976e-8372-4cec-8cb8-d6e71880c870" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/c6a5976e-8372-4cec-8cb8-d6e71880c870" />
 <img height="300" alt="image" src="https://github.com/user-attachments/assets/a974eed3-f751-4a27-ab94-0997121287ed" />
-<img height="400" alt="image" src="https://github.com/user-attachments/assets/23aa023e-ead6-4624-a18e-1d776139f8f1" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/23aa023e-ead6-4624-a18e-1d776139f8f1" />
 
 
 ***
 
 #### Mimi
 
-<img height="400" alt="image" src="https://github.com/user-attachments/assets/e2b6d8fe-6fcd-4e57-95f7-985ee630a284" />
-<img width="866" height="703" alt="image" src="https://github.com/user-attachments/assets/f124f793-7677-4bc1-a53d-3666e2c2ae3d" />
-<img width="1122" height="1402" alt="image" src="https://github.com/user-attachments/assets/35337e4c-1f1f-43e2-a8f4-9dc495cbf8a0" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/e2b6d8fe-6fcd-4e57-95f7-985ee630a284" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/f124f793-7677-4bc1-a53d-3666e2c2ae3d" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/35337e4c-1f1f-43e2-a8f4-9dc495cbf8a0" />
 
 
 ### Enemies

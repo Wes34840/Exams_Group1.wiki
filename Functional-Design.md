@@ -76,6 +76,9 @@ Voor de 2 playable characters die we hebben gemaakt hebben we ervoor gekozen om 
 <img height="300" alt="image" src="https://github.com/user-attachments/assets/332de4f5-c321-4cfd-b8ac-224599e4c8b6" />
 <img height="300" alt="image" src="https://github.com/user-attachments/assets/23aa023e-ead6-4624-a18e-1d776139f8f1" />
 
+**Animations**
+
+https://github.com/user-attachments/assets/2ec20c79-4b9f-47f0-87fd-1d3d0c4443aa
 
 ***
 

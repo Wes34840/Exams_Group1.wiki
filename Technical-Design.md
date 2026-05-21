@@ -271,6 +271,6 @@ The `WaveCounter` counts up to determine when to remove the status effect, and `
 
 When creating a status effect, we added these options to create more interesting effects.
 
-<img width="500" src="https://github.com/user-attachments/assets/7f10ee43-81d0-4239-a275-1b94d97c5960" />
+<img width="250" src="https://github.com/user-attachments/assets/7f10ee43-81d0-4239-a275-1b94d97c5960" />
 
 

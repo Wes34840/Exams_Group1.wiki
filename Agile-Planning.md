@@ -17,36 +17,1141 @@ Story points are shown at the bottom of a card; one point represents approximate
 |${\color{Purple}Purple}$|Sound|ToDo|
 
 ## Trello Images Backups
-### 10/04/2026
 
-<img width="500" src="https://github.com/user-attachments/assets/29b87c3e-92e6-4c65-ac30-241df24bf267" />
+### 21/05/2026
+
+<img width="500" src="https://github.com/user-attachments/assets/24a51387-39b4-4491-9bfc-d680bb7179b3" />
 
 ### 24/04/2026
 
 <img width="500" src="https://github.com/user-attachments/assets/00059730-a5fd-4c20-84dc-a462ec4a12c7" />
 
-## Trello Activity Backup
+### 10/04/2026
 
+<img width="500" src="https://github.com/user-attachments/assets/29b87c3e-92e6-4c65-ac30-241df24bf267" />
+
+## Trello Activity Backup
 
 ```
 
+
+Funadama marked {2} Sir. Orbit Rapier (melee Player) complete
+1 hour ago via Automation
+
+Funadama moved {2} Sir. Orbit Rapier (melee Player) from Sprint Backlog to User Done
+1 hour ago
+
+Funadama marked {6} Boss complete
+1 hour ago via Automation
+
+Funadama moved {6} Boss from Sprint Backlog to User Done
+1 hour ago
+
+Funadama marked {3} Echo (Ranger player) complete
+1 hour ago via Automation
+
+Funadama moved {3} Echo (Ranger player) from Sprint Backlog to User Done
+1 hour ago
+
+Funadama marked {5} Enemy 1 complete
+1 hour ago via Automation
+
+Funadama moved {5} Enemy 1 from Sprint Backlog to User Done
+1 hour ago
+
+Funadama marked {11} Status effects complete
+1 hour ago via Automation
+
+Funadama moved {11} Status effects from Sprint Backlog to User Done
+1 hour ago
+
+Hearless moved {0,2,3,5,6} Sound effects from To Do to Doing
+2 hours ago
+
+Hearless added Wes to {8} Main Theme Music
+2 hours ago
+
+Hearless added Wes to {0,2,3,5,6} Sound effects
+2 hours ago
+
+Funadama moved {4} QTE sequencer from Review to Implementing
+3 hours ago
+
+Funadama marked {3} VFX system implementeren complete
+3 hours ago via Automation
+
+Funadama moved {3} VFX system implementeren from Review to Done
+3 hours ago
+
+Funadama marked {2}{3} UI Icons Player Characters REDESIGN complete
+3 hours ago via Automation
+
+Funadama moved {2}{3} UI Icons Player Characters REDESIGN from Review to Done
+3 hours ago
+
+Funadama added Wes to {6} boss entry and death animation
+3 hours ago
+
+Funadama marked {6} boss entry and death animation complete
+3 hours ago via Automation
+
+Funadama moved {6} boss entry and death animation from Review to Done
+3 hours ago
+
+Funadama marked {6} Boss blijft in view van camera tijdens ult complete
+3 hours ago via Automation
+
+Funadama moved {6} Boss blijft in view van camera tijdens ult from Review to Done
+3 hours ago
+
+Funadama marked {0} waiting screen complete
+3 hours ago via Automation
+
+Funadama moved {0} waiting screen from Review to Done
+3 hours ago
+
+Funadama joined {0} waiting screen
+4 hours ago
+
+Funadama moved {0} waiting screen from To Do to Review
+4 hours ago
+
+Funadama added {0} waiting screen to To Do
+4 hours ago
+
+Wes moved {6} Boss blijft in view van camera tijdens ult from Doing to Review
+May 20, 2026, 9:17 PM
+
+Wes moved {6} boss entry and death animation from To Do to Review
+May 20, 2026, 8:28 PM
+
+Wes moved {3} VFX system implementeren from Doing to Review
+May 20, 2026, 7:00 PM
+
+Wes archived {8} Ability selection ui
+May 20, 2026, 6:31 PM
+
+Wes moved {8} Ability selection ui from To Do to Review
+May 20, 2026, 6:31 PM
+
+Wes completed Melee Character on {2}{3} UI Icons Player Characters REDESIGN
+May 20, 2026, 6:31 PM
+
+Wes moved {2}{3} UI Icons Player Characters REDESIGN from Doing to Review
+May 20, 2026, 6:31 PM
+
+Wes marked {2}{3} UI Icons Player Characters REDESIGN incomplete
+May 20, 2026, 6:11 PM
+
+Wes moved {2}{3} UI Icons Player Characters REDESIGN from Done to Doing
+May 20, 2026, 6:10 PM
+
+Wes completed Melee Character (Orbit) on {2}{3} UI Icons Player Characters
+May 20, 2026, 6:10 PM
+
+Funadama marked {2}{3} UI Icons Player Characters complete
+May 20, 2026, 6:10 PM via Automation
+
+Wes moved {2}{3} UI Icons Player Characters from Doing to Done
+May 20, 2026, 6:10 PM
+
+Wes archived {8} Props - CD houder
+May 20, 2026, 6:10 PM
+
+Funadama marked {8} Props - CD houder complete
+May 20, 2026, 6:10 PM via Automation
+
+Wes moved {8} Props - CD houder from Doing to Done
+May 20, 2026, 6:10 PM
+
+Funadama marked {2}{3} UI Icons Player Characters REDESIGN complete
+May 20, 2026, 6:10 PM via Automation
+
+Wes moved {2}{3} UI Icons Player Characters REDESIGN from Doing to Done
+May 20, 2026, 6:10 PM
+
+Wes moved {6} Boss blijft in view van camera tijdens ult from To Do to Doing
+May 20, 2026, 6:09 PM
+
+Wes added {6} boss entry and death animation to To Do
+May 20, 2026, 6:09 PM
+
+Wes added {2,3,5,6} Sound effects to To Do
+May 20, 2026, 6:09 PM
+
+Wes joined {6} Boss blijft in view van camera tijdens ult
+May 20, 2026, 6:07 PM
+
+Wes added {6} Boss blijft in view van camera tijdens ult to To Do
+May 20, 2026, 6:07 PM
+
+Funadama marked {8} Props - Poles complete
+May 20, 2026, 3:25 PM via Automation
+
+Funadama marked {8} Props - Cassette tape complete
+May 20, 2026, 3:25 PM via Automation
+
+Funadama marked {8} Props - CD complete
+May 20, 2026, 3:25 PM via Automation
+
+Wes moved {8} Props - Poles from Review to Done
+May 20, 2026, 3:25 PM
+
+Funadama marked {8} Props - CD/Cassette boombox complete
+May 20, 2026, 3:25 PM via Automation
+
+Wes moved {8} Props - Cassette tape from Review to Done
+May 20, 2026, 3:25 PM
+
+Funadama marked {8} Props - Engine/Rocket complete
+May 20, 2026, 3:25 PM via Automation
+
+Wes moved {8} Props - CD from Review to Done
+May 20, 2026, 3:25 PM
+
+Funadama marked {8} Environment Props complete
+May 20, 2026, 3:25 PM via Automation
+
+Wes moved {8} Props - CD/Cassette boombox from Review to Done
+May 20, 2026, 3:25 PM
+
+Funadama marked {8} Props - Mp3 player complete
+May 20, 2026, 3:25 PM via Automation
+
+Wes moved {8} Props - Engine/Rocket from Review to Done
+May 20, 2026, 3:25 PM
+
+Wes moved {8} Environment Props from Review to Done
+May 20, 2026, 3:25 PM
+
+Funadama marked {8} Props - Billboards complete
+May 20, 2026, 3:25 PM via Automation
+
+Wes moved {8} Props - Mp3 player from Review to Done
+May 20, 2026, 3:25 PM
+
+Funadama marked {8} Props - Cables complete
+May 20, 2026, 3:25 PM via Automation
+
+Wes moved {8} Props - Billboards from Review to Done
+May 20, 2026, 3:25 PM
+
+Funadama marked {8} Props - Tamagotchi complete
+May 20, 2026, 3:25 PM via Automation
+
+Wes moved {8} Props - Cables from Review to Done
+May 20, 2026, 3:25 PM
+
+Funadama marked {0} InfoScreen complete
+May 20, 2026, 3:25 PM via Automation
+
+Wes moved {8} Props - Tamagotchi from Review to Done
+May 20, 2026, 3:25 PM
+
+Wes moved {0} InfoScreen from Review to Done
+May 20, 2026, 3:25 PM
+
+Wes archived {8} Shader setup
+May 20, 2026, 3:12 PM
+
+Wes moved {8} Props - Billboards from Doing to Review
+May 20, 2026, 2:21 PM
+
+Funadama marked {3} Mimi VFX complete
+May 20, 2026, 1:55 PM via Automation
+
+Felis (Olesia) moved {3} Mimi VFX from Review to Done
+May 20, 2026, 1:55 PM
+
+Funadama joined {0} InfoScreen
+May 20, 2026, 1:48 PM
+
+Funadama moved {0} InfoScreen from To Do to Review
+May 20, 2026, 1:48 PM
+
+Funadama moved {4} QTE sequencer from Doing to Review
+May 20, 2026, 1:48 PM
+
+Funadama marked {6} Boss enemy model + Textures complete
+May 20, 2026, 12:47 PM via Automation
+
+Wes moved {6} Boss enemy model + Textures from Review to Done
+May 20, 2026, 12:47 PM
+
+Funadama marked {11} DA_DmgBuff_StatusEffect complete
+May 20, 2026, 12:47 PM via Automation
+
+Funadama marked {11} DA_Protect_StatusEffect complete
+May 20, 2026, 12:47 PM via Automation
+
+Wes moved {11} DA_DmgBuff_StatusEffect from Review to Done
+May 20, 2026, 12:47 PM
+
+Funadama marked {11} DA_ManaBuff_StatusEffect complete
+May 20, 2026, 12:47 PM via Automation
+
+Wes moved {11} DA_Protect_StatusEffect from Review to Done
+May 20, 2026, 12:47 PM
+
+Funadama marked {6} Boss Enemy complete
+May 20, 2026, 12:47 PM via Automation
+
+Wes moved {11} DA_ManaBuff_StatusEffect from Review to Done
+May 20, 2026, 12:47 PM
+
+Wes moved {6} Boss Enemy from Review to Done
+May 20, 2026, 12:47 PM
+
+Funadama moved {4} QTE sequencer from Review to Doing
+May 19, 2026, 4:36 PM
+
+Funadama attached image.png to {8} Ability selection ui
+May 19, 2026, 4:34 PM
+Attachment Preview
+
+Funadama added {0} InfoScreen to To Do
+May 19, 2026, 4:34 PM
+
+Funadama moved {11} DA_DmgBuff_StatusEffect from Doing to Review
+May 19, 2026, 4:33 PM
+
+Funadama moved {11} DA_Protect_StatusEffect from Doing to Review
+May 19, 2026, 4:33 PM
+
+Funadama moved {11} DA_ManaBuff_StatusEffect from Doing to Review
+May 19, 2026, 4:33 PM
+
+Funadama moved {11} DA_Protect_StatusEffect from To Do to Doing
+May 18, 2026, 3:13 PM
+
+Funadama joined {11} DA_Protect_StatusEffect
+May 18, 2026, 3:13 PM
+
+Funadama moved {11} DA_ManaBuff_StatusEffect from To Do to Doing
+May 18, 2026, 3:13 PM
+
+Funadama joined {11} DA_ManaBuff_StatusEffect
+May 18, 2026, 3:13 PM
+
+Funadama moved {11} DA_DmgBuff_StatusEffect from To Do to Doing
+May 18, 2026, 3:13 PM
+
+Funadama joined {11} DA_DmgBuff_StatusEffect
+May 18, 2026, 3:13 PM
+
+Wes moved {6} Boss Enemy from Doing to Review
+May 18, 2026, 2:44 PM
+
+Wes joined {6} Boss Enemy
+May 18, 2026, 2:44 PM
+
+Wes added {6} Boss Enemy to Doing
+May 18, 2026, 2:44 PM
+
+Funadama archived {8} Block 100% maken
+May 18, 2026, 2:22 PM
+
+Funadama marked {8} Ability info complete
+May 18, 2026, 2:22 PM via Automation
+
+Funadama moved {8} Ability info from To Do to Done
+May 18, 2026, 2:22 PM
+
+Funadama joined {8} Ability info
+May 18, 2026, 2:22 PM
+
+Funadama added {11} DA_Protect_StatusEffect to To Do
+May 18, 2026, 2:21 PM
+
+Funadama added {11} DA_ManaBuff_StatusEffect to To Do
+May 18, 2026, 2:21 PM
+
+Funadama added {11} DA_DmgBuff_StatusEffect to To Do
+May 18, 2026, 2:20 PM
+
+Funadama marked {1} Mana system complete
+May 18, 2026, 2:20 PM via Automation
+
+Funadama moved {1} Mana system from Sprint Backlog to User Done
+May 18, 2026, 2:20 PM
+
+Funadama marked {7} Server ui session join and create complete
+May 18, 2026, 12:48 PM via Automation
+
+Funadama moved {7} Server ui session join and create from To Do to Done
+May 18, 2026, 12:48 PM
+
+Funadama marked {8} environment implementation complete
+May 18, 2026, 12:47 PM via Automation
+
+Funadama moved {8} environment implementation from Review to Done
+May 18, 2026, 12:47 PM
+
+Funadama marked {3} UI design van Echo complete
+May 18, 2026, 12:47 PM via Automation
+
+Funadama moved {3} UI design van Echo from Review to Done
+May 18, 2026, 12:47 PM
+
+Funadama marked {2} Character Orbit redesign complete
+May 18, 2026, 12:47 PM via Automation
+
+Funadama moved {2} Character Orbit redesign from Review to Done
+May 18, 2026, 12:47 PM
+
+Funadama marked {3} Mimi Cast ability animation complete
+May 18, 2026, 12:47 PM via Automation
+
+Funadama moved {3} Mimi Cast ability animation from Review to Done
+May 18, 2026, 12:47 PM
+
+Funadama marked {3} Ranged Character (Mimi) 3D redesign complete
+May 18, 2026, 12:47 PM via Automation
+
+Funadama moved {3} Ranged Character (Mimi) 3D redesign from Implementing to Done
+May 18, 2026, 12:46 PM
+
+Funadama moved {3} Ranged Character (Mimi) 3D redesign from Review to Implementing
+May 18, 2026, 12:46 PM
+
+Funadama marked {6} Boss enemy animation complete
+May 18, 2026, 12:46 PM via Automation
+
+Funadama moved {6} Boss enemy animation from Review to Done
+May 18, 2026, 12:46 PM
+
+Funadama marked {3} Ranged Character Rig/Animations complete
+May 18, 2026, 12:46 PM via Automation
+
+Funadama moved {3} Ranged Character Rig/Animations from Doing to Done
+May 18, 2026, 12:46 PM
+
+Funadama added Vash to {3} Ranged Character Rig/Animations
+May 18, 2026, 12:46 PM
+
+Funadama archived {7} Server List ui
+May 18, 2026, 12:46 PM
+
+Funadama marked {3} Phone UI Design complete
+May 18, 2026, 12:45 PM via Automation
+
+Funadama moved {3} Phone UI Design from Review to Done
+May 18, 2026, 12:45 PM
+
+Funadama moved {2} Sir. Orbit Rapier (melee Player) from Product Backlog to Sprint Backlog
+May 18, 2026, 12:45 PM
+
+Funadama marked {3} Mimi Stun Ability Animation complete
+May 18, 2026, 12:44 PM via Automation
+
+Funadama marked {3} Mimi Ultimate Animation complete
+May 18, 2026, 12:44 PM via Automation
+
+Wes moved {3} Mimi Stun Ability Animation from Review to Done
+May 18, 2026, 12:44 PM
+
+Funadama marked {3} Mimi Idle Animation complete
+May 18, 2026, 12:44 PM via Automation
+
+Funadama marked {3} Mimi Special Attack Animation complete
+May 18, 2026, 12:44 PM via Automation
+
+Wes moved {3} Mimi Ultimate Animation from Review to Done
+May 18, 2026, 12:44 PM
+
+Wes moved {3} Mimi Idle Animation from Review to Done
+May 18, 2026, 12:44 PM
+
+Funadama marked {3} Mimi Basic Attack Animation complete
+May 18, 2026, 12:44 PM via Automation
+
+Wes moved {3} Mimi Special Attack Animation from Review to Done
+May 18, 2026, 12:44 PM
+
+Funadama marked {3} Mimi Hit Animation complete
+May 18, 2026, 12:44 PM via Automation
+
+Wes moved {3} Mimi Basic Attack Animation from Review to Done
+May 18, 2026, 12:44 PM
+
+Wes moved {3} Mimi Hit Animation from Review to Done
+May 18, 2026, 12:44 PM
+
+Funadama marked {7} Server List ui complete
+May 18, 2026, 12:43 PM via Automation
+
+Wes moved {7} Server List ui from To Do to Done
+May 18, 2026, 12:43 PM
+
+Wes added Vash to {3} Mimi Cast ability animation
+May 18, 2026, 12:43 PM
+
+Wes added Vash to {3} Mimi Stun Ability Animation
+May 18, 2026, 12:43 PM
+
+Wes added Vash to {3} Mimi Ultimate Animation
+May 18, 2026, 12:43 PM
+
+Wes added Vash to {3} Mimi Idle Animation
+May 18, 2026, 12:43 PM
+
+Wes added Vash to {3} Mimi Special Attack Animation
+May 18, 2026, 12:43 PM
+
+Wes added Vash to {3} Mimi Basic Attack Animation
+May 18, 2026, 12:43 PM
+
+Wes added Vash to {3} Mimi Hit Animation
+May 18, 2026, 12:43 PM
+
+Wes moved {3} Mimi Hit Animation from To Do to Review
+May 18, 2026, 12:42 PM
+
+Wes moved {3} Mimi Basic Attack Animation from To Do to Review
+May 18, 2026, 12:42 PM
+
+Wes moved {3} Mimi Special Attack Animation from To Do to Review
+May 18, 2026, 12:42 PM
+
+Funadama marked {2} Melee Character Textures complete
+May 18, 2026, 12:42 PM via Automation
+
+Wes moved {2} Melee Character Textures from To Do to Done
+May 18, 2026, 12:42 PM
+
+Wes moved {2} Melee Character Textures from To Do to Review
+May 18, 2026, 12:42 PM
+
+Wes moved {3} Mimi Stun Ability Animation from To Do to Review
+May 18, 2026, 12:42 PM
+
+Wes moved {3} Mimi Cast ability animation from To Do to Review
+May 18, 2026, 12:42 PM
+
+Wes moved {3} Mimi Idle Animation from To Do to Review
+May 18, 2026, 12:42 PM
+
+Funadama marked {3} Ranged Character Textures complete
+May 18, 2026, 12:40 PM via Automation
+
+Wes moved {3} Ranged Character Textures from Review to Done
+May 18, 2026, 12:40 PM
+
+Funadama marked {3} Ranged Character 3D Model complete
+May 18, 2026, 12:40 PM via Automation
+
+Wes moved {3} Ranged Character 3D Model from Review to Done
+May 18, 2026, 12:40 PM
+
+Funadama marked {8} Redesign van UI complete
+May 18, 2026, 12:40 PM via Automation
+
+Wes moved {8} Redesign van UI from Review to Done
+May 18, 2026, 12:40 PM
+
+Funadama marked {8} Smart Targeting complete
+May 18, 2026, 12:40 PM via Automation
+
+Wes moved {8} Smart Targeting from Review to Done
+May 18, 2026, 12:40 PM
+
+Hearless moved {4} QTE sequencer from Doing to Review
+May 18, 2026, 11:43 AM
+
+Funadama moved {8} Smart Targeting from Doing to Review
+May 18, 2026, 11:37 AM
+
+Funadama marked {0} Hidden attack screen complete
+May 18, 2026, 11:37 AM via Automation
+
+Funadama moved {0} Hidden attack screen from To Do to Done
+May 18, 2026, 11:37 AM
+
+Funadama joined {0} Hidden attack screen
+May 18, 2026, 11:37 AM
+
+Wes moved {6} Boss enemy animation from Doing to Review
+May 18, 2026, 11:32 AM
+
+Wes moved {6} Boss enemy model + Textures from Doing to Review
+May 18, 2026, 11:32 AM
+
+Wes added Vash to {6} Boss enemy animation
+May 18, 2026, 11:31 AM
+
+Funadama moved {8} Smart Targeting from To Do to Doing
+May 18, 2026, 11:31 AM
+
+Wes added Jilenko van Scheppingen to {6} Boss enemy model
+May 18, 2026, 11:31 AM
+
+Wes added Jilenko van Scheppingen to {6} Boss enemy animation
+May 18, 2026, 11:31 AM
+
+Wes added {6} Boss enemy animation to Doing
+May 18, 2026, 11:31 AM
+
+Wes added {6} Boss enemy model to Doing
+May 18, 2026, 11:31 AM
+
+Wes moved {3} Ranged Character (Mimi) 3D redesign from Doing to Review
+May 18, 2026, 11:30 AM
+
+Wes moved {2} Character Orbit redesign from Doing to Review
+May 18, 2026, 11:30 AM
+
+Funadama joined {8} Smart Targeting
+May 18, 2026, 11:30 AM
+
+Funadama added {8} Smart Targeting to To Do
+May 18, 2026, 11:30 AM
+
+Funadama marked {7} Double Player complete
+May 18, 2026, 10:41 AM via Automation
+
+Funadama moved {7} Double Player from Review to Done
+May 18, 2026, 10:41 AM
+
+Funadama marked {11} Access None Error complete
+May 18, 2026, 10:41 AM via Automation
+
+Funadama moved {11} Access None Error from Review to Done
+May 18, 2026, 10:41 AM
+
+Funadama marked {8} Target dead players complete
+May 18, 2026, 10:41 AM via Automation
+
+Funadama moved {8} Target dead players from Review to Done
+May 18, 2026, 10:41 AM
+
+Funadama marked {11} Status effect turn counter complete
+May 18, 2026, 10:41 AM via Automation
+
+Funadama moved {11} Status effect turn counter from Review to Done
+May 18, 2026, 10:41 AM
+
+Funadama moved {3} Phone UI Design from To Do to Review
+May 18, 2026, 10:41 AM
+
+Funadama joined {3} Phone UI Design
+May 18, 2026, 10:41 AM
+
+Wes moved {3} Mimi VFX from Doing to Review
+May 15, 2026, 5:49 PM
+
+Funadama moved {6} Boss from Product Backlog to Sprint Backlog
+May 13, 2026, 3:08 PM
+
+Funadama archived {3} Gun Model
+May 13, 2026, 3:08 PM
+
+Funadama marked {11} Status effect icon complete
+May 13, 2026, 3:07 PM via Automation
+
+Funadama moved {11} Status effect icon from To Do to Done
+May 13, 2026, 3:07 PM
+
+Funadama added Jilenko van Scheppingen to {11} Status effect icon
+May 13, 2026, 3:07 PM
+
+Funadama attached {7A3A58C9-BF79-4247-85AE-5C64133B086D}.png to {0} Hidden attack screen
+May 13, 2026, 3:05 PM
+Attachment Preview
+
+Funadama added {0} Hidden attack screen to To Do
+May 13, 2026, 3:04 PM
+
+Funadama moved {8} Target dead players from Doing to Review
+May 13, 2026, 2:57 PM
+
+Funadama joined {8} Target dead players
+May 13, 2026, 2:57 PM
+
+Funadama moved {8} Target dead players from To Do to Doing
+May 13, 2026, 2:57 PM
+
+Wies Peschke attached image.png to {8} Props - Billboards
+May 13, 2026, 2:27 PM
+Attachment Preview
+
+Wies Peschke attached image.png to {8} Props - Billboards
+May 13, 2026, 2:27 PM
+Attachment Preview
+
+Wies Peschke completed Textures on {8} Props - Billboards
+May 13, 2026, 2:26 PM
+
+Wies Peschke completed Textures on {8} Props - Billboards
+May 13, 2026, 2:26 PM
+
+Wies Peschke moved {8} Props - Poles from Doing to Review
+May 13, 2026, 2:26 PM
+
+Wies Peschke attached image.png to {8} Props - Poles
+May 13, 2026, 2:26 PM
+Attachment Preview
+
+Wies Peschke completed Textures on {8} Props - Poles
+May 13, 2026, 2:26 PM
+
+Funadama marked {0} Client-side feedback complete
+May 13, 2026, 2:20 PM via Automation
+
+Funadama moved {0} Client-side feedback from Review to Done
+May 13, 2026, 2:20 PM
+
+Funadama moved {11} Status effect turn counter from Doing to Review
+May 13, 2026, 12:52 PM
+
+Funadama moved {11} Access None Error from Doing to Review
+May 13, 2026, 12:52 PM
+
+Wes joined {3} Mimi Action VFX implementeren
+May 13, 2026, 10:33 AM
+
+Wes moved {3} Mimi Action VFX implementeren from To Do to Doing
+May 13, 2026, 10:33 AM
+
+Wes added {3} Mimi Action VFX implementeren to To Do
+May 13, 2026, 10:32 AM
+
+Funadama added {8} Target dead players to To Do
+May 13, 2026, 10:26 AM
+
+Wes moved {7} Double Player from Doing to Review
+May 13, 2026, 9:47 AM
+
+Wes joined {7} Double Player
+May 13, 2026, 9:38 AM
+
+Wes moved {7} Double Player from To Do to Doing
+May 13, 2026, 9:38 AM
+
+Funadama moved {0} Client-side feedback from Doing to Review
+May 12, 2026, 4:46 PM
+
+Funadama marked {8} Stun doesn't stun complete
+May 12, 2026, 4:46 PM via Automation
+
+Funadama moved {8} Stun doesn't stun from Review to Done
+May 12, 2026, 4:46 PM
+
+Funadama joined {11} Access None Error
+May 11, 2026, 1:36 PM
+
+Funadama moved {11} Access None Error from To Do to Doing
+May 11, 2026, 1:36 PM
+
+Hearless joined {8} Props - Poles
+May 11, 2026, 12:13 PM
+
+Wies Peschke attached Billboard1.zip to {8} Props - Billboards
+May 11, 2026, 12:07 PM
+
+Wies Peschke attached Billboard2.zip to {8} Props - Billboards
+May 11, 2026, 12:05 PM
+
+Wies Peschke attached image.png to {8} Props - Billboards
+May 11, 2026, 12:04 PM
+Attachment Preview
+
+Wies Peschke attached image.png to {8} Props - Billboards
+May 11, 2026, 12:03 PM
+Attachment Preview
+
+Wes moved {8} Stun doesn't stun from Doing to Review
+May 11, 2026, 11:26 AM
+
+Wes moved {8} Stun doesn't stun from To Do to Doing
+May 11, 2026, 9:42 AM
+
+Wes joined {8} Stun doesn't stun
+May 11, 2026, 9:42 AM
+
+Wes joined {0} Haptic feedback
+May 11, 2026, 9:32 AM
+
+Wes moved {0} Haptic feedback from To Do to Doing
+May 11, 2026, 9:32 AM
+
+Funadama marked {1} Mana costs complete
+May 11, 2026, 9:06 AM via Automation
+
+Wes moved {1} Mana costs from Review to Done
+May 11, 2026, 9:06 AM
+
+Funadama moved {1} Mana system from Product Backlog to Sprint Backlog
+May 8, 2026, 2:41 PM
+
+Funadama joined {8} Self buff animation bug
+May 8, 2026, 2:40 PM
+
+Funadama joined {11} Status effect turn counter
+May 8, 2026, 2:40 PM
+
+Funadama moved {11} Status effect turn counter from To Do to Doing
+May 8, 2026, 2:40 PM
+
+Funadama marked {8} which player is which in de ability selction complete
+May 8, 2026, 2:38 PM via Automation
+
+Funadama marked {8} Fake random targeting complete
+May 8, 2026, 2:38 PM via Automation
+
+Funadama moved {8} which player is which in de ability selction from Review to Done
+May 8, 2026, 2:38 PM
+
+Funadama moved {8} Fake random targeting from Review to Done
+May 8, 2026, 2:38 PM
+
+Wies Peschke completed Textures on {8} Props - Billboards
+May 7, 2026, 3:26 PM
+
+Wies Peschke moved {8} Props - Cassette tape from Doing to Review
+May 7, 2026, 3:14 PM
+
+Wies Peschke attached image.png to {8} Props - Cassette tape
+May 7, 2026, 3:13 PM
+Attachment Preview
+
+Wies Peschke attached image.png to {8} Props - Cassette tape
+May 7, 2026, 3:13 PM
+Attachment Preview
+
+Wies Peschke attached image.png to {8} Props - Cassette tape
+May 7, 2026, 3:13 PM
+Attachment Preview
+
+Wies Peschke attached image.png to {8} Props - Cassette tape
+May 7, 2026, 3:13 PM
+Attachment Preview
+
+Wies Peschke completed Textures on {8} Props - Cassette tape
+May 7, 2026, 3:12 PM
+
+Wies Peschke moved {8} Props - CD from Doing to Review
+May 7, 2026, 3:12 PM
+
+Wies Peschke attached image.png to {8} Props - CD
+May 7, 2026, 3:12 PM
+Attachment Preview
+
+Wies Peschke attached image.png to {8} Props - CD
+May 7, 2026, 3:12 PM
+Attachment Preview
+
+Wies Peschke attached image.png to {8} Props - CD
+May 7, 2026, 3:12 PM
+Attachment Preview
+
+Wies Peschke attached image.png to {8} Props - CD
+May 7, 2026, 3:11 PM
+Attachment Preview
+
+Wies Peschke completed Textures on {8} Props - CD
+May 7, 2026, 3:11 PM
+
+Wes moved {1} Mana costs from Doing to Review
+May 7, 2026, 2:08 PM
+
+Funadama moved {8} Fake random targeting from Doing to Review
+May 7, 2026, 1:23 PM
+
+Funadama marked Pawn_Client does not spawn complete
+May 7, 2026, 1:12 PM via Automation
+
+Wes moved Pawn_Client does not spawn from Doing to Done
+May 7, 2026, 1:12 PM
+
+Funadama attached {5B6E16DC-A786-495D-BD4F-910A35A2EA47}.png to {11} Access None Error
+May 7, 2026, 1:10 PM
+Attachment Preview
+
+Funadama deleted the {5B6E16DC-A786-495D-BD4F-910A35A2EA47}.png attachment from {11} Access None Error
+May 7, 2026, 1:10 PM
+
+Funadama attached {5B6E16DC-A786-495D-BD4F-910A35A2EA47}.png to {11} Access None Error
+May 7, 2026, 1:10 PM
+
+Funadama attached {DAD504D0-10EE-49F3-9554-2C8C0D85F55B}.png to {11} Access None Error
+May 7, 2026, 1:09 PM
+Attachment Preview
+
+Funadama added {11} Access None Error to To Do
+May 7, 2026, 1:09 PM
+
+Funadama joined {8} Fake random targeting
+May 7, 2026, 1:02 PM
+
+Funadama moved {8} Fake random targeting from To Do to Doing
+May 7, 2026, 1:02 PM
+
+Funadama attached {09235247-3247-4C7B-B694-881DABEB5DB6}.png to {7} Double Player
+May 7, 2026, 1:01 PM
+Attachment Preview
+
+Funadama added {7} Double Player to To Do
+May 7, 2026, 1:01 PM
+
+Funadama joined {8} which player is which in de ability selction
+May 7, 2026, 11:06 AM
+
+Funadama marked Pawn_Client does not spawn incomplete
+May 7, 2026, 11:06 AM
+
+Funadama moved Pawn_Client does not spawn from Done to Doing
+May 7, 2026, 11:06 AM
+
+Funadama marked Pawn_Client does not spawn complete
+May 7, 2026, 11:05 AM via Automation
+
+Funadama moved Pawn_Client does not spawn from Doing to Done
+May 7, 2026, 11:05 AM
+
+Funadama marked {8} Self buff animation bug complete
+May 7, 2026, 11:05 AM via Automation
+
+Funadama moved {8} Self buff animation bug from Review to Done
+May 7, 2026, 11:05 AM
+
+Funadama moved {8} which player is which in de ability selction from To Do to Review
+May 7, 2026, 11:05 AM
+
+Wies Peschke attached image.png to {2}{3} UI Icons Player Characters REDESIGN
+May 6, 2026, 2:41 PM
+Attachment Preview
+
+Wies Peschke attached Ranged character_player UI intro_VOORBEELD_01.png to {2}{3} UI Icons Player Characters REDESIGN
+May 6, 2026, 2:41 PM
+Attachment Preview
+
+Wies Peschke completed Ranged Character on {2}{3} UI Icons Player Characters REDESIGN
+May 6, 2026, 2:40 PM
+
+Wies Peschke attached image.png to {8} Props - CD
+May 6, 2026, 2:40 PM
+Attachment Preview
+
+Wies Peschke attached image.png to {8} Props - CD
+May 6, 2026, 2:40 PM
+Attachment Preview
+
+Wies Peschke moved {8} Props - CD/Cassette boombox from Doing to Review
+May 6, 2026, 2:40 PM
+
+Wies Peschke attached Boombox_MELEE character.zip to {8} Props - CD/Cassette boombox
+May 6, 2026, 2:39 PM
+
+Wies Peschke attached Boombox_RANGED character.zip to {8} Props - CD/Cassette boombox
+May 6, 2026, 2:39 PM
+
+Wies Peschke deleted the image.png attachment from {8} Props - CD/Cassette boombox
+May 6, 2026, 2:39 PM
+
+Wies Peschke attached image.png to {8} Props - CD/Cassette boombox
+May 6, 2026, 2:38 PM
+Attachment Preview
+
+Wies Peschke deleted the image.png attachment from {8} Props - CD/Cassette boombox
+May 6, 2026, 2:38 PM
+
+Wies Peschke attached image.png to {8} Props - CD/Cassette boombox
+May 6, 2026, 2:38 PM
+Attachment Preview
+
+Wies Peschke attached image.png to {8} Props - CD/Cassette boombox
+May 6, 2026, 2:38 PM
+
+Wies Peschke attached image.png to {8} Props - CD/Cassette boombox
+May 6, 2026, 2:38 PM
+
+Wies Peschke deleted the image.png attachment from {8} Props - CD/Cassette boombox
+May 6, 2026, 2:37 PM
+
+Wies Peschke deleted the image.png attachment from {8} Props - CD/Cassette boombox
+May 6, 2026, 2:37 PM
+
+Wies Peschke attached image.png to {8} Props - CD/Cassette boombox
+May 6, 2026, 2:37 PM
+Attachment Preview
+
+Wies Peschke attached image.png to {8} Props - CD/Cassette boombox
+May 6, 2026, 2:37 PM
+
+Wies Peschke attached image.png to {8} Props - CD/Cassette boombox
+May 6, 2026, 2:37 PM
+Attachment Preview
+
+Wies Peschke attached image.png to {8} Props - CD/Cassette boombox
+May 6, 2026, 2:37 PM
+
+Wies Peschke completed Textures on {8} Props - CD/Cassette boombox
+May 6, 2026, 2:36 PM
+
+Wes joined Pawn_Client does not spawn
+May 6, 2026, 11:31 AM
+
+Wes added Pawn_Client does not spawn to Doing
+May 6, 2026, 11:30 AM
+
+Funadama archived {8} Ability selection bug
+May 6, 2026, 11:22 AM
+
+Funadama archived {8} Wave Counter
+May 6, 2026, 11:20 AM
+
+Funadama joined {8}Wave counter
+May 6, 2026, 11:20 AM
+
+Funadama marked {8}Wave counter complete
+May 6, 2026, 11:20 AM via Automation
+
+Funadama moved {8}Wave counter from To Do to Done
+May 6, 2026, 11:20 AM
+
+Funadama marked {8} Wave Counter complete
+May 6, 2026, 11:20 AM via Automation
+
+Funadama moved {8} Wave Counter from Review to Done
+May 6, 2026, 11:20 AM
+
+Funadama moved {8} Self buff animation bug from To Do to Review
+May 6, 2026, 11:20 AM
+
+Wes moved {8} environment implementation from Doing to Review
+May 6, 2026, 10:46 AM
+
+Wes joined {8} environment implementation
+May 6, 2026, 10:42 AM
+
+Wes added {8} to Doing
+May 6, 2026, 10:41 AM
+
+Funadama moved {8} Wave Counter from To Do to Review
+May 6, 2026, 10:39 AM
+
+Wes moved {1} Mana costs from To Do to Doing
+May 6, 2026, 10:17 AM
+
+Wes joined {1} Mana costs
+May 6, 2026, 10:17 AM
+
+Funadama joined {1} Mana costs
+May 6, 2026, 9:50 AM
+
+Funadama marked NullRef when spawning a Pawn_Client complete
+May 6, 2026, 9:32 AM via Automation
+
+Funadama moved NullRef when spawning a Pawn_Client from Review to Done
+May 6, 2026, 9:32 AM
+
+Funadama added {8} Wave Counter to To Do
+May 6, 2026, 9:18 AM
+
+Funadama added {1} Mana costs to To Do
+May 6, 2026, 9:17 AM
+
+Wies Peschke moved {8} Props - Engine/Rocket from Doing to Review
+May 6, 2026, 9:16 AM
+
+Hearless added Status effect icon to To Do
+Apr 24, 2026, 3:13 PM
+
+Hearless added which player is which in de ability selction to To Do
+Apr 24, 2026, 3:11 PM
+
+Hearless archived Ability selection
+Apr 24, 2026, 3:10 PM
+
+Hearless added Ability selection to To Do
+Apr 24, 2026, 3:10 PM
+
+Hearless added Ability selection bug to To Do
+Apr 24, 2026, 3:09 PM
+
+Hearless archived Wave Count UI
+Apr 24, 2026, 3:06 PM
+
+Hearless added Wave Count UI to To Do
+Apr 24, 2026, 3:06 PM
+
+Hearless added Self buff animation bug to To Do
+Apr 24, 2026, 3:02 PM
+
+Hearless added Block 100% maken to To Do
+Apr 24, 2026, 3:02 PM
+
+Hearless added Status effect turn counter to To Do
+Apr 24, 2026, 3:01 PM
+
+Hearless added Haptic feedback\ to To Do
+Apr 24, 2026, 3:00 PM
+
+Hearless added Ability selection ui to To Do
+Apr 24, 2026, 3:00 PM
+
+Hearless added Ability info to To Do
+Apr 24, 2026, 2:57 PM
+
+Hearless added Wave counter to To Do
+Apr 24, 2026, 2:56 PM
+
+Hearless added Stun doesn't stun to To Do
+Apr 24, 2026, 2:55 PM
+
+Hearless added Fake random targeting to To Do
+Apr 24, 2026, 2:54 PM
+
+Wes moved {8} Redesign van UI from Doing to Review
+Apr 24, 2026, 2:13 PM
+
+Wes moved {3} Ranged Character Rig/Animations from Doing to Review
+Apr 24, 2026, 2:13 PM
+
+Wes moved NullRef when spawning a Pawn_Client from Doing to Review
+Apr 24, 2026, 2:13 PM
+
+Wes moved {3} UI design van Echo from Doing to Review
+Apr 24, 2026, 2:13 PM
+
+Wes moved NullRef when spawning a Pawn_Client from To Do to Doing
+Apr 24, 2026, 2:06 PM
+
+Wes joined NullRef when spawning a Pawn_Client
+Apr 24, 2026, 2:06 PM
+
+Wes added NullRef when spawning a Pawn_Client to To Do
+Apr 24, 2026, 2:06 PM
+
+Funadama marked {8} Environment Blockout complete
+Apr 24, 2026, 10:27 AM via Automation
+
+Funadama moved {8} Environment Blockout from To Do to Done
+Apr 24, 2026, 10:27 AM
+
+Funadama joined {0} Phone Test UI implementatie
+Apr 24, 2026, 10:05 AM
+
+Funadama joined {4} Quick time event
+Apr 24, 2026, 10:04 AM
+
 Funadama marked {7} server complete
-just now via Automation
+Apr 24, 2026, 9:52 AM via Automation
 
 Funadama moved {7} server from Sprint Backlog to User Done
-1 minute ago
+Apr 24, 2026, 9:52 AM
 
 Funadama marked {8}Turn based combat complete
-5 minutes ago via Automation
+Apr 24, 2026, 9:48 AM via Automation
 
 Funadama moved {8}Turn based combat from Sprint Backlog to User Done
-5 minutes ago
+Apr 24, 2026, 9:48 AM
 
 Funadama marked {8} Gameplay End Conditions complete
-14 minutes ago
+Apr 24, 2026, 9:39 AM
 
 Funadama marked {8} Gameplay End Conditions incomplete
-14 minutes ago
+Apr 24, 2026, 9:39 AM
 
 Funadama marked {8} Targeting screen complete
 Apr 23, 2026, 11:38 PM via Automation

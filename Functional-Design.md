@@ -78,8 +78,6 @@ Voor de 2 playable characters die we hebben gemaakt hebben we ervoor gekozen om 
 
 **Animations**
 
-https://github.com/user-attachments/assets/2ec20c79-4b9f-47f0-87fd-1d3d0c4443aa
-
 ***
 
 #### Mimi
@@ -99,6 +97,8 @@ Voor de enemies hebben we er voor gekozen om deze wat minder kleur te geven dan 
 
 <img Height="220" alt="image" src="https://github.com/user-attachments/assets/ec01d56c-86ee-4d05-95b8-5f60ee5b3045" />
 
+**Animations**
+
 ***
 
 #### Abysal Monarch
@@ -106,6 +106,10 @@ Voor de enemies hebben we er voor gekozen om deze wat minder kleur te geven dan 
 <img height="250" alt="Mechas_y2k" src="https://github.com/user-attachments/assets/7e94a461-0631-4338-987b-4f024fd48944" />
 
 <img height="300" alt="image" src="https://github.com/user-attachments/assets/ed5bafce-3450-4b22-8fb7-13a6c7d7b3bc" />
+
+**Animations**
+
+https://github.com/user-attachments/assets/2ec20c79-4b9f-47f0-87fd-1d3d0c4443aa
 
 ### Muziek
 

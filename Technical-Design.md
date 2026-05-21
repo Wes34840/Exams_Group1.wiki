@@ -1,6 +1,6 @@
 The technical design is the description of how a feature is made, such as the systems, logic, dependencies and required components behind it, so it is clear how it is going to be implemented.
 
-## SkillCheck Widget
+# SkillCheck Widget
 For the skill check, we wanted to have a system where we can easily edit the visuals. The system for creating the material works like this:<br>
 1. Create the bar donut and take out a slice.
 2. Add the small donut in the middle of the bar.
@@ -17,8 +17,32 @@ We also wanted to be able to quickly change the difficulty of the skill check, s
 
 <img width="450" src="https://github.com/user-attachments/assets/eae22717-48e5-48dc-b8ef-94fa53a54bbb" />
 
+# Status Effects
 
-## Server hosting
+For status effects, we used this format:
+```
+Enum E_StatusEffect_Trigger
+{
+    Map (Name Statuses, Array(S_StatusEffect
+    {
+        PDA_StatusEffect_Base DataAsset
+        int WaveCounter
+        int StackCount
+    }))
+}
+```
+This allows status effects to trigger at different times and makes it quick to loop through them and find the correct ones to activate.
+
+The `WaveCounter` counts up to determine when to remove the status effect, and `StackCount` keeps track of how many stacks of the status effect are applied.
+
+When creating a status effect, we added these options to create more interesting effects.
+
+<img height="300" src="https://github.com/user-attachments/assets/93b777c7-e507-4587-938b-8ee07acf790d" />
+<img height="300" src="https://github.com/user-attachments/assets/7f10ee43-81d0-4239-a275-1b94d97c5960" />
+
+
+
+# Server hosting
 
 The ability to host servers, or sessions as they're called in Unreal Engine 5, comes with the engine itself, but we also use an external session plugin.
 There were issues with hosting on the local school network due to it's network ports being closed for security reasons, making testing extremely difficult.
@@ -41,7 +65,7 @@ This allowed us to more easily playtest the game on actual phones instead of eit
 8. Once joined, the device is treated as a client.
 9. If an error occurs (network issues or map loading failure), the session is destroyed.
 
-## EntitySpawning
+# EntitySpawning
 
 We wanted a way to easily edit the spawn transforms of the camera, enemies, and players. That’s why we have two arrays inside the GameManager that allow us to change the position, rotation, and size.
 
@@ -57,7 +81,7 @@ For the camera, we use the first index of the player array.
 <img height="300" src="https://github.com/user-attachments/assets/3422a096-71c3-432b-851a-cdd7c8150907" />
 
 
-## GameLoop
+# GameLoop
 
 The Gameloop consists of the following GameStates: Lobby, PlayerTurn, PlayerAction and EnemyAction.
 
@@ -248,30 +272,6 @@ To display the Mana, we used the [Entity Display](https://github.com/Wes34840/Ex
 * GetCurrentMana
 
 We have the mana stored server-side, and the client caches the current mana at the beginning of a new round to update the player UI and perform fast checks to see if there is enough mana to use a certain abilities. If not, the mana indicator turns off.
-
-# Status Effects
-
-For status effects, we used this format:
-```
-Enum E_StatusEffect_Trigger
-{
-    Map (Name Statuses, Array(S_StatusEffect
-    {
-        PDA_StatusEffect_Base DataAsset
-        int WaveCounter
-        int StackCount
-    }))
-}
-```
-This allows status effects to trigger at different times and makes it quick to loop through them and find the correct ones to activate.
-
-The `WaveCounter` counts up to determine when to remove the status effect, and `StackCount` keeps track of how many stacks of the status effect are applied.
-
-When creating a status effect, we added these options to create more interesting effects.
-
-<img height="300" src="https://github.com/user-attachments/assets/93b777c7-e507-4587-938b-8ee07acf790d" />
-<img height="300" src="https://github.com/user-attachments/assets/7f10ee43-81d0-4239-a275-1b94d97c5960" />
-
 
 # Entities
 

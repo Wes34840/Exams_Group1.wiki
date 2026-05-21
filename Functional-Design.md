@@ -124,10 +124,18 @@ ${\color{Red}New Gameplay fideo}$
 
 De speler gebruikt een overzichtelijke interface met vier abilities die mana kosten, een basic attack om mana op te bouwen en een ultimate ability die oplaadt door acties (zoals aanvallen of dodgen). De mana bar bovenin toont de beschikbare resources die nodig zijn om abilities te gebruiken.
 
-<img width="546" height="405" alt="image" src="https://github.com/user-attachments/assets/64706147-6d37-4aa8-ae16-bf24b1637762" />
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/c8585785-173e-4075-b1a8-ac58d142a302" />
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/e29ce984-ca03-4f25-84d0-b6d0a09c63d9" />
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/2429d297-3030-4d99-b4fc-5df60d9322c1" />
+#### Orbit
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/2429d297-3030-4d99-b4fc-5df60d9322c1" />
+
+<img width="400"  alt="image" src="https://github.com/user-attachments/assets/a9d0d6bc-fcac-4779-9316-44c857e2e9cb" />
+
+#### Mimi
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/e29ce984-ca03-4f25-84d0-b6d0a09c63d9" />
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/2c5f0495-d7ee-49ac-8f08-d6e2d299bf5e" />
+
 
 
 ### 3.3 Quick Time Events

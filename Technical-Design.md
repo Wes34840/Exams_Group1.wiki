@@ -336,6 +336,8 @@ class BP_Boss {
 
 We wanted to add visual flare to the animations, but with the build in Niagra system you can't say where the paricles should lerp to, so we created an PlayVFX notify, that cominicates to a VFX component, we also wanted to use 2D paricles to do the style of the game.
 
+<img width="500" src="https://github.com/user-attachments/assets/a10b59b1-a454-4901-8bc5-4cbded1f631f" />
+
 The Comp_FlipbookVFX works with object culling, so first we check if we already have VFX objects that can used, if not we spawn new ones
 
 <img width="800" src="https://github.com/user-attachments/assets/579647e6-74fb-456c-a04c-943d5e117e31" />

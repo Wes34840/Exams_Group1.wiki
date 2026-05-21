@@ -76,8 +76,7 @@ playeraction -->|execute player action| player_done{All players attacked?}
 player_done -->|no| playeraction
 player_done -->|yes| enemyaction(Enemy Action)
 
-enemyaction -->|Target Player| Target_QuickTimeEvent(Execute QTE On Target Player)
-Target_QuickTimeEvent -->|execute enemy action| enemy_done{All enemies attacked?}
+enemyaction -->|execute enemy action| enemy_done{All enemies attacked?}
 enemy_done -->|no| enemyaction
 enemy_done -->|yes| check_end{All players or enemies defeated?}
 
@@ -100,8 +99,6 @@ The queued actions are executed sequentially using the `PlayerInputQueue`, ensur
 ### EnemyAction
 
 In this state, the enemy chooses their action and performs it in the same state. When all enemies have performed their action, the GameState goes back to PlayerTurn.
-
-### Player's Quick Time Event
 
 ## SessionUpdate
 Joining or leaving the game has different logic depending on the current active GameState to prevent unintended behavior from both the server and client sides.

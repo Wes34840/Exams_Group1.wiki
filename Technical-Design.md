@@ -273,6 +273,8 @@ When creating a status effect, we added these options to create more interesting
 <img height="300" src="https://github.com/user-attachments/assets/7f10ee43-81d0-4239-a275-1b94d97c5960" />
 
 
+# Entities
+
 
 
 

@@ -11,6 +11,8 @@
 **Game Concept:**  
 Echo Protocol is een coöperatieve turn-based combat game voor 2–4 spelers, waarin spelers strategisch abilities gebruiken en mana krijgen om vijanden te verslaan. Tijdens vijandelijke aanvallen moeten spelers quick-time events uitvoeren om aanvallen te dodgen of te parry-en. Wanneer spelers acties uitvoeren, wordt hun ultieme aanval opgeladen. Het spel combineert strategie, timing en teamwork in uitdagende gevechten.
 
+<img height="350" alt="BlockoutGameplay2" src="https://github.com/user-attachments/assets/98642172-58ad-4ea7-956e-a1b97e85fd4d" />
+
 **Core Gameplay Loop:**  
 1. Gevecht start
 2. Spelers kiezen en gebruiken abilities (mana beheren + ultimate opbouwen)
@@ -49,11 +51,11 @@ Concept Art (Place holder moodbord):
 
 ## 2. Art & Visuals [↑](https://github.com/Wes34840/Exams_Group1/wiki/Functional-Design)
 
-**Visual Style Guide**
+### Visual Style Guide
 
 [Visual Style Guide Examen.pdf](https://github.com/user-attachments/files/26114720/Visual.Style.Guide.Examen.pdf)
 
-**Environment & Art Style**
+### Environment & Art Style
 
 We hebben er voor gekozen om de environment een soort futuristische en "digitale" versie te maken van een Tokyo geinspireerde stad. Hierbij kan je ook de corruption zien die de robots met hun meebrengen terwijl ze de wereld binnen vallen.
 Het doel is om ouders het gevoel van nostalgie te geven en de kinderen in te laten leven in dat gevoel van nostalgie, alsof het een soort tijdmachine is terug naar hun eigen jeugd. 
@@ -62,10 +64,34 @@ Het doel is om ouders het gevoel van nostalgie te geven en de kinderen in te lat
 
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/32e0d116-c27f-495e-9995-9d61ac77a32e" />
 
-<img height="400" alt="Illustration24_4678" src="https://github.com/user-attachments/assets/121adf04-03a1-49e5-afc0-a7c2023d4914" />
+<img height="300" alt="Illustration24_4678" src="https://github.com/user-attachments/assets/121adf04-03a1-49e5-afc0-a7c2023d4914" />
 
+### Character Concepts
 
-**Muziek**
+Voor de 2 playable characters die we hebben gemaakt hebben we ervoor gekozen om deze visueel distinct van elkaar te maken (de kat is wat meer gericht naar de vrouwelijke doelgroep door schattig te zijn, en het konijn heeft iets meer cool-factor zodat de mannelijke doelgroep die eerder wilt spelen), zodat de players die de game spelen een keuze kunnen maken gebaseert op hun voorkeuren. Verder hebben we hun eigen kleur gegeven, zodat ze goed opvallen. 
+
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/c6a5976e-8372-4cec-8cb8-d6e71880c870" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/a974eed3-f751-4a27-ab94-0997121287ed" />
+
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/e2b6d8fe-6fcd-4e57-95f7-985ee630a284" />
+
+### Enemies
+
+Voor de enemies hebben we er voor gekozen om deze wat minder kleur te geven dan de main characters, zodat ze een goed contrast hebben met de characters. Verder zijn ze bedoeld om er gevaarlijk en scherp eruit te zien, zodat de player(s) weet dat dat definitief de enemy is.
+
+#### Abysal Scout
+
+<img height="350" alt="image" src="https://github.com/user-attachments/assets/a67f0dfb-4fe9-4507-9d9f-7a0d1ad3947a" />
+
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/ec01d56c-86ee-4d05-95b8-5f60ee5b3045" />
+
+#### Abysal Monarch
+
+<img height="350" alt="Mechas_y2k" src="https://github.com/user-attachments/assets/7e94a461-0631-4338-987b-4f024fd48944" />
+
+<img width="550" alt="image" src="https://github.com/user-attachments/assets/ed5bafce-3450-4b22-8fb7-13a6c7d7b3bc" />
+
+### Muziek
 
 We hebben ervoor gekozen om het dystopisch te laten klinken, zodat het goed aansluit op de setting van de game en hoe de game er visually uit ziet.
 
@@ -75,36 +101,13 @@ https://github.com/user-attachments/assets/6e1ceffb-3a3a-456b-8f8b-6392e6494111
 
 https://github.com/user-attachments/assets/57f195a8-970c-408f-96b0-6f0db0fd4f99
 
-**Character Concepts**
-
-Voor de 2 playable characters die we hebben gemaakt hebben we ervoor gekozen om deze visueel distinct van elkaar te maken (de kat is wat meer gericht naar de vrouwelijke doelgroep door schattig te zijn, en het konijn heeft iets meer cool-factor zodat de mannelijke doelgroep die eerder wilt spelen), zodat de players die de game spelen een keuze kunnen maken gebaseert op hun voorkeuren. Verder hebben we hun eigen kleur gegeven, zodat ze goed opvallen. 
-
-<img height="400" alt="image" src="https://github.com/user-attachments/assets/c6a5976e-8372-4cec-8cb8-d6e71880c870" />
-<img height="300" alt="image" src="https://github.com/user-attachments/assets/a974eed3-f751-4a27-ab94-0997121287ed" />
-
-<img height="400" alt="image" src="https://github.com/user-attachments/assets/e2b6d8fe-6fcd-4e57-95f7-985ee630a284" />
-
-
-
-**Enemy & Boss ideas**
-
-Voor de enemies hebben we er voor gekozen om deze wat minder kleur te geven dan de main characters, zodat ze een goed contrast hebben met de characters. Verder zijn ze bedoeld om er gevaarlijk en scherp eruit te zien, zodat de player(s) weet dat dat definitief de enemy is.
-
-<img height="350" alt="image" src="https://github.com/user-attachments/assets/a67f0dfb-4fe9-4507-9d9f-7a0d1ad3947a" />
-
-
-<img height="350" alt="Mechas_y2k" src="https://github.com/user-attachments/assets/7e94a461-0631-4338-987b-4f024fd48944" />
-
-
-
 ## 3. Gameplay Mechanics [↑](https://github.com/Wes34840/Exams_Group1/wiki/Functional-Design)
 
 ### 3.1 Turn Based Combat
 
 De combat verloopt in beurten waarbij spelers strategisch abilities kiezen die mana kosten of een basic attack gebruiken om mana op te bouwen. Na de spelerfase voert de enemy aanvallen uit, waarbij de getroffen speler via quick time events kan reageren om schade te verminderen of volledig te ontwijken. Acties van spelers laden een ultimate ability op, wat zorgt voor een extra strategisch element binnen elke beurt.
 
-<img height="500" alt="BlockoutGameplay2" src="https://github.com/user-attachments/assets/98642172-58ad-4ea7-956e-a1b97e85fd4d" />
-
+${\color{Red}New Gameplay fideo}$
 
 ### 3.2 player Abilities
 

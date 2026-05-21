@@ -47,8 +47,6 @@ De game combineert een emotioneel verhaal over menselijke connectie met een myst
 
 Concept Art (Place holder moodbord):
 
-
-
 ## 2. Art & Visuals [↑](https://github.com/Wes34840/Exams_Group1/wiki/Functional-Design)
 
 ### Visual Style Guide
@@ -81,13 +79,13 @@ Voor de enemies hebben we er voor gekozen om deze wat minder kleur te geven dan 
 
 #### Abysal Scout
 
-<img height="350" alt="image" src="https://github.com/user-attachments/assets/a67f0dfb-4fe9-4507-9d9f-7a0d1ad3947a" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/a67f0dfb-4fe9-4507-9d9f-7a0d1ad3947a" />
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/ec01d56c-86ee-4d05-95b8-5f60ee5b3045" />
 
 #### Abysal Monarch
 
-<img height="350" alt="Mechas_y2k" src="https://github.com/user-attachments/assets/7e94a461-0631-4338-987b-4f024fd48944" />
+<img height="300" alt="Mechas_y2k" src="https://github.com/user-attachments/assets/7e94a461-0631-4338-987b-4f024fd48944" />
 
 <img width="550" alt="image" src="https://github.com/user-attachments/assets/ed5bafce-3450-4b22-8fb7-13a6c7d7b3bc" />
 

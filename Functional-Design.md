@@ -64,6 +64,9 @@ Het doel is om ouders het gevoel van nostalgie te geven en de kinderen in te lat
 
 <img height="300" alt="Illustration24_4678" src="https://github.com/user-attachments/assets/121adf04-03a1-49e5-afc0-a7c2023d4914" />
 
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/8030354b-8cdf-4e8f-95c3-9a4fe0b5e53f" />
+
+
 ### Character Concepts
 
 Voor de 2 playable characters die we hebben gemaakt hebben we ervoor gekozen om deze visueel distinct van elkaar te maken (de kat is wat meer gericht naar de vrouwelijke doelgroep door schattig te zijn, en het konijn heeft iets meer cool-factor zodat de mannelijke doelgroep die eerder wilt spelen), zodat de players die de game spelen een keuze kunnen maken gebaseert op hun voorkeuren. Verder hebben we hun eigen kleur gegeven, zodat ze goed opvallen. 

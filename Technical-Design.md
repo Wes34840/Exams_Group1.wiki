@@ -248,3 +248,29 @@ To display the Mana, we used the [Entity Display](https://github.com/Wes34840/Ex
 * GetCurrentMana
 
 We have the mana stored server-side, and the client caches the current mana at the beginning of a new round to update the player UI and perform fast checks to see if there is enough mana to use a certain abilities. If not, the mana indicator turns off.
+
+# Status Effects
+
+For status effects, we used this format:
+```
+Enum E_StatusEffect_Trigger
+{
+    Map (Name Statuses, Array(S_StatusEffect
+    {
+        PDA_StatusEffect_Base DataAsset
+        int WaveCounter
+        int StackCount
+    }))
+}
+```
+This allows status effects to trigger at different times and makes it quick to loop through them and find the correct ones to activate.
+
+The `WaveCounter` counts up to determine when to remove the status effect, and `StackCount` keeps track of how many stacks of the status effect are applied.
+
+<img width="500" src="https://github.com/user-attachments/assets/93b777c7-e507-4587-938b-8ee07acf790d" />
+
+When creating a status effect, we added these options to create more interesting effects.
+
+<img width="500" src="https://github.com/user-attachments/assets/7f10ee43-81d0-4239-a275-1b94d97c5960" />
+
+

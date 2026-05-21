@@ -58,12 +58,11 @@ Concept Art (Place holder moodbord):
 We hebben er voor gekozen om de environment een soort futuristische en "digitale" versie te maken van een Tokyo geinspireerde stad. Hierbij kan je ook de corruption zien die de robots met hun meebrengen terwijl ze de wereld binnen vallen.
 Het doel is om ouders het gevoel van nostalgie te geven en de kinderen in te laten leven in dat gevoel van nostalgie, alsof het een soort tijdmachine is terug naar hun eigen jeugd. 
 
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/8030354b-8cdf-4e8f-95c3-9a4fe0b5e53f" />
+
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/c742e35f-29ab-4d8b-8705-74c75c2481ba" />
 
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/32e0d116-c27f-495e-9995-9d61ac77a32e" />
-
-<img height="300" alt="image" src="https://github.com/user-attachments/assets/8030354b-8cdf-4e8f-95c3-9a4fe0b5e53f" />
-
 
 ### Character Concepts
 

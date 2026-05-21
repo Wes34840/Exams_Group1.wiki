@@ -64,7 +64,7 @@ Het doel is om ouders het gevoel van nostalgie te geven en de kinderen in te lat
 
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/32e0d116-c27f-495e-9995-9d61ac77a32e" />
 
-### CharacterS
+### Characters
 
 Voor de 2 playable characters die we hebben gemaakt hebben we ervoor gekozen om deze visueel distinct van elkaar te maken (de kat is wat meer gericht naar de vrouwelijke doelgroep door schattig te zijn, en het konijn heeft iets meer cool-factor zodat de mannelijke doelgroep die eerder wilt spelen), zodat de players die de game spelen een keuze kunnen maken gebaseert op hun voorkeuren. Verder hebben we hun eigen kleur gegeven, zodat ze goed opvallen. 
 
@@ -72,11 +72,16 @@ Voor de 2 playable characters die we hebben gemaakt hebben we ervoor gekozen om 
 
 <img height="400" alt="image" src="https://github.com/user-attachments/assets/c6a5976e-8372-4cec-8cb8-d6e71880c870" />
 <img height="300" alt="image" src="https://github.com/user-attachments/assets/a974eed3-f751-4a27-ab94-0997121287ed" />
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/23aa023e-ead6-4624-a18e-1d776139f8f1" />
+
 
 ***
 
 #### Mimi
+
 <img height="400" alt="image" src="https://github.com/user-attachments/assets/e2b6d8fe-6fcd-4e57-95f7-985ee630a284" />
+<img width="866" height="703" alt="image" src="https://github.com/user-attachments/assets/f124f793-7677-4bc1-a53d-3666e2c2ae3d" />
+
 
 ### Enemies
 

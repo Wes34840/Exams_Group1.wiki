@@ -334,13 +334,13 @@ class BP_Boss {
 
 # Comp_FlipbookVFX
 
-We wanted to add visual flare to the animations, but with the build in Niagra system you can't say where the paricles should lerp to, so we created an PlayVFX notify, that cominicates to a VFX component, we also wanted to use 2D paricles to do the style of the game.
+We wanted to add visual flair to the animations, but with the built-in Niagara system you can't specify where the particles should lerp to, so we created a PlayVFX notify that communicates with a VFX component. We also wanted to use 2D particles to achieve the style of the game.
 
 <img width="500" src="https://github.com/user-attachments/assets/a10b59b1-a454-4901-8bc5-4cbded1f631f" />
 
-The Comp_FlipbookVFX works with object culling, so first we check if we already have VFX objects that can used, if not we spawn new ones
+The Comp_FlipbookVFX works with object culling, so first we check if we already have VFX objects that can be used; if not, we spawn new ones.
 
 <img width="800" src="https://github.com/user-attachments/assets/579647e6-74fb-456c-a04c-943d5e117e31" />
 
-After we spawn them we use our custom timeline to move, and scale to the end.
+After we spawn them, we use our custom timeline to move and scale them to the end.
 

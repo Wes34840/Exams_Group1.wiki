@@ -20,7 +20,7 @@ Story points are shown at the bottom of a card; one point represents approximate
 
 ### 21/05/2026
 
-<img width="500" src="https://github.com/user-attachments/assets/24a51387-39b4-4491-9bfc-d680bb7179b3" />
+<img width="500" src="https://github.com/user-attachments/assets/06630bc3-098c-4e68-b1ac-1226c9b19f96" />
 
 ### 24/04/2026
 

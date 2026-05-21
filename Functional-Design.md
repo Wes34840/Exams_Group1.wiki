@@ -126,15 +126,15 @@ De speler gebruikt een overzichtelijke interface met vier abilities die mana kos
 
 #### Orbit
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/2429d297-3030-4d99-b4fc-5df60d9322c1" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/2429d297-3030-4d99-b4fc-5df60d9322c1" />
 
-<img width="400"  alt="image" src="https://github.com/user-attachments/assets/a9d0d6bc-fcac-4779-9316-44c857e2e9cb" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/a9d0d6bc-fcac-4779-9316-44c857e2e9cb" />
 
 #### Mimi
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/e29ce984-ca03-4f25-84d0-b6d0a09c63d9" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/e29ce984-ca03-4f25-84d0-b6d0a09c63d9" />
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/2c5f0495-d7ee-49ac-8f08-d6e2d299bf5e" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/2c5f0495-d7ee-49ac-8f08-d6e2d299bf5e" />
 
 
 

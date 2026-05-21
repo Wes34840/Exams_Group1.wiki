@@ -174,7 +174,7 @@ The EntityDisplays shown in-game inherit from it while having their own designs 
 
 <img height="100" alt="HealthbarBoss" src="https://github.com/user-attachments/assets/5ccacf7c-0a9e-4973-93dd-00b14ae321e9" />
 
-## Class Diagram of the EntityDisplays:
+
 
 ```mermaid
 classDiagram
@@ -275,7 +275,62 @@ When creating a status effect, we added these options to create more interesting
 
 # Entities
 
+All entities use the base class BP_BaseEntity, so they can communicate easily and to keep clean code. In BP_BaseEntity is also where most of the logic is for communication between different components, and the place where animations get played, with back triggers using notifies.
 
+<img width="800" src="https://github.com/user-attachments/assets/2199ee51-b6fc-416f-839b-c392db0bcf80" />
+
+We also split up enemies and players, and BP_Pawn_Client communicates with BP_BaseCharacter to select which move it wants to use.
+
+## Class Diagram of the BP_BaseEntity:
+```mermaid
+classDiagram
+
+BP_BaseEntity <|-- BP_BaseCharacter
+BP_BaseEntity <|-- BP_BaseEnemy
+
+BP_BaseCharacter <|-- BP_Pawn_Client
+
+BP_BaseCharacter <|-- BP_Mimi
+BP_BaseCharacter <|-- BP_Orbit
+
+BP_BaseEnemy <|-- BP_BasicEnemy
+BP_BaseEnemy <|-- BP_Boss
+
+class BP_BaseEntity {
+    Health Component
+    Mana Component
+    Status Effects Component
+    Handles action data
+}
+
+class BP_Pawn_Client {
+    Reference to BP_BaseCharacter to control it
+}
+
+class BP_BaseCharacter {
+    Base class for all playable characters
+}
+
+class BP_Mimi {
+    Character-specific implementation
+}
+
+class BP_Orbit {
+    Character-specific implementation
+}
+
+class BP_BaseEnemy {
+    Base enemy AI attack logic
+}
+
+class BP_BasicEnemy {
+    Overrides attack AI
+}
+
+class BP_Boss {
+    Overrides attack AI
+}
+```
 
 
 

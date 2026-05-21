@@ -148,3 +148,13 @@ Nieuwe To-Do's
 - [wave counter](https://trello.com/c/ojJv4XKZ/108-8wave-counter)
 ***
 
+## 21/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings)
+
+### Meeting: Scrap Quick Time Events
+
+**Members**
+> Isaac, Dylan, Wessel
+
+In our opinion, the quick time events didn’t work smoothly. When Dylan made a branch that triggered them before the enemy attacks, it felt really slow and disconnected. Later when Isaac implemented it at the moment the enemy attacks, it felt a lot better, but due to syncing issues the attack was sometimes delayed significantly, causing the block animation and hit animation to go out of sync.
+
+We discussed that this could be improved if the look at time was increased, so the enemy attack would sync up better. However, due to limited time since it was Dylan’s ToDo and him being very sick, Isaac didn’t have enough time to implement it properly. As it is one of the last days, we decided to focus on playtesting and documentation instead of adding a half baked feature.

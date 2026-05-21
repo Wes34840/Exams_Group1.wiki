@@ -81,6 +81,7 @@ Voor de 2 playable characters die we hebben gemaakt hebben we ervoor gekozen om 
 
 <img height="400" alt="image" src="https://github.com/user-attachments/assets/e2b6d8fe-6fcd-4e57-95f7-985ee630a284" />
 <img width="866" height="703" alt="image" src="https://github.com/user-attachments/assets/f124f793-7677-4bc1-a53d-3666e2c2ae3d" />
+<img width="1122" height="1402" alt="image" src="https://github.com/user-attachments/assets/35337e4c-1f1f-43e2-a8f4-9dc495cbf8a0" />
 
 
 ### Enemies
@@ -124,6 +125,10 @@ ${\color{Red}New Gameplay fideo}$
 De speler gebruikt een overzichtelijke interface met vier abilities die mana kosten, een basic attack om mana op te bouwen en een ultimate ability die oplaadt door acties (zoals aanvallen of dodgen). De mana bar bovenin toont de beschikbare resources die nodig zijn om abilities te gebruiken.
 
 <img width="546" height="405" alt="image" src="https://github.com/user-attachments/assets/64706147-6d37-4aa8-ae16-bf24b1637762" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/c8585785-173e-4075-b1a8-ac58d142a302" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/e29ce984-ca03-4f25-84d0-b6d0a09c63d9" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/2429d297-3030-4d99-b4fc-5df60d9322c1" />
+
 
 ### 3.3 Quick Time Events
 

@@ -81,7 +81,7 @@ Voor de enemies hebben we er voor gekozen om deze wat minder kleur te geven dan 
 
 <img height="300" alt="image" src="https://github.com/user-attachments/assets/a67f0dfb-4fe9-4507-9d9f-7a0d1ad3947a" />
 
-<img Height="200" alt="image" src="https://github.com/user-attachments/assets/ec01d56c-86ee-4d05-95b8-5f60ee5b3045" />
+<img Height="220" alt="image" src="https://github.com/user-attachments/assets/ec01d56c-86ee-4d05-95b8-5f60ee5b3045" />
 
 #### Abysal Monarch
 

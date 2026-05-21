@@ -130,13 +130,13 @@ De speler gebruikt een overzichtelijke interface met vier abilities die mana kos
 
 <img width="400"  alt="image" src="https://github.com/user-attachments/assets/a9d0d6bc-fcac-4779-9316-44c857e2e9cb" />
 
+***
+
 #### Mimi
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/e29ce984-ca03-4f25-84d0-b6d0a09c63d9" />
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/2c5f0495-d7ee-49ac-8f08-d6e2d299bf5e" />
-
-
 
 ### 3.3 Quick Time Events
 
@@ -149,3 +149,4 @@ Wanneer een enemy aanvalt, krijgt de getroffen speler één of meerdere quick ti
 Het punt van de UI design is om kinderen terug te brengen naar het verleden, waar je allemaal verschillende soorten controllers en gadgets had die er heel gedetaileerd uit zagen, en vreemde vormen hadden vergeleken met nu waar alles er modern en hetzelfde uit ziet.
 
 <img height="400" alt="image" src="https://github.com/user-attachments/assets/c35f1cd5-bdb1-4925-936c-3f5c5c00ab2a" />
+***

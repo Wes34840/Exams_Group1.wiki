@@ -156,3 +156,15 @@
 <img width="1585" height="392" alt="image" src="https://github.com/user-attachments/assets/8ac07ce0-d1cf-4de8-a808-0dffd05f45b7" />
 
 [BlueprintUE](https://blueprintue.com/blueprint/gdg_jhyy/)
+
+## BP_BasicEnemy
+
+## BP_Boss
+### EventGraph
+<img width="1221" height="576" alt="image" src="https://github.com/user-attachments/assets/40a49e36-cbb4-4da0-bb31-8f93a37c78e0" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/4y48z2xd/)
+
+### GetSmartTarget
+
+[BlueprintUE](https://blueprintue.com/blueprint/_vrhmfiu/)

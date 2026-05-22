@@ -190,7 +190,7 @@ Video:
 
 Meeting:
 
-* 
+* https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings#meeting-playtest-sprint-3
 
 1. Wat viel je als eerste op (visueel of qua gameplay)?
 
@@ -248,4 +248,4 @@ Video:
 
 Meeting:
 
-* 
+* https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings#meeting-playtest-sprint-3

@@ -24,6 +24,7 @@ The Quick Time Event sequence uses the Skill Check widget. In each enemy attack,
 Each skill check you can change these variables:
 
 |Variable name| info|
+|-|-|
 |SpawnTime| When the Skill check spawns inside the sequence|
 |LocationX| Location of the Height in the screen 0 is top of screen|
 |LocationY| Location of the Widht in the screen 0 is left of screen|

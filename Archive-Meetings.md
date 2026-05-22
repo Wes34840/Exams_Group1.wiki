@@ -176,3 +176,23 @@ Nieuwe To-Do's
 - [Text change Buttons](https://trello.com/c/aC3dD4q4/141-0-text-change-buttons)
 - [InfoScreen Rework](https://trello.com/c/RorCyFXR/142-0-infoscreen-rework)
 - [StatusEffect visuals](https://trello.com/c/6I7CzDSO/143-11-status-visuals)
+
+### Meeting: Sprint 3 Debriefing
+
+**Members**
+> Isaac, Jilenko, Olesia, Vash, Wessel, Wies, Dylan
+
+Feedback from Sprint review
+- Onduidelijke effecten en wat de andere player in de turn doet
+- Kon wat extra polish gebruiken, maar zag er visueel al fantastisch uit
+- Onduidelijk waarom de player een andere action zou doen dan normaal attacken
+- De Stun was onduidelijk
+- In de presentatie een slide maken met de reflectie
+
+What are we going to focus on:
+- Een klein visueel element maken op het main scherm, zoals de naam van de ability boven de Character
+- Dinge extra polish geven zoals de lighting
+- De boss een two-turn ability geven, zodat players Stun moeten gebruiken
+- De UI aanpassen zodat je geen ability kunt selecteren als je gestunned bent
+- In de presentatie een slide maken met de reflectie van de sprint en het project, en wat ervan geleerd is
+***

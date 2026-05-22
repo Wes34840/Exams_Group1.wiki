@@ -1803,8 +1803,75 @@ Vandaag:
 
 **Wessel**
 
+Vandaag:
+* Sound effects en muziek geïmplementeerd
+* Build gemaakt
 
+***
+
+**Dylan**
+
+vandaag:
+* Documentatie updated
+* User tests
+* Merge feedback geven
 
 ## 22/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
 
-## 22/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
+**Vash**
+
+vandaag:
+* Sprint review
+* Documentatie
+
+***
+
+**Jilenko**
+
+vandaag:
+* Sprint review
+* Documentatie
+
+***
+
+**Isaac**
+
+Vandaag:
+* Merge request feedback geven
+* Sprint review 3 (presentatie)
+* Wiki updaten
+* sprint retro
+
+***
+
+**Olesia**
+vandaag:
+* Sprint Review 3
+* Documentatie afgemaakt
+* feedback van de klant zetten bij docunemtatie gesproken met de team
+
+***
+
+**Wies**
+
+Vandaag: 
+* Documentatie afgerond
+* artsheets afgemaakt
+* feedback van de klant zetten bij docunemtatie gesproken met de team
+
+***
+
+**Wessel**
+
+Vandaag:
+* Sprint review
+* optimisation
+* cleanup and game balance
+
+***
+
+**Dylan**
+
+Vandaag:
+* Sprint review 3
+* Documentatie updaten

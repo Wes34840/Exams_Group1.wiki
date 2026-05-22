@@ -130,3 +130,29 @@
 <img width="502" height="225" alt="image" src="https://github.com/user-attachments/assets/a496d722-c474-4c59-b343-a5b602b0c5cb" />
 
 [BlueprintUE](https://blueprintue.com/blueprint/mor9t2cy/)
+
+## BP_BaseEnemy
+### EventGraph
+<img width="1033" height="412" alt="image" src="https://github.com/user-attachments/assets/49b0e1ca-c023-4632-9636-a77a386d5341" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/idq_0-4y/)
+
+### GetSmartTarget
+<img width="1144" height="379" alt="image" src="https://github.com/user-attachments/assets/e9964b0f-b863-4903-95d6-8cb85a61e839" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/kd62x0rn/)
+
+### GetEnemyName
+<img width="557" height="223" alt="image" src="https://github.com/user-attachments/assets/e7ba8da2-dc7c-4256-8c6e-7f9f3824f5be" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/7hrq5-lh/)
+
+### GetRandomTarget
+<img width="1904" height="531" alt="image" src="https://github.com/user-attachments/assets/49fae86a-bc6b-4907-9520-cc53398ba4a9" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/n08jlilz/)
+
+### GetRandomAction
+<img width="1585" height="392" alt="image" src="https://github.com/user-attachments/assets/8ac07ce0-d1cf-4de8-a808-0dffd05f45b7" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/gdg_jhyy/)

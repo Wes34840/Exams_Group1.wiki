@@ -51,6 +51,8 @@
 * [EntityDisplay](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design#entity-display)
 * [Entities](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design#entityspawning)
 ### Dylan
+* [Quick Time Event Sequence](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design#quick-time-event-sequencer)
+* [Health Component](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design#health-component)
 ## Artists
 ### Vash
 ### Jilenko

@@ -21,7 +21,7 @@ We also wanted to be able to quickly change the difficulty of the skill check, s
 
 <img height="350" alt="image" src="https://github.com/user-attachments/assets/18270cf1-e631-406c-b33f-37287675aebd" />
 
-<img height="350" src="https://github.com/user-attachments/assets/e467927b-cb3a-4acd-8f0c-f6396f4eff8e" />
+<img height="350" alt="image" src="https://github.com/user-attachments/assets/e467927b-cb3a-4acd-8f0c-f6396f4eff8e" />
 
 
 

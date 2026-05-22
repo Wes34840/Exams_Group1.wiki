@@ -15,7 +15,15 @@ We also wanted to be able to quickly change the difficulty of the skill check, s
 
 <img width="450" src="https://github.com/user-attachments/assets/8e641a67-8086-461a-af09-7116d7a6b088" /><br>
 
-<img width="450" src="https://github.com/user-attachments/assets/eae22717-48e5-48dc-b8ef-94fa53a54bbb" />
+<img width="450" src="https://github.com/user-attachments/assets/eae22717-48e5-48dc-b8ef-94fa53a54bbb" /
+
+# Quick Time Event sequencer
+
+<img height="350" alt="image" src="https://github.com/user-attachments/assets/18270cf1-e631-406c-b33f-37287675aebd" />
+
+<img height="350" src="https://github.com/user-attachments/assets/e467927b-cb3a-4acd-8f0c-f6396f4eff8e" />
+
+
 
 # Comp_FlipbookVFX
 

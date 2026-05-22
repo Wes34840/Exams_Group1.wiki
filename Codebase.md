@@ -446,3 +446,35 @@
 <img width="1263" height="501" alt="image" src="https://github.com/user-attachments/assets/8056bebf-5be9-4b0f-b4b8-5628e0ca5092" />
 
 [BlueprintUE](https://blueprintue.com/blueprint/acb330uo/)
+
+## FL_Widgets
+### AddStatusEffectVisual
+<img width="1840" height="572" alt="image" src="https://github.com/user-attachments/assets/8f2ea051-f006-4a39-a61f-734fae30abf7" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/k37xd6em/)
+
+## ML_Loops
+### ForLoopWithTrigger
+<img width="1441" height="504" alt="image" src="https://github.com/user-attachments/assets/dbe95d54-79d8-4ef6-9333-143af2b0bd8c" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/grbb6kg5/)
+
+### ForEachLoopWithTrigger_Map
+<img width="2232" height="567" alt="image" src="https://github.com/user-attachments/assets/12061b45-59a5-477e-a422-9c0f56c9f1d4" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/e0x19qio/)
+
+### ForEachLoopWithTrigger
+<img width="2046" height="694" alt="image" src="https://github.com/user-attachments/assets/cdb83909-eb50-4a8a-8a8b-5b8127e84a58" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/om48e4d3/)
+
+### ForEachLoop_Map
+<img width="2020" height="503" alt="image" src="https://github.com/user-attachments/assets/127f0b4f-b46d-4778-828b-3bff4ef20602" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/8wfx6rkd/)
+
+### WhileLoopDelay
+<img width="1076" height="386" alt="image" src="https://github.com/user-attachments/assets/7065405a-d47b-4a55-98ce-c7f1520a9db7" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/rvvpzuti/)

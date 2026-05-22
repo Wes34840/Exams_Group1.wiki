@@ -382,3 +382,36 @@
 <img width="1312" height="666" alt="image" src="https://github.com/user-attachments/assets/eb3bdc72-7cc7-40ec-ae80-1eb2e49cd8cd" />
 
 [BlueprintUE](https://blueprintue.com/blueprint/nm66_od-/edit/)
+
+# Libraries
+## FL_Debug
+### DisplaySpawnTransform
+<img width="1331" height="405" alt="image" src="https://github.com/user-attachments/assets/10378d30-848e-40f9-9d90-292009f85488" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/rpj4gc_u/)
+
+## FL_EntityChecks
+### CheckPawnEntityHealthState
+<img width="908" height="375" alt="image" src="https://github.com/user-attachments/assets/485ad729-a9c9-4374-96a4-d3a32afee50f" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/7-cenx5c/)
+
+### CheckEntityHealthState
+<img width="1146" height="262" alt="image" src="https://github.com/user-attachments/assets/8449164a-0d39-49e3-95e1-7eecf6f83145" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/h73rpe4_/)
+
+### CanEntityAttack
+<img width="1334" height="289" alt="image" src="https://github.com/user-attachments/assets/261e84bc-082c-4eb6-bc3a-71287fb0230e" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/jexxlr29/)
+
+### CanPawnEntityAttack
+<img width="1074" height="345" alt="image" src="https://github.com/user-attachments/assets/e9286677-4fe0-46ac-9f65-ce28b85e1418" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/5-c71n2w/)
+
+### EntitiesGetStatusEffectComps
+<img width="880" height="320" alt="image" src="https://github.com/user-attachments/assets/4fb2a180-9c45-4a51-a871-2ea00795b0eb" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/d4w8ny9m/)

@@ -184,3 +184,38 @@
 <img width="1694" height="744" alt="image" src="https://github.com/user-attachments/assets/77e6a761-7d31-4b07-849d-194602889520" />
 
 [BlueprintUE](https://blueprintue.com/blueprint/hv_esiv4/)
+
+## BP_DefaultPawn
+
+## BP_Pawn_Client
+### EventGraph
+
+[BlueprintUE](https://blueprintue.com/blueprint/d7p4rg6u/)
+
+### GetPlayerName
+<img width="591" height="251" alt="image" src="https://github.com/user-attachments/assets/b2a35c32-efb8-4480-8bf5-5f33dc15668b" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/bfhj63ov/)
+
+### ScaleHapticToHealthChange
+<img width="710" height="385" alt="image" src="https://github.com/user-attachments/assets/8b3d42df-9d81-44cf-b44b-e9de9cf274eb" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/vxp1xyg0/)
+
+## BP_Pawn_Host
+### EventGraph
+<img width="895" height="710" alt="image" src="https://github.com/user-attachments/assets/0c3bfdfa-a65d-450e-8ef1-ed03506fa368" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/wwqvcy39/)
+
+### GetHostUI
+<img width="470" height="251" alt="image" src="https://github.com/user-attachments/assets/456f3051-2ad7-4198-8246-43cc21657c44" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/10w5kopr/)
+
+## BP_QueuePawn
+### EventGraph
+<img width="981" height="493" alt="image" src="https://github.com/user-attachments/assets/c5fc40ca-8598-4dab-8bf6-89b362cfef5f" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/3ob50kzb/)
+

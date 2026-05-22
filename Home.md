@@ -38,6 +38,10 @@
 ## Developers
 ### Wessel
 ### Isaac
+* [SkillCheck Widget](https://github.com/Wes34840/Exams_Group1/wiki/Codebase)
+* [EntitySpawning](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design#entityspawning)
+* [EntityDisplay](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design#entityspawning)
+* [Entities](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design#entityspawning)
 ### Dylan
 ## Artists
 ### Vash

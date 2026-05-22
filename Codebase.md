@@ -358,3 +358,27 @@
 <img width="1767" height="379" alt="image" src="https://github.com/user-attachments/assets/e133b0d5-93b5-4076-861d-5135ef0d598d" />
 
 [BlueprintUE](https://blueprintue.com/blueprint/batgomq1/)
+
+# GameInstance
+## GI_GameInstance
+### EventGraph
+<img width="1445" height="582" alt="image" src="https://github.com/user-attachments/assets/b70c81ca-243b-48ef-a20c-72279cccc978" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/d0ie9im5/)
+
+### GetMaxSessionResults
+<img width="598" height="265" alt="image" src="https://github.com/user-attachments/assets/0cf67d35-9821-471b-abcb-52aebd035b8e" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/m4bf0g9s/)
+
+### GetMaxPublicConnections
+<img width="406" height="170" alt="image" src="https://github.com/user-attachments/assets/3a8bc361-6109-49fd-8a15-80de994f9846" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/0_5no7-6/)
+
+# GameModes
+## GM_PlayGameMode
+### EventGraph
+<img width="1312" height="666" alt="image" src="https://github.com/user-attachments/assets/eb3bdc72-7cc7-40ec-ae80-1eb2e49cd8cd" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/nm66_od-/edit/)

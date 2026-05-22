@@ -595,3 +595,56 @@
 <img width="1396" height="605" alt="image" src="https://github.com/user-attachments/assets/2a086e62-f937-402a-a5e3-ea55c95cf49b" />
 
 [BlueprintUE](https://blueprintue.com/blueprint/bg4gkem9/)
+
+## WBP_EntityHealthBar
+### EventGraph
+<img width="2034" height="1029" alt="image" src="https://github.com/user-attachments/assets/708feb19-fc5d-40ea-bea4-8e0cda3acafc" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/iv7lu7wr/)
+
+## WBP_BaseEnemyHealthBar
+### EventGraph
+<img width="1491" height="663" alt="image" src="https://github.com/user-attachments/assets/cfc18d81-4f05-42ab-8d41-5eaefa92be92" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/m4i1e0lz/)
+
+## WBP_EnemyHeathBar
+### EventGraph
+<img width="1325" height="428" alt="image" src="https://github.com/user-attachments/assets/89b8e644-e41a-44d7-8732-7998b4f1fe34" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/eiss8gon/)
+
+## WBP_PlayerHealthBar
+### EventGraph
+<img width="1520" height="1041" alt="image" src="https://github.com/user-attachments/assets/5532b9c7-fe92-45ab-8f44-76dc6488d942" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/vs8cpmbk/)
+
+## WBP_OrbitHealthBar
+### EventGraph
+<img width="1420" height="364" alt="image" src="https://github.com/user-attachments/assets/88216e51-4c88-4216-b75e-f445132e6ad7" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/bxe5ln_k/)
+
+## WBP_MimiHealthBar
+### EventGraph
+<img width="1335" height="377" alt="image" src="https://github.com/user-attachments/assets/737d6c0d-3b89-4ea4-8dbb-4f3402bbe358" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/1td5kul_/)
+
+## WBP_InfoScreen
+### EventGraph
+<img width="1905" height="688" alt="image" src="https://github.com/user-attachments/assets/94212f74-642d-4ae1-96c6-ea39c31f2109" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/we6t_z-u/)
+
+### CreateInfoWidgets
+<img width="1591" height="435" alt="image" src="https://github.com/user-attachments/assets/353257c7-9679-43a2-9a44-587e9dd9afca" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/upoliuo5/)
+
+## WBP_InfoWidget 
+### EventGraph
+<img width="1466" height="468" alt="image" src="https://github.com/user-attachments/assets/833c09ad-c183-4118-9c85-68ee4a79973e" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/vkygk012/)

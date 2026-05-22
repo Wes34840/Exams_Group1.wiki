@@ -1407,3 +1407,468 @@ Vandaag:
 * Sprint review
 * Documentatie updaten
 * implement de quick time events voor de attack van de enemy
+
+## 06/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
+
+**Isaac**
+
+Vorige keer:
+* Wiki updaten
+* Playtest
+
+Vandaag:
+* Playtestvideo in de wiki zetten
+* Meeting opschrijven van de playtest
+* Merge request feedback geven op 'redesign-van-ui-implementatie'
+* PlayerNames
+
+***
+
+**Jilenko**
+
+Vorige Keer:
+* UI Elements gemaakt (HP bar van Mimi en Orbit en de Enemy/Boss HP bar)
+* Snelle Blockout van de Boss gemaakt
+
+Vandaag:
+* Werken aan de model van de Boss
+* Als ik tijd over heb werken aan de uv/texture
+* Helpen met UI dingentjes of feedback van de playtests verwerken
+
+***
+
+**Wies**
+
+Vorige keer:
+* Verder gewerkt aan het texturen van de Boombox, om specifiek te zijn de Ranged Character versie.
+* Verder gewerkt aan de UI Intro art: Ranged Character.
+* UI Intro art: Ranged Character afgemaakt.
+* Concepten gemaakt voor poster designs voor de Environment Props: Billboards & Poll.
+
+Vandaag:
+* UI Intro art: Ranged Character aanpassen zodat het in de UI Intro frame past.
+* Als het me lukt wil ik de UI Intro art écht af hebben vandaag.
+* Beginnen aan het texturen van de Environment Prop: CD's.
+* Als het me lukt wil ik beginnen aan poster designs voor de Environment Props: Billboards & Poll.
+
+***
+
+**Olesia**
+Vorige keer (in de vakantie):
+* Gewerkt aan VFX van mimi ULT
+* Storyboard beetje uitgewerkt aan Orbit
+
+Vandaag:
+* Verder VFX animatie maken van Mimi
+* Storyboard van Orbit animatie besprkeen met de team en sketch afmaken
+* werken aan de planning van de art team
+
+***
+
+**Wessel**
+Vorige keer:
+* Sprint review presentatie 2
+* post-sprint review meetings
+* Bugfixes in release build
+* Veranderingen die gemaakt zijn in de release branch, hun eigen branches gegeven en een MR voor gemaakt
+* Nederlands mondeling examen
+
+Vandaag:
+* Merge request feedback verwerken openstaande MR
+* Mana system
+* Player identifier bij target selection scherm
+* Bugs oplossen
+
+***
+
+**Vash**
+Vorige Keer:
+* Orbit Animaties aangepast
+* Mimi Animaties aangepast
+* Rig en weights van Orbit aangepast
+* Rig en weights van Mimi aangepast
+
+vandaag:
+* werken aan Main Theme Music
+* werken aan Boss fight music
+* samen met Olesia  aan storyboard animaties kijken voor Orbit
+* Rapiers van Orbit maken
+
+## 07/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
+
+**Wies**
+
+Vorige keer:
+* UI Intro art: Ranged Character afgemaakt en ingeleverd.
+* Begonnen aan wat concepten maken voor poster designs voor de Environment Props: Billboards.
+* Begonnen aan het texturen van de Environment Prop: CD's.
+* Klaar met het texturen van de CD: Ranged character versie.
+* Gewerkt aan het texturen van de CD: Melee character versie.
+
+Vandaag:
+* Verder werken aan het texturen van de CD: Melee character versie.
+* Als het me lukt om de CD: Melee character versie af te texturen. Wil ik verder werken aan de poster designs voor de Environment Props: Billboards & Poll.
+
+***
+
+**Vash**
+
+Vorige keer:
+* Rapiers van Orbit gemodelled
+
+vandaag:
+* Rapiers af maken incl. UV unwrappen en binden aan de rig van orbit
+* Samen met Olesia de animaties van Orbit storyboard maken
+* Miscchien nog kijken aan de muziek en sfx
+
+***
+
+**Jilenko**
+
+Vorige keer:
+* De hele model van de Boss vanuit de Blockout gemaakt
+* De model van de Boss ge-uv’d
+
+Vandaag:
+* De textures van be boss maken
+* Als ik tijd over heb de rig in elkaar zetten en weight painten
+
+***
+
+**Olesia**
+
+Vorige keer:
+* UI aangepaast
+* 2 vfx animaties doorgestuurd
+* verder gewerkt aan storyboard
+
+Vandaag:
+* (had eerste 2 uur Nederlands examen)
+* storyboard van orbit animatie afmaken
+* vfx van mimi (protect)
+* vfx van mimi (buff)
+
+***
+
+**Wessel**
+
+Vorige keer:
+* Merge request feedback verwerken openstaande MR
+* Mana system opgezet
+
+Vandaag:
+* Door met mana system
+* MR van Isaac checken
+* Bugs oplossen
+
+***
+
+**Isaac**
+
+Vorige keer:
+* Playtestvideo in de wiki zetten
+* Meeting opschrijven van de playtest
+* Merge request feedback geven op 'redesign-van-ui-implementatie'
+* PlayerNames
+
+Vandaag:
+* Merge request feedback geven
+* PlayerNames afmaken
+* less random targeting
+
+## 08/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
+
+**Wies**
+
+Gisteren:
+* Klaar met het texturen van de CD: Melee character versie.
+* Klaar met het texturen van de Environment prop: broken CD. Allebeide versies Ranged & Melee.
+* Begonnen aan de Poster design van de Environment Prop: Billboard 2.
+
+Vandaag:
+* Verder werken aan de Poster design van de Environment Prop: Billboard 2.
+* En beginnen aan concept bedenken voor de Poster design van de Environment Prop: Billboard 3.
+
+***
+
+**Isaac**
+
+Vorige keer:
+* Merge request feedback geven
+* PlayerNames afmaken
+* less random targeting
+
+Vandaag:
+* Merge request feedback geven
+* StatusEffect visuals
+
+***
+
+**Olesia**
+
+Vorige keer:
+* Orbit storybiard afgemaakt
+* Besproken met Vash over animatie ideen
+* Mimi vfx van protect afgemaakt (nog niet door gestuurd aan dev)
+
+Vandaag:
+* vfx van mimi (buff)
+* vfx van mimi (stun)
+
+***
+
+**vash**
+
+Vorige keer:
+* Olesia geholpen met animatie ideen en storyboard
+* Orbit wapens UV unwrapped
+
+Vandaag:
+* Orbit rig aan passen om te werken met wapens
+* Wapens binden aan rig
+* Attack animations aan maken voor Orbit
+
+***
+
+**Jilenko**
+
+Vorige keer:
+* Gewerkt aan de laatste beetjes uv-unwrapping van de Boss
+* De Boss helemaal getextured
+* De Boss een rig gegeven (nog geen weights)
+* UI icoontjes gemaakt voor de debuffs/buffs
+* Mockup gemaakt voor de UI plaatsing
+* Wat changes gemaakt voor de current healthbars van de player en enemy/boss
+
+Vandaag:
+* Ben ik er iets minder vanwege een meeting met iemand van mijn vervolgopleiding
+* De boss weight painten
+* Als ik daarna tijd over heb de Idle animation maken
+* De overige UI elementen doorsturen/aanpassen zodat de devs ermee aan de slag kunnen
+
+***
+
+**Wessel**
+
+Vorige keer:
+* Door met mana system
+* MR van Isaac gechecked
+
+Vandaag:
+* MR feedback verwerken
+* openstaande to-do’s
+
+## 11/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
+
+**Olesia**
+
+Vorige keer:
+* vfx van mimi (buff) af,
+* vfx van mimi (stun) bijna af
+
+Vandaag:
+* vfx van mimi (stun) afmaken
+* Vfx van Mimi sturen aan dev in de zip file
+* Props zetten in de unreal scene
+* Beginen aan vfx van Orbit
+
+***
+
+**Wessel**
+
+Vorige keer:
+* Merge request feedback
+* Mana system gemerged
+
+Vandaag:
+* Openstaande bugs oplossen
+* Haptic en Audio Feedback tijdens game implementeren
+
+***
+
+**Wies**
+
+Vorige keer:
+* Verder gewerkt aan de Poster design van de Environment Prop: Billboard 2.
+* Poster design voor de Environment Prop: Billboard 2 afgemaakt.
+
+Vandaag:
+* Verder werken aan het texturen van de Environment Prop: Billboard 2.
+* Klaar zijn met het texturen van de Environment prop: Billboard 2.
+* Ik wil beginnen aan een concept bedenken voor de Poster design van de Environment Prop: Billboard 3.
+* Beginnen met het implementeren van de Environment props en hun textures in de main branch.
+* Definitief pose voor de Melee karakter kiezen voor de UI Intro art.
+
+***
+
+**Isaac**
+
+Vorige keer:
+* Merge request feedback geven
+* StatusEffect visuals
+
+Vandaag:
+* Merge request feedback geven
+* StatusEffect visuals
+* engels examen om ~11:00
+
+***
+
+**Vash**
+
+Vorige Keer:
+* Orbit rig aan passen om te werken met wapens
+* Wapens binden aan rig
+* Attack animations aan maken voor Orbit
+
+Vandaag:
+* Veder aan animaties van Orbit werken
+* Veder aan animaties van Mimi werken
+* Helpen met assets binnen unreal te importen
+
+***
+
+**Dylan**
+
+Vorige keer(24/4): 
+* Sprint review
+* Documentatie update
+* broberen van implemtentatie van de qte's
+
+Vandaag:
+* Kijken hoe ver we zijnen
+* playtests doen
+* Overlegen wat nu handig is om the doen met de qte's
+
+***
+
+**Jilenko**
+
+Vorige keer:
+* Gewerkt aan de weight painting van de Boss
+* Wat UI elements aangepast, met name alle healthbars
+
+Vandaag:
+* De boss helemaal weight painten
+* UI elements doorsturen
+* Healthbar UI maken voor Orbit
+* Info Screen aanpassen zodat alle nieuwe icons erin zitten en hem een nieuwe look geven
+
+## 13/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
+
+**dylan**
+
+vorige keer:
+* quick time sequence geinplement voor de attack van de enemy.
+
+Vandaag:
+* Bug met sizing fixen waar de qte gespawned word
+* Kijken hoe we de animation veranderen baseerd op je performance van de quick time sequence en dat inplementen
+
+***
+
+**Olesia**
+
+Gisteren:
+* Orbit VFX ult stof af
+* Orbit VFX dash af
+* Orbit VFX basick atk af
+
+Vandaag:
+* Orbit VFX ult afmaken
+* Alle VFX van Orbit dturen aan dev
+* Beginnen VFX maken van enemie en bos, en met Jilenko erover bespreken
+* beginnen assets bouwen in Unreal
+
+***
+
+**Wies**
+
+Vorige keer:
+* Klaar met het texturen van de Environment prop: Billboard2.
+* Begonnen aan een concept bedenken voor de poster design voor de Environment Props: Billboard3 & Pole.
+* Begonnen aan het implementeren van de Environment Props en hun textures in Unreal.
+* Bijna alle bestaande Environment Props geïmplementeerd in Unreal. De Environment Props zijn: Billboard1, Billboard2, Boombox, Cables, Cassette tape, Mp3-speler, Rocket & Tamagotchi.
+
+Vandaag:
+* Verder werken aan de poster design van de Environment Props: billboard3 & pole.
+* Beginnen aan het implementeren van de Environment Props: CD's, Broken CD's, Billboard3 & Pole.
+* Als ik nog tijd heb beginnen aan de UI Intro art voor de Melee Character.
+
+***
+
+**Wessel**
+
+Vorige keer:
+* Fix voor stun geïmplementeerd
+* haptics feedback geïmplementeerd
+* Timeline macro gefixed en geïmplementeerd
+
+Vandaag:
+* MR Feedback verwerken
+* Openstaande bugs fixen
+* Action VFX implementeren
+
+***
+
+**Isaac**
+
+Vorige keer:
+Merge request feedback geven
+StatusEffect visuals
+
+Vandaag:
+Merge request feedback geven
+StatusEffect visuals afmaken
+target-dead-players
+Technical-Design health comp updaten
+
+***
+
+**Vash**
+
+Vorige keer:
+* Veder aan animaties van Orbit werken
+* Veder aan animaties van Mimi werken
+* Helpen met assets binnen unreal te importen
+
+Vandaag:
+* Mimi Animaties af
+* Orbit animaties 3/7 af gemaakt
+* Mimi animaties in unreal geimporteerd
+
+***
+
+**Jilenko**
+
+Vorige Keer:
+* De boss helemaal geweightpaint
+* UI elements doorgestuurd, met name de healthbars
+* Healthbar UI gemaakt voor Orbit
+* Info Screen aangepast zodat alle nieuwe icons erin zitten en hem een nieuwe look gegeven
+
+Vandaag:
+* Wat UI elements aanpassen en versturen
+* Verder met de boss animations
+
+## 18/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
+
+**Jilenko**
+Vorige keer:
+* De boss animations afgemaakt en ready gemaakt om te exporteren
+* Wat UI elements gemaakt die miste
+* Sounds uitgekozen, aangepast op de animaties/vfx en verstuurd
+
+Vandaag:
+* De opzet voor de artist documentatie afmaken, zodat dat individueel ingevuld kan worden (ik doe het andere gedeelte van het hele project)
+* Als er problemen zijn met exporten, of er moet nog wat gemaakt worden ben ik bereid dat te doen
+
+***
+
+**Isaac**
+
+## 24/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
+
+## 24/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
+
+## 24/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)

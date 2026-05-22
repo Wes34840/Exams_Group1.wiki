@@ -82,6 +82,8 @@ Tijdens de sprint review laten we zien wat we hebben bereikt in de afgelopen spr
 * Hier onze [Sprint 3 Debriefing](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings#meeting-sprint-3-debriefing)
 * Hier onze Sprint 3 Review [Youtube](https://youtu.be/aers9b2N2RM), [File](https://github.com/Wes34840/Exams_Group1/blob/release/0_UserTestMedia/Media/Sprint3Review.mp4)
 
+https://github.com/Wes34840/Exams_Group1/blob/release/0_UserTestMedia/Media/Sprint3Review.mp4
+
 # Sprint retro
 Tijdens de sprint retrospective kijken we samen terug op de afgelopen sprint. We bespreken wat goed ging, wat beter kan en welke verbeteringen we willen doorvoeren. De focus ligt op processen en systemen buiten de game zelf, zodat we als team efficiënter en effectiever kunnen samenwerken in de volgende sprint.
 

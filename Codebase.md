@@ -219,3 +219,54 @@
 
 [BlueprintUE](https://blueprintue.com/blueprint/3ob50kzb/)
 
+# Components
+## Comp_EntityHealth
+### EventGraph
+<img width="581" height="230" alt="image" src="https://github.com/user-attachments/assets/768f8049-6aea-4b90-856b-84b3d633c8f9" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/tq5f028k/)
+
+### ResetHealth
+<img width="684" height="227" alt="image" src="https://github.com/user-attachments/assets/a08e20ec-8502-4c10-ab3c-446f33212301" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/66w628s7/)
+
+### SetHealth
+<img width="1433" height="267" alt="image" src="https://github.com/user-attachments/assets/8a0dda29-6a45-4695-8470-c27ba430f62c" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/e44ga365/)
+
+### SetMaxHealth
+<img width="1109" height="269" alt="image" src="https://github.com/user-attachments/assets/4de8cc6b-8eac-484f-9eda-c737473fe5c5" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/tgsi0mh8/)
+
+### ApplyHealthChange
+<img width="1837" height="418" alt="image" src="https://github.com/user-attachments/assets/ad9d5965-2788-4dfe-83b3-9b0268e0c854" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/6f1vsy7e/)
+
+### ApplyMaxHealthChange
+<img width="937" height="278" alt="image" src="https://github.com/user-attachments/assets/a068cfe4-1c0d-4d94-9e21-08e5ac769ecd" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/2bmytjh_/)
+
+### SetDamageResistance
+<img width="884" height="267" alt="image" src="https://github.com/user-attachments/assets/51eb3c2e-7c18-4bdd-95bc-568ee732a508" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/kdgyrgps/)
+
+### GetCurrentHealth
+<img width="536" height="243" alt="image" src="https://github.com/user-attachments/assets/a1070837-338f-4f04-a343-56747cd0033a" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/4q2m_ncj/)
+
+### GetMaxHealth
+<img width="502" height="262" alt="image" src="https://github.com/user-attachments/assets/fbb1fc06-7c55-4552-8ddf-09cc55a65577" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/h9vnx24z/)
+
+### GetIsDead
+<img width="547" height="231" alt="image" src="https://github.com/user-attachments/assets/5199d235-fc47-46b8-81c7-c002ca97ec6f" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/enhnng62/)

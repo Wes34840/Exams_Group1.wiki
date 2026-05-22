@@ -672,7 +672,7 @@ vandaag:
 * kleuren van de enemy aangepast (nog niet final)
 * kleuren van de environment aangepast zodat er geen rood meer tussen zit
 
-## 13/4/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
+## 13/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
 
 **Vash**
 Vandaag:
@@ -746,7 +746,7 @@ Vandaag:
 * user test doen
 * smart targeting
 
-## 15/4/2026  [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
+## 15/04/2026  [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
 
 **Isaac**
 
@@ -836,7 +836,7 @@ Vandaag:
 * Merge feedback gegeven
 * nieuw idee verzonen met isaac hoe we de animations makelijker kunnen inplementen
 
-## 16/4/2026  [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
+## 16/04/2026  [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
 
 **Jilenko**
 
@@ -924,7 +924,7 @@ Vandaag:
 * UI redesign
 * Bug fixes
 
-## 17/4/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
+## 17/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
 
 **FelisHaus**
 
@@ -991,7 +991,7 @@ Vandaag:
 * Verslagen players en enemies kunnen niet meer de target zijn van actions
 * Als alle players of enemies verslagen zijn, triggered de game een endstate
 
-## 20/4/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
+## 20/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
 
 **Wies**
 
@@ -1070,7 +1070,7 @@ Niet gelukt:
 * spawning timing goed doen
 
 
-## 22/4/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
+## 22/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
 
 **Wies**
 
@@ -1150,7 +1150,7 @@ Vandaag:
 Niet gelukt:
 * Speelbare build maken met alle nieuwe features
  
-## 23/4/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
+## 23/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
 
 **Wies**
 
@@ -1211,7 +1211,7 @@ Vandaag:
 * Rigs and Weightpaint aangepast voor beide rigs
 * Beide characters along met hun textures in Unreal geimporteerd en gepushed
 
-## 23/4/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
+## 23/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
 
 **Wies**
 Vandaag:
@@ -1261,7 +1261,7 @@ vandaag:
 * Rigs and Weightpaint aangepast voor beide rigs
 * Beide characters along met hun textures in Unreal geimporteerd en gepushed
 
-## 24/4/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
+## 24/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
 
 **Vash**
 
@@ -1388,7 +1388,7 @@ Vandaag:
 * De model van de Boss vanuit de Blockout gemaakt
 * De model van de Boss ge-uv unwrapped, dus ik zal hem morgen texturen
 
-## 7/5/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
+## 07/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
 
 **Wies**
 

@@ -731,6 +731,6 @@
 [BlueprintUE](https://blueprintue.com/blueprint/g1r7e37p/)
 
 ### HandleQTECompletion
-<img height="300" alt="image" src="https://github.com/user-attachments/assets/390739f8-21f0-4fd4-aa3e-8f902e44728c" />\
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/390739f8-21f0-4fd4-aa3e-8f902e44728c" />
 
 [BlueprintUE](https://blueprintue.com/blueprint/hplkrjvq/)

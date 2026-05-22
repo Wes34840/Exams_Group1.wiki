@@ -1867,9 +1867,144 @@ Vandaag:
 
 **Isaac**
 
+Vorige keer:
+* Merge request feedback geven
+* StatusEffect visuals afmaken
+* target-dead-players
+* Technical-Design health comp updaten
 
-## 24/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
+Vandaag:
+* Merge request feedback geven
+* ui updaten
+* Technical-Design updaten
 
+***
+
+**Felis**
+
+In de weekend:
+* alle vfx van enemie en boss klaar en gestuurd aan dev
+* alle props van Wies zeget in de Unreal
+* niewe lampen zeget in unreal
+* in unreal box volume klaar en alles gepusht
+
+Vandaag:
+* Voor de zekerheid voor de team @everyone 
+* Ik heb express alles in alle vrije dagen gewerkt aan mijn deel van de project, ik ben met alles klaar.
+* Maar ik wou deze week focusen op de documentatie en voorbereiden voor laatste kans herkansingen (woensdag-rekenen, donderdag-nederlands) en ik heb best lage sijvers van.
+* maar mag mij alltijd vragen over animaties en checken of alles goed staat of advies, maar niet iets nog maken graag (kan wel kleine aanpassingen)
+
+***
+
+**Wies**
+
+Vorige Keer/Weekend:
+* Verder gewerkt aan de poster design voor de Environment Props: billboard3 & pole.
+* De poster designs voor de Environment Props: billboard3 & pole zijn afgemaakt.
+* De Environment Props: CD's, Broken CD's, Billboard3 & Pole zijn in Unreal geïmplementeerd.
+* Begonnen aan een sketch maken voor de UI Intro art voor de Melee Character.
+* Begonnen/gewerkt aan de UI Intro art van Melee Character.
+
+Vandaag:
+* De UI Intro art van Melee character afmaken & inleveren. (ik moet alleen nog wat highlights toevoegen aan de artwork)
+* Bespreken met de groep over plan van aanpak bij het documenteren.
+* Als er nog aanpassingen nodig zijn of hulp nodig is met exporteren of met andere taken dan kan ik helpen.
+* Verder werken aan mijn individuele documentatie.
+
+***
+
+**Dylan**
+
+Vorige keer:
+* QTE sequencer afgemaakt
+
+Vandaag:
+* Code cleanup en merge request
+* Documentatie maken van qte sequencer en documentatie updaten
+
+***
+
+**Vash**
+
+Vorige Keer:
+* Alle Animaties van Orbit en Mimi
+* Mimi animaties in unreal gepushed
+* Orbit en Boss probeerde in unreal te pushen
+* OST/Main theme van game aan gewerkt
+* Boss music aan gewerkt
+
+Vandaag:
+* Orbit en Boss animations importeren met Wesel
+* Sfx van Jilenko checken en aanpassen als nodig
+* Curves van VFX checken en aanpassen als nodig
+* Kijken aan camera angle van main scene
+* Aan de muziek werken
+
+***
+
+**Wessel**
+
+Vorige keer:
+* MR Feedback verwerkt
+* Bug gefixed waar een speler meerdere entities kon inspawnen
+* Action VFX system opgezet
+* Configurable test level opgezet in de feature/3_vfx-system voor artists om curves snel aan te passen
+
+Vandaag:
+* Bug fixen in de VFXSystem die ervoor zorgt dat hij de socket op de skeleton niet kan vinden
+* Nieuwe animaties van Mimi en Orbit implementeren
+* VFX system updaten met de nieuwe MImi en Orbit animaties
+* Helpen met Sound effects toe te passen
+
+## 20/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
+
+**Wessel**
+
+Vorige keer:
+* Bug fixen in de VFXSystem die ervoor zorgt dat hij de socket op de skeleton niet kan vinden
+* Nieuwe animaties van Mimi en Orbit implementeren
+* VFX system updaten met de nieuwe MImi en Orbit animaties
+* Boss enemy textures en behavior implementeren
+* MR van nieuwe status effects gemerged
+
+Vandaag:
+* Props in de map mergen
+* boss-enemy MR feedback geven
+* VFX sprites van boss importeren in 3_vfx-system
+* VFX voor Orbit's nieuwe animaties implementeren
+* Kijken naar sound effects voor animaties en inputs
+
+***
+
+**Isaac**
+
+Vorige keer:
+* Merge request feedback geven
+* ui updaten
+* Technical-Design updaten
+
+Vandaag:
+* Merge request feedback geven
+* info ui updaten
+* ability-selection ui updaten
+* Technical-Design updaten
+
+***
+
+**Wies**
+
+Vorige keer:
+* De UI Intro art van Melee character afgemaakt en gedeeld met Olesia.
+* Taken verdeelt over plan van aanpak bij de Documentatie Formulier
+* Verder gewerkt aan mijn individuele documentatie.
+
+Vandaag:
+* Verder werken aan mijn individuele documentatie.
+* Als er nog aanpassingen nodig zijn of hulp nodig is met exporteren of met andere taken dan kan ik helpen.
+
+***
+
+**Dylan**
 ## 24/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
 
 ## 24/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)

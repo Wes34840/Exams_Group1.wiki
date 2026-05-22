@@ -2185,4 +2185,17 @@ Vandaag:
 **Jilenko**
 
 Vandaag:
-* Documentatie\
+* Documentatie
+
+***
+
+**Wessel**
+
+Vorige keer:
+* Sound effects en muziek geïmplementeerd
+* Build gemaakt
+
+vandaag:
+* Sprint review
+* optimisation
+* cleanup and game balance

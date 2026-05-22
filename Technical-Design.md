@@ -23,16 +23,17 @@ The Quick Time Event sequence uses the Skill Check widget. In each enemy attack,
 
 Each skill check you can change these variables:
 
-* SpawnTime: When the Skill check spawns inside the sequence
-* LocationX: Location of the Height in the screen 0 is top of screen
-* LocationY: Location of the Widht in the screen 0 is left of screen
-* BarStartLocation: the start where the bar begins
-* BarSize: size of the bar 1 is full circle
-* NormalBarSize: the normal erea of the bar if 0.8, 0.2 is the perfect erea
-* TotalSize: size of the skill check
-* ArrowStartAngle: start of the angle
-* ArrowFailRotation: how far the arrow can move if its 360 it stops after 1 full circle
-* ArrowSpeed: speed of the arrow
+|Variable name| info|
+|SpawnTime| When the Skill check spawns inside the sequence|
+|LocationX| Location of the Height in the screen 0 is top of screen|
+|LocationY| Location of the Widht in the screen 0 is left of screen|
+|BarStartLocation| the start where the bar begins|
+|BarSize| size of the bar 1 is full circle|
+|NormalBarSize| the normal erea of the bar if 0.8, 0.2 is the perfect erea|
+|TotalSize| size of the skill check|
+|ArrowStartAngle| start of the angle|
+|ArrowFailRotation| how far the arrow can move if its 360 it stops after 1 full circle|
+|ArrowSpeed| speed of the arrow|
 
 <img height="250" alt="image" src="https://github.com/user-attachments/assets/18270cf1-e631-406c-b33f-37287675aebd" />
 

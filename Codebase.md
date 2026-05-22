@@ -301,3 +301,34 @@
 <img width="761" height="280" alt="image" src="https://github.com/user-attachments/assets/6f736b2a-a8b2-48ec-9030-e8358cd61d83" />
 
 [BlueprintUE](https://blueprintue.com/blueprint/z7-kc_xy/)
+
+## Comp_StatusEffects
+### EventGraph
+<img width="1318" height="908" alt="image" src="https://github.com/user-attachments/assets/654cddd3-12fa-4740-80cc-99019c7f8521" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/wmdr8h24/)
+
+### FindStatusEffect
+<img width="1314" height="372" alt="image" src="https://github.com/user-attachments/assets/2acf058d-ef75-4658-80d8-ff7af67d0317" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/rfnbgdcu/)
+
+### IncrementStatusEffectCounter
+<img width="1562" height="286" alt="image" src="https://github.com/user-attachments/assets/96942044-41c6-4533-91b1-e64b97fb5247" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/nm_qabki/)
+
+### IncrementStatusEffectStack
+<img width="1750" height="365" alt="image" src="https://github.com/user-attachments/assets/a76dd944-d3da-4602-b367-151f00264884" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/ohlnjv1l/)
+
+### SetStatusEffect
+<img width="1106" height="201" alt="image" src="https://github.com/user-attachments/assets/4bf954f1-9c88-4b71-9258-cfbcf67eebc9" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/lvteupjz/)
+
+### RemoveStatusEffect
+<img width="1455" height="240" alt="image" src="https://github.com/user-attachments/assets/cec262cb-9fa0-4ee3-9314-7c6e7c611f16" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/zm25-ap-/)

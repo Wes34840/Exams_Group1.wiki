@@ -707,3 +707,30 @@
 <img width="1555" height="393" alt="image" src="https://github.com/user-attachments/assets/7ea4770f-2891-4639-af69-52345e6d375f" />
 
 [BlueprintUE](https://blueprintue.com/blueprint/y1a3i8p-/)
+
+## Quick Time Event sequence
+
+### EventGraph
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/5878d32e-7821-4b70-a7fd-525da2a0eb1b" />
+
+[BlueprintUE](https://blueprintue.com/render/gui7njvf/)
+
+### SpawnQTE
+<img height="260" alt="SpawnQTE" src="https://github.com/user-attachments/assets/d210c721-b70b-4945-8a18-2a25aced9f8c" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/3nvfa310/)
+
+### HandleSequence
+<img height="273" alt="image" src="https://github.com/user-attachments/assets/4d302909-181b-4f35-952a-92c35b54ea9e" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/pchq1p4w/)
+
+### GetValidQTE
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/aeb30c79-641e-413f-94c6-b88d97fe5e4c" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/g1r7e37p/)
+
+### HandleQTECompletion
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/390739f8-21f0-4fd4-aa3e-8f902e44728c" />\
+
+[BlueprintUE](https://blueprintue.com/blueprint/hplkrjvq/)

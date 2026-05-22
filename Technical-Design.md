@@ -21,7 +21,7 @@ We also wanted to be able to quickly change the difficulty of the skill check, s
 
 <img height="350" alt="image" src="https://github.com/user-attachments/assets/18270cf1-e631-406c-b33f-37287675aebd" />
 
-<img height="400" alt="ezgif com-video-to-gif-converter (1)" src="https://github.com/user-attachments/assets/8a25541f-e467-4483-8c31-dd530e3f43ea" />
+<img height="400" alt="Fideo" src="https://github.com/user-attachments/assets/8a25541f-e467-4483-8c31-dd530e3f43ea" />
 
 
 # Comp_FlipbookVFX

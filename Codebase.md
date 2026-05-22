@@ -660,3 +660,50 @@
 <img width="2379" height="1011" alt="image" src="https://github.com/user-attachments/assets/94c37bdd-e050-4869-b088-9854f85a5b1b" />
 
 [BlueprintUE](https://blueprintue.com/blueprint/oxw2l2uc/)
+
+## WBP_BaseStatusEffect
+### EventGraph
+<img width="749" height="422" alt="image" src="https://github.com/user-attachments/assets/d37f86bd-d007-42ee-857d-d17e68866336" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/lkbda495/)
+
+## WBP_StatusEffect
+### EventGraph
+<img width="2059" height="474" alt="image" src="https://github.com/user-attachments/assets/0a20dde1-b550-461d-a5ea-82514701e7bb" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/gf5e5gia/)
+
+## WBP_StatusEffectDisplay
+### EventGraph
+<img width="2216" height="395" alt="image" src="https://github.com/user-attachments/assets/0369f914-2a98-48fd-874a-e724a5262a08" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/mmhyh432/)
+
+## WBP_HostUI
+### EventGraph
+<img width="1200" height="1127" alt="image" src="https://github.com/user-attachments/assets/645e1f6f-70b7-459e-aca8-d7c7a9464c7a" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/py8n1f68/)
+
+## WBP_MobileUI
+### EventGraph
+
+[BlueprintUE](https://blueprintue.com/blueprint/8dp8vfdw/)
+
+### CheckManaRequirements
+<img width="1998" height="449" alt="image" src="https://github.com/user-attachments/assets/2c15cc33-7b59-44af-a21d-4ffa9f2009e5" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/pzlc1ww_/)
+
+### SetButtonAvailable
+<img width="1546" height="568" alt="image" src="https://github.com/user-attachments/assets/78bfa213-9c7b-4509-9c5b-db07b1a5019a" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/mwtccx6g/)
+
+## WBP_QueueWidget
+
+## WBP_PlayerInputDisplay
+### EventGraph
+<img width="1555" height="393" alt="image" src="https://github.com/user-attachments/assets/7ea4770f-2891-4639-af69-52345e6d375f" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/y1a3i8p-/)

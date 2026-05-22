@@ -37,10 +37,18 @@
 # Who Did What?
 ## Developers
 ### Wessel
+* [StatusEffects](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design#entityspawning)
+* [Server Hosting](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design#server-hosting)
+* [GameLoop](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design#gameloop)
+* [VFX System](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design#comp_flipbookvfx)
+* [Health Component](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design#health-component)
+* [Mana Component](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design#mana-component)
+* Assisting artists with importing, implementing and optimizing assets
+
 ### Isaac
 * [SkillCheck Widget](https://github.com/Wes34840/Exams_Group1/wiki/Codebase)
 * [EntitySpawning](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design#entityspawning)
-* [EntityDisplay](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design#entityspawning)
+* [EntityDisplay](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design#entity-display)
 * [Entities](https://github.com/Wes34840/Exams_Group1/wiki/Technical-Design#entityspawning)
 ### Dylan
 ## Artists

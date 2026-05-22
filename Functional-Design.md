@@ -151,7 +151,7 @@ De speler gebruikt een overzichtelijke interface met vier abilities die mana kos
 
 Wanneer een enemy aanvalt, krijgt de getroffen speler één of meerdere quick time events op zijn scherm. Door deze inputs correct en op het juiste moment uit te voeren, kan de speler aanvallen dodgen of parrien en zo schade te vermijden of de enemy terug aanvallen. Bij sterkere aanvallen moeten spelers meerdere QTE’s achter elkaar succesvol uitvoeren, wat zorgt voor extra spanning en een hogere skill requirement tijdens combat.
 
-https://github.com/user-attachments/assets/cb514c84-6ea2-4ecb-bc89-2bd0308f9e2d
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/cb514c84-6ea2-4ecb-bc89-2bd0308f9e2d" />
 
 ### 3.4 UI Design
 

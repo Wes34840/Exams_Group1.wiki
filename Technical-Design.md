@@ -23,12 +23,22 @@ The Quick Time Event sequence uses the Skill Check widget. In each enemy attack,
 
 Each skill check you can change these variables:
 
+* SpawnTime: When the Skill check spawns inside the sequence
+* LocationX:
+* LocationY:
+* BarStartLocation:
+* BarSize:
+* NormalBarSize:
+* TotalSize:
+* ArrowStartAngle:
+* ArrowFailRotation:
+* ArrowSpeed:
+
 <img height="250" alt="image" src="https://github.com/user-attachments/assets/18270cf1-e631-406c-b33f-37287675aebd" />
 
 Below is an example of a sequence containing three different skill checks.
 
-<img height="400" alt="Fideo" src="https://github.com/user-attachments/assets/8a25541f-e467-4483-8c31-dd530e3f43ea" />
-
+<img height="350" alt="ezgif com-video-to-gif-converter (2)" src="https://github.com/user-attachments/assets/a3568edb-6456-4d6f-a50f-91f95282746b" />
 
 
 # Comp_FlipbookVFX

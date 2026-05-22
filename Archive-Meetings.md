@@ -158,3 +158,21 @@ Nieuwe To-Do's
 In our opinion, the quick time events didn’t work smoothly. When Dylan made a branch that triggered them before the enemy attacks, it felt really slow and disconnected. Later when Isaac implemented it at the moment the enemy attacks, it felt a lot better, but due to syncing issues the attack was sometimes delayed significantly, causing the block animation and hit animation to go out of sync.
 
 We discussed that this could be improved if the look at time was increased, so the enemy attack would sync up better. However, due to limited time since it was Dylan’s ToDo and him being very sick, Isaac didn’t have enough time to implement it properly. As it is one of the last days, we decided to focus on playtesting and documentation instead of adding a half baked feature.
+
+## 22/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings)
+
+### Meeting: Playtest sprint 3
+
+Uit de playtests kwam vooral naar voren dat er meer duidelijkheid nodig is over wat de status effects doen, en over de tekstgrootte van sommige UI-elementen.
+
+Met de status effects zijn we van plan om extra VFX toe te voegen boven characters, zodat hun status duidelijk zichtbaar is.
+
+Daarnaast gaan we een rework doen van het info screen.
+
+Ook gaan we de tekst van de Mimi- en Orbit-knoppen veranderen naar wat de status daadwerkelijk doet, zoals mana buff en attack buff.
+
+Nieuwe To-Do's
+
+- [Text change Buttons](https://trello.com/c/aC3dD4q4/141-0-text-change-buttons)
+- [InfoScreen Rework](https://trello.com/c/RorCyFXR/142-0-infoscreen-rework)
+- [StatusEffect visuals](https://trello.com/c/6I7CzDSO/143-11-status-visuals)

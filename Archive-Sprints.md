@@ -40,18 +40,45 @@ In deze sprint willen we aan de volgende punten werken:
 * [Enemy Waves](https://trello.com/c/QuLyZEo2/98-8-enemy-waves)
 * [Status Effects](https://trello.com/c/piNssBjk/88-11-status-effects)
 
+## Sprint 3
+
+In deze sprint willen we aan de volgende punten werken:
+
+* Selection UI Updaten
+* Haptic Feedback
+* Status Effect Visuals
+* Info Screen rework
+* Boss Enemy
+* vfx-system-implementeren
+* sound-effects
+* Theme Music
+
+* [Selection UI Updaten](https://trello.com/c/Kh9asfgP/118-8-which-player-is-which-in-de-ability-selction)
+* [Haptic Feedback](https://trello.com/c/noz5jxgs/111-0-client-side-feedback)
+* [Status Effect Visuals](https://trello.com/c/qpDUEERs/112-11-status-effect-turn-counter)
+* [Info Screen rework](https://trello.com/c/Z5Gw1dGJ/136-0-infoscreen)
+* [Boss Enemy](https://trello.com/c/uF16UFDi/135-6-boss-enemy)
+* [vfx-system-implementeren](https://trello.com/c/ysSI9SWj/127-3-vfx-system-implementeren)
+* [sound-effects](https://trello.com/c/7fvZ27FZ/138-02356-sound-effects)
+* [Theme Music](https://trello.com/c/K3R1dUTM/61-8-main-theme-music)
+
 # Sprint review
 Tijdens de sprint review laten we zien wat we hebben bereikt in de afgelopen sprint. We laten zien welke functionaliteiten of onderdelen zijn opgeleverd.
  
 ## Sprint 1
-* Hier is onze sprint 1 [PowerPoint](https://mediacollegeamsterdam-my.sharepoint.com/:p:/r/personal/31801_ma-web_nl/Documents/Presentation.pptx?d=wc39786e9c15e40138b6e1ac2c0cef2dc&csf=1&web=1&e=XFRtAm)
-* Hier onze [Sprint 1 Debriefing](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings#meeting-sprint-1-review)
+* Hier is onze sprint 1 [PowerPoint](
+* Hier onze [Sprint 1 Debriefing](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings#meeting-sprint-1-debriefing)
 * Hier onze Sprint 1 Review [Youtube](https://www.youtube.com/watch?v=mycBJiuX3ww), [File](https://github.com/Wes34840/Exams_Group1/blob/release/0_UserTestMedia/Media/Sprint1Review.mp4)
 
 ## Sprint 2 
-* Hier is onze sprint 2 [PowerPoint](https://mediacollegeamsterdam-my.sharepoint.com/:p:/g/personal/31801_ma-web_nl/IQAk6oAJ56zsS5KTXPnc1azoARjYai2vJzvjuuR2auGMgWM?e=uPTiks)
-* Hier onze [Sprint 2 Debriefing](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings#meeting-sprint-2-review)
+* Hier is onze sprint 2 [PowerPoint](
+* Hier onze [Sprint 2 Debriefing](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings#meeting-sprint-2-debriefing)
 * Hier onze Sprint 2 Review [Youtube](https://www.youtube.com/watch?v=-xgIS95BYt0), [File](https://github.com/Wes34840/Exams_Group1/blob/release/0_UserTestMedia/Media/Sprint2Review.mp4)
+
+## Sprint 3 
+* Hier is onze sprint 3 [PowerPoint](
+* Hier onze [Sprint 3 Debriefing](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings#meeting-sprint-3-debriefing)
+* Hier onze Sprint 3 Review [Youtube](https://youtu.be/aers9b2N2RM), [File](https://github.com/Wes34840/Exams_Group1/blob/release/0_UserTestMedia/Media/Sprint3Review.mp4)
 
 # Sprint retro
 Tijdens de sprint retrospective kijken we samen terug op de afgelopen sprint. We bespreken wat goed ging, wat beter kan en welke verbeteringen we willen doorvoeren. De focus ligt op processen en systemen buiten de game zelf, zodat we als team efficiënter en effectiever kunnen samenwerken in de volgende sprint.
@@ -86,3 +113,18 @@ Tijdens de sprint retrospective kijken we samen terug op de afgelopen sprint. We
 
 **Wat willen we niet meer doen:**
 * Niet beginnen met welke mechanics er in de game zitten
+
+
+## Sprint 3 
+
+**Wat ging goed:**
+* Productief gewerkt en goede voortgang geboekt.
+* Devs hebben goed documentatie opgezet en gestructureerd.
+* Feedback verwerkt en toegepast
+* Prioriteiten stellen
+
+**Wat kan beter:**
+* Artist vooruit plannen met documentatie
+
+**Wat willen we niet meer doen:**
+* Op het laatste moment builden

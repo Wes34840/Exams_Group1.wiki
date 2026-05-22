@@ -2005,6 +2005,184 @@ Vandaag:
 ***
 
 **Dylan**
-## 24/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
 
-## 24/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
+Vorige keer:
+* Code cleanup voor quick time event sequence
+* Develop in branch merge veel conflixt en dat gefixed
+* new anim notify gemaakt om parry the performen want hij pakt nu de data van de vorige action in plaats van zijn eigen action(parry).
+* Variable to gevoegd om aan te geven hoveel de character damage reset als hij de qte failed, block of paried
+
+Vandaag:
+* Conflicts op lossen in qte branch
+* Merge request maken van qte
+
+***
+
+**Vash**
+
+vorige keer:
+* Animaties geimporteerd met hulp van wessel
+* SFX van Jilenko aangepassed, speciefiek die van Orbit
+* Main theme aan gewerkt
+* Metal/Thall music voor enemy en boss aan gewerkt
+
+Vandaag:
+* documentatie
+* Shaders proberen laten werken in de scene
+* Camera angle nog aan passen
+
+***
+
+**Olesia**
+
+Vandaag:
+* Rekenen examen
+* documentatie
+
+***
+
+**Jilenko**
+
+Vandaag:
+* Documentatie
+* Spawn animatie maken voor de Boss
+
+## 21/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
+
+**Wies**
+
+Gisteren:
+* Verder gewerkt aan mijn individuele documentatie.
+
+Vandaag:
+* Verder werken aan documentatie.
+* En als ik nog tijd heb artsheets maken voor documentaties.
+
+***
+
+**Wessel**
+
+Gisteren:
+* props, nieuwe camera angle en nieuwe lighting gemerged
+* 6_boss-enemy gemerged
+* vfx voor nieuwe animaties op orbit, basicEnemy en Boss enemy geïmplementeerd
+* CustomPostProcess plugin verwijderd
+* boss en basic enemy spawn locations veranderd
+* Script gemaakt om de camera naar boven te draaien tijdens de boss ultimate move
+* Boss entrance animation geïmplementeerd
+
+Vandaag:
+* Sound effects
+* Feedback geven op MR van QTE-sequencer
+* Build maken
+* Playtesting
+* Werken aan documentatie en presentatie
+
+***
+
+**Olesia**
+
+Vandaag:
+* documentatie
+* nederlands examen
+
+***
+
+**Isaac**
+
+Gisteren:
+* Merge request feedback geven
+* info ui updaten
+* ability-selection ui updaten
+* Technical-Design updaten
+
+Vandaag:
+* Merge request feedback geven
+* Technical-Design updaten
+* play test
+
+***
+
+**Dylan**
+
+Vorige keer:
+* Merge request gemaakt voor de quick time events
+* Merge feedback gegeven van info screen update
+* Documentatie update
+
+vandaag:
+* Merge request feedback verwerken en geven
+* Play test
+* Finishing touches op de documentatie 
+
+***
+
+**Jilenko**
+
+Vandaag:
+* Documentatie
+* Presentatie
+
+***
+
+**Vash**
+
+Vandaag:
+* Documentatie
+* Examens
+* Music exporten
+
+## 22/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandUp)
+
+**Olesia**
+
+Vandaag:
+* Sprint 3
+* Documentatie
+* feedback van de klant zetten bij docunemtatie
+ 
+***
+
+**Wies**
+
+Vandaag:
+* Sprint review 3 (presentatie)
+* Documentatie afmaken
+
+***
+
+**Dylan**
+
+Vorige keer:
+* Documentatie updaten
+* merge feedback verwerken
+* Play test
+
+vandaag:
+* Sprint review 3 (presentatie)
+* Documentatie afmaken
+
+***
+
+**Isaac**
+
+Vandaag:
+* Merge request feedback geven
+* Sprint review 3 (presentatie)
+* Wiki updaten
+* sprint retro
+
+***
+
+**Vash**
+
+Vandaag:
+* Sprint review gehuid
+* Documentatie af maken
+
+***
+
+**Jilenko**
+
+Vandaag:
+* Documentatie\

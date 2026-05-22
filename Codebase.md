@@ -519,3 +519,79 @@
 <img width="1569" height="444" alt="image" src="https://github.com/user-attachments/assets/e79f4d58-29be-43c5-ac51-e9edaa416d00" />
 
 [BlueprintUE](https://blueprintue.com/blueprint/yt7r1ouu/)
+
+## ML_WidgetTextures
+### LoadAndSetButtonTexture
+<img width="1189" height="363" alt="image" src="https://github.com/user-attachments/assets/07b4e980-a9ab-4b61-b821-cf9447ae7000" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/gci44oul/)
+
+### LoadAndSetTexture
+<img width="1138" height="317" alt="image" src="https://github.com/user-attachments/assets/c091f1b2-c982-428b-9f67-a043b49866bb" />
+
+[BlueprintUE](https://blueprintue.com/)
+
+# Widget Blueprints
+## WBP_BasicButton
+### EventGraph
+<img width="2247" height="781" alt="image" src="https://github.com/user-attachments/assets/ce63cbb4-72c9-46c1-83be-e82d95f7b2dc" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/846gix43/)
+
+### SetButtonState
+<img width="1122" height="396" alt="image" src="https://github.com/user-attachments/assets/56050c44-7f5e-4fd1-ad80-9e2acca36f5a" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/d_umfvku/)
+
+### SetButtonText
+<img width="952" height="261" alt="image" src="https://github.com/user-attachments/assets/42c1bbe3-615b-43c9-8488-f4fdef4dff1c" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/q9s9c70-/)
+
+### SetButtonStyle
+<img width="1593" height="371" alt="image" src="https://github.com/user-attachments/assets/83b6de13-9c87-4f8b-9259-09601f89a953" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/wk8m3sea/)
+
+### SetButtonImage
+<img width="2034" height="460" alt="image" src="https://github.com/user-attachments/assets/b2499ec6-bdf2-412f-9b27-abe76c458f4b" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/umk4a2cp/)
+
+### GetButtonTint
+<img width="1186" height="332" alt="image" src="https://github.com/user-attachments/assets/82f0bc9e-b5c0-4d40-a2ed-0fffc65f32ea" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/beibzcm8/)
+
+### SetButtonTint
+<img width="1167" height="295" alt="image" src="https://github.com/user-attachments/assets/60776c4d-8552-453a-a7fa-28055443cb80" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/mz99hl8n/)
+
+## WBP_EditableText
+### EventGraph
+<img width="1196" height="887" alt="image" src="https://github.com/user-attachments/assets/7e8395bd-33e9-4ad0-9c75-5be2d62c2fba" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/vunul2n3/)
+
+### GetText
+<img width="487" height="230" alt="image" src="https://github.com/user-attachments/assets/73d58c25-a0c2-43bc-b768-c86e0cc18564" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/hab2qbo_/)
+
+## WBP_FillBar
+### EventGraph
+<img width="2555" height="739" alt="image" src="https://github.com/user-attachments/assets/15601b85-1123-4359-917a-433b714777ff" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/cvwta937/)
+
+### GetCurrentFillValue
+<img width="527" height="235" alt="image" src="https://github.com/user-attachments/assets/12bf13ab-ba1b-4f29-8c40-c7b08b8a4393" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/f96llnxx/)
+
+## WBP_EntitySelectionButton
+### EventGraph
+<img width="1396" height="605" alt="image" src="https://github.com/user-attachments/assets/2a086e62-f937-402a-a5e3-ea55c95cf49b" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/bg4gkem9/)

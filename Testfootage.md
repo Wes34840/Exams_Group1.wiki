@@ -130,3 +130,122 @@ Video:
 Meeting:
 
 * https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings#meeting-playtest-sprint-2
+
+
+### **Test 3** 22/05/2026
+
+1. Wat viel je als eerste op (visueel of qua gameplay)?
+
+> **Persoon1**: visuals erg mooi maar ik mis nog wel veel feedback wat betreft stunn en poison status etc.. dus niet via het status scherm maar via animaties , geluiden en visuele efffecten
+
+> **Persoon2**: Het zag er supervet uit!, het feit dat je met je mobiel kan spelen is supergaaf!
+
+2. Was het meteen duidelijk wat je moest doen?
+
+> **Persoon1**: ja heel duidelijk alle opties zijn gelijk in beeld , combi met telefoons is erg goed gedaan
+
+> **Persoon2**: Ja zeker, eerst character selection, was duidelijk en de moves duidelijk. Misschien komt er wel wat veel informatie op je af aan het begin
+
+3. Kon je de text's goed lezen?
+
+> **Persoon1**: er zaten nog wat debug teksten in maar de teksten over de characters en abillities waren wel erg klein voor oude mannen die een leesbril nodig hebben
+
+> **Persoon2**: Mwuah, soms wat pixelated maar wel te doen, word gewoon oud denk ik
+
+4. Wat vond je van je sfeer en music?
+
+> **Persoon1**: Super! misschien nog wel iets doen wat betreft sfeer op basis van hoe je ervoor staat. dus ben je bijna dood dan een spennendere muziek en sfeer.(rode waas ofzo etc)
+
+> **Persoon2**: Vet!
+
+5. Begreep je wat elke ability dee?
+
+> **Persoon1**: ja duidelijk, maar de debuffs waren wel onduidelijk
+
+> **Persoon2**: Nee niet echt, protect, attack en ult waren duidelijk, de buff niet zo, van wat buff je nu eigenlijk?
+
+6. Wat vond je het leukste onderdeel?
+
+> **Persoon1**: Grafisch super en leuk om samen te werken tegen een boss
+
+> **Persoon2**: Het kunnen samen spelen, de splitsing van game / mobile. 
+
+7. Wat vond je het minst leuke onderdeel?
+
+> **Persoon1**: doodgaan
+
+> **Persoon2**: Verliezen :'(
+
+8. Als je iets zou verandere wat zou dat zijn?
+
+> **Persoon1**: meer visuele feedback ipv status scherm.
+
+> **Persoon2**: Visuele effecten voor status effects, zoals bijv. vogeltjes boven het hoofd wanneer je gestunned bent of paarse bubbels bij poison
+
+Video:
+
+* [Youtube](https://youtu.be/m36V0EMnC-A)
+
+* [File]()
+
+Meeting:
+
+* 
+
+1. Wat viel je als eerste op (visueel of qua gameplay)?
+
+> **Persoon1**: De artstyle die flink op orde is met elkaar.
+
+> **Persoon2**: De environment zag er heel nice uit, en qua gameplay hele gave enemies
+
+2. Was het meteen duidelijk wat je moest doen?
+
+> **Persoon1**: Ja want ik speelde dit soort games vroeger hahaha
+
+> **Persoon2**: Opzich wel, ik vond het alleen wat lastig te zien wanneer ik gestunned of gepoisened was, misschien iets van een particle effect   
+
+3. Kon je de text's goed lezen?
+
+> **Persoon1**: op de telefoon was minder leesbaar omdat het ook best klein was en volgensmij ook textures die ge downscaled waren
+
+> **Persoon2**: De text was wel te lezen maar t kostte wat moeite
+
+4. Wat vond je van je sfeer en music?
+
+> **Persoon1**: Goed echt geen min punt
+
+> **Persoon2**: de sfeer van de game was heel game was heel cool het voelde ominous, de muziek paste enorm goed bij de game, en de beat drop bij de 2e wave was heel gaaf gedaan
+
+5. Begreep je wat elke ability dee?
+
+> **Persoon1**: nope ik vond het onduidelijk dat er 2 diff buffs waren en wat ze deden
+
+> **Persoon2**: ja, het was goed te begrijpen door de knoppen op de telefoon
+
+6. Wat vond je het leukste onderdeel?
+
+> **Persoon1**: de boss en de ult
+
+> **Persoon2**: Het multiplayer aspect, en alle visual effects
+
+7. Wat vond je het minst leuke onderdeel?
+
+> **Persoon1**: De onduidelijkheid op de telefoon
+
+> **Persoon2**: niets ik vond de game erg leuk, ik zou het zo nog eens spelen
+
+8. Als je iets zou verandere wat zou dat zijn?
+
+> **Persoon1**: De tekst duidelijker op het scherm en duidelijk wat welke buff doet.
+
+> **Persoon2**: Meer waves, meer characters en wat meer visual effects op of je gestunned bent of gepoisened de info en status button kleur geven
+
+Video:
+
+* [Youtube](https://youtu.be/qG8d_a-TfGo)
+
+* [File]()
+
+Meeting:
+
+* 

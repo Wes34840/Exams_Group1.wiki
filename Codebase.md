@@ -179,3 +179,8 @@
 
 [BlueprintUE](https://blueprintue.com/blueprint/p696z70w/)
 
+## BP_FlipbookHolder
+### EventGraph
+<img width="1694" height="744" alt="image" src="https://github.com/user-attachments/assets/77e6a761-7d31-4b07-849d-194602889520" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/hv_esiv4/)

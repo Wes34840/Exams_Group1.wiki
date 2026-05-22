@@ -99,3 +99,34 @@
 <img width="1739" height="336" alt="image" src="https://github.com/user-attachments/assets/317e5ab4-0083-40da-bc7f-d0d5f5b81867" />
 
 [BlueprintUE](https://blueprintue.com/blueprint/bwbgei7t/)
+
+## BP_MusicManager
+### EventGraph
+<img width="1174" height="830" alt="image" src="https://github.com/user-attachments/assets/4982073f-1cfc-4371-b957-dce137e7c5e4" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/5s8aqvzf/)
+
+## BP_BaseEntity
+### EventGraph
+
+[BlueprintUE](https://blueprintue.com/blueprint/es3c91sm/)
+
+### DamageMultiplier
+<img width="1532" height="313" alt="image" src="https://github.com/user-attachments/assets/20b59a97-f5f4-4f70-af17-950e6420d169" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/70l2rdhn/)
+
+### UpdateResistance
+<img width="1283" height="393" alt="image" src="https://github.com/user-attachments/assets/81d7c4fa-cac3-4861-9a9f-4274158da827" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/iyjjlffn/)
+
+### ManaStatusEffect
+<img width="1146" height="258" alt="image" src="https://github.com/user-attachments/assets/fcdea892-c043-4f69-9828-37e367946e07" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/5gj525g8/)
+
+### GetActionDataMap
+<img width="502" height="225" alt="image" src="https://github.com/user-attachments/assets/a496d722-c474-4c59-b343-a5b602b0c5cb" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/mor9t2cy/)

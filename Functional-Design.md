@@ -127,8 +127,6 @@ https://github.com/user-attachments/assets/57f195a8-970c-408f-96b0-6f0db0fd4f99
 
 De combat verloopt in beurten waarbij spelers strategisch abilities kiezen die mana kosten of een basic attack gebruiken om mana op te bouwen. Na de spelerfase voert de enemy aanvallen uit, waarbij de getroffen speler via quick time events kan reageren om schade te verminderen of volledig te ontwijken. Acties van spelers laden een ultimate ability op, wat zorgt voor een extra strategisch element binnen elke beurt.
 
-https://github.com/user-attachments/assets/b11ab4f3-5273-4ae6-8dd9-538ab0471151
-
 ### 3.2 player Abilities
 
 De speler gebruikt een overzichtelijke interface met vier abilities die mana kosten, een basic attack om mana op te bouwen en een ultimate ability die oplaadt door acties (zoals aanvallen of dodgen). De mana bar bovenin toont de beschikbare resources die nodig zijn om abilities te gebruiken.
@@ -151,7 +149,9 @@ De speler gebruikt een overzichtelijke interface met vier abilities die mana kos
 
 Wanneer een enemy aanvalt, krijgt de getroffen speler één of meerdere quick time events op zijn scherm. Door deze inputs correct en op het juiste moment uit te voeren, kan de speler aanvallen dodgen of parrien en zo schade te vermijden of de enemy terug aanvallen. Bij sterkere aanvallen moeten spelers meerdere QTE’s achter elkaar succesvol uitvoeren, wat zorgt voor extra spanning en een hogere skill requirement tijdens combat.
 
-<img height="400" alt="image" src="https://github.com/user-attachments/assets/cb514c84-6ea2-4ecb-bc89-2bd0308f9e2d" />
+<img height="250" alt="image" src="https://github.com/user-attachments/assets/cb514c84-6ea2-4ecb-bc89-2bd0308f9e2d" />
+
+https://github.com/user-attachments/assets/b11ab4f3-5273-4ae6-8dd9-538ab0471151
 
 ### 3.4 UI Design
 

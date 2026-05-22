@@ -163,6 +163,9 @@ We discussed that this could be improved if the look at time was increased, so t
 
 ### Meeting: Playtest sprint 3
 
+**Members**
+> Isaac, Dylan
+
 Uit de playtests kwam vooral naar voren dat er meer duidelijkheid nodig is over wat de status effects doen, en over de tekstgrootte van sommige UI-elementen.
 
 Met de status effects zijn we van plan om extra VFX toe te voegen boven characters, zodat hun status duidelijk zichtbaar is.

@@ -168,3 +168,14 @@
 ### GetSmartTarget
 
 [BlueprintUE](https://blueprintue.com/blueprint/_vrhmfiu/)
+
+## BP_BaseCharacter
+
+## BP_Mimi
+
+## BP_Orbit
+### EventGraph
+<img width="1238" height="457" alt="image" src="https://github.com/user-attachments/assets/d5431fba-259b-4b3c-87db-f6038db4bedf" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/p696z70w/)
+

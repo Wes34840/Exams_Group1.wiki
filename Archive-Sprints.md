@@ -66,17 +66,17 @@ In deze sprint willen we aan de volgende punten werken:
 Tijdens de sprint review laten we zien wat we hebben bereikt in de afgelopen sprint. We laten zien welke functionaliteiten of onderdelen zijn opgeleverd.
  
 ## Sprint 1
-* Hier is onze sprint 1 [PowerPoint](
+* Hier is onze sprint 1 [PowerPoint](https://github.com/Wes34840/Exams_Group1/blob/release/0_UserTestMedia/Media/Presentation.pptx)
 * Hier onze [Sprint 1 Debriefing](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings#meeting-sprint-1-debriefing)
 * Hier onze Sprint 1 Review [Youtube](https://www.youtube.com/watch?v=mycBJiuX3ww), [File](https://github.com/Wes34840/Exams_Group1/blob/release/0_UserTestMedia/Media/Sprint1Review.mp4)
 
 ## Sprint 2 
-* Hier is onze sprint 2 [PowerPoint](
+* Hier is onze sprint 2 [PowerPoint](https://github.com/Wes34840/Exams_Group1/blob/release/0_UserTestMedia/Media/Presentation2.pptx)
 * Hier onze [Sprint 2 Debriefing](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings#meeting-sprint-2-debriefing)
 * Hier onze Sprint 2 Review [Youtube](https://www.youtube.com/watch?v=-xgIS95BYt0), [File](https://github.com/Wes34840/Exams_Group1/blob/release/0_UserTestMedia/Media/Sprint2Review.mp4)
 
 ## Sprint 3 
-* Hier is onze sprint 3 [PowerPoint](
+* Hier is onze sprint 3 [PowerPoint](https://github.com/Wes34840/Exams_Group1/blob/release/0_UserTestMedia/Media/Presentation3.pptx)
 * Hier onze [Sprint 3 Debriefing](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings#meeting-sprint-3-debriefing)
 * Hier onze Sprint 3 Review [Youtube](https://youtu.be/aers9b2N2RM), [File](https://github.com/Wes34840/Exams_Group1/blob/release/0_UserTestMedia/Media/Sprint3Review.mp4)
 

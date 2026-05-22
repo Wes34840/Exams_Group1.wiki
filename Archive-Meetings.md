@@ -28,7 +28,7 @@ We hebben overlegd over de codeconventies voor print strings. Bij ons stagebedri
 Daarnaast wilden we blauw toevoegen voor extra messages.
 
 # 10/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings)
-### Meeting: Sprint 1 review
+### Meeting: Sprint 1 Debriefing
 
 **Members**
 > Isaac, Jilenko, Olesia, Vash, Wessel, Wies
@@ -107,7 +107,7 @@ Dus zochten we naar een betere manier. Uiteindelijk kwamen we erop dat we de ani
 
 ## 24/04/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-Meetings)
 
-### Meeting: Sprint 2 review
+### Meeting: Sprint 2 Debriefing
 We hadden feedback gekregen over wat we gemaakt hebben in sprint 2.
 
 Powerpoint:

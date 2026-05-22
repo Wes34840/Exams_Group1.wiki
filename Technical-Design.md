@@ -23,11 +23,11 @@ The Quick Time Event sequence uses the Skill Check widget. In each enemy attack,
 
 Each skill check you can change these variables:
 
-<img height="400" alt="Fideo" src="https://github.com/user-attachments/assets/8a25541f-e467-4483-8c31-dd530e3f43ea" />
+<img height="250" alt="image" src="https://github.com/user-attachments/assets/18270cf1-e631-406c-b33f-37287675aebd" />
 
 Below is an example of a sequence containing three different skill checks.
 
-<img height="250" alt="image" src="https://github.com/user-attachments/assets/18270cf1-e631-406c-b33f-37287675aebd" />
+<img height="400" alt="Fideo" src="https://github.com/user-attachments/assets/8a25541f-e467-4483-8c31-dd530e3f43ea" />
 
 
 

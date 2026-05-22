@@ -49,11 +49,11 @@ Concept Art (Place holder moodbord):
 
 ## 2. Art & Visuals [↑](https://github.com/Wes34840/Exams_Group1/wiki/Functional-Design)
 
-### Visual Style Guide
+### 2.1 Visual Style Guide
 
 [Visual Style Guide Examen.pdf](https://github.com/user-attachments/files/26114720/Visual.Style.Guide.Examen.pdf)
 
-### Environment & Art Style
+### 2.2 Environment & Art Style
 
 We hebben er voor gekozen om de environment een soort futuristische en "digitale" versie te maken van een Tokyo geinspireerde stad. Hierbij kan je ook de corruption zien die de robots met hun meebrengen terwijl ze de wereld binnen vallen.
 Het doel is om ouders het gevoel van nostalgie te geven en de kinderen in te laten leven in dat gevoel van nostalgie, alsof het een soort tijdmachine is terug naar hun eigen jeugd. 
@@ -64,7 +64,7 @@ Het doel is om ouders het gevoel van nostalgie te geven en de kinderen in te lat
 
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/32e0d116-c27f-495e-9995-9d61ac77a32e" />
 
-### Characters
+### 2.3 Characters
 
 Voor de 2 playable characters die we hebben gemaakt hebben we ervoor gekozen om deze visueel distinct van elkaar te maken (de kat is wat meer gericht naar de vrouwelijke doelgroep door schattig te zijn, en het konijn heeft iets meer cool-factor zodat de mannelijke doelgroep die eerder wilt spelen), zodat de players die de game spelen een keuze kunnen maken gebaseert op hun voorkeuren. Verder hebben we hun eigen kleur gegeven, zodat ze goed opvallen. 
 
@@ -87,7 +87,7 @@ Voor de 2 playable characters die we hebben gemaakt hebben we ervoor gekozen om 
 <img height="300" alt="image" src="https://github.com/user-attachments/assets/35337e4c-1f1f-43e2-a8f4-9dc495cbf8a0" />
 
 
-### Enemies
+### 2.4 Enemies
 
 Voor de enemies hebben we er voor gekozen om deze wat minder kleur te geven dan de main characters, zodat ze een goed contrast hebben met de characters. Verder zijn ze bedoeld om er gevaarlijk en scherp eruit te zien, zodat de player(s) weet dat dat definitief de enemy is.
 
@@ -111,7 +111,16 @@ Voor de enemies hebben we er voor gekozen om deze wat minder kleur te geven dan 
 
 https://github.com/user-attachments/assets/2ec20c79-4b9f-47f0-87fd-1d3d0c4443aa
 
-### Muziek
+
+### 2.5 UI Design
+
+Het punt van de UI design is om kinderen terug te brengen naar het verleden, waar je allemaal verschillende soorten controllers en gadgets had die er heel gedetaileerd uit zagen, en vreemde vormen hadden vergeleken met nu waar alles er modern en hetzelfde uit ziet.
+
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/c35f1cd5-bdb1-4925-936c-3f5c5c00ab2a" />
+***
+
+
+### 2.6 Muziek
 
 We hebben ervoor gekozen om het dystopisch te laten klinken, zodat het goed aansluit op de setting van de game en hoe de game er visually uit ziet.
 
@@ -152,10 +161,3 @@ Wanneer een enemy aanvalt, krijgt de getroffen speler één of meerdere quick ti
 <img height="250" alt="image" src="https://github.com/user-attachments/assets/cb514c84-6ea2-4ecb-bc89-2bd0308f9e2d" />
 
 https://github.com/user-attachments/assets/b11ab4f3-5273-4ae6-8dd9-538ab0471151
-
-### 3.4 UI Design
-
-Het punt van de UI design is om kinderen terug te brengen naar het verleden, waar je allemaal verschillende soorten controllers en gadgets had die er heel gedetaileerd uit zagen, en vreemde vormen hadden vergeleken met nu waar alles er modern en hetzelfde uit ziet.
-
-<img height="400" alt="image" src="https://github.com/user-attachments/assets/c35f1cd5-bdb1-4925-936c-3f5c5c00ab2a" />
-***

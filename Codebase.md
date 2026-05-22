@@ -357,4 +357,4 @@
 ### GetSocketLocation_Enum
 <img width="1767" height="379" alt="image" src="https://github.com/user-attachments/assets/e133b0d5-93b5-4076-861d-5135ef0d598d" />
 
-<img width="1767" height="379" alt="image" src="https://github.com/user-attachments/assets/87d0907a-ade7-4b3d-a6d0-3d9053337181" />
+[BlueprintUE](https://blueprintue.com/blueprint/batgomq1/)

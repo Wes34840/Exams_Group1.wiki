@@ -270,3 +270,34 @@
 <img width="547" height="231" alt="image" src="https://github.com/user-attachments/assets/5199d235-fc47-46b8-81c7-c002ca97ec6f" />
 
 [BlueprintUE](https://blueprintue.com/blueprint/enhnng62/)
+
+## Comp_Mana
+### EventGraph
+<img width="576" height="334" alt="image" src="https://github.com/user-attachments/assets/db7e6d49-48e2-4ff0-835e-cfd633126818" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/be5k74nc/)
+
+### GetCurrentMana
+<img width="524" height="260" alt="image" src="https://github.com/user-attachments/assets/0e283d33-16c0-490f-abfc-8b88092d6839" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/w5g6lm64/)
+
+### SetCurrentMana
+<img width="1189" height="335" alt="image" src="https://github.com/user-attachments/assets/57a5707c-d395-4414-bbc2-c881b10ff9e5" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/e7on0301/)
+
+### AddMana
+<img width="868" height="277" alt="image" src="https://github.com/user-attachments/assets/311a2605-de68-4f66-80b2-c9fa26f0f22b" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/pbavsok9/)
+
+### RemoveMana
+<img width="876" height="312" alt="image" src="https://github.com/user-attachments/assets/48c8654c-ab23-4f55-99cb-712189b5c1c0" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/9mq42gqi/)
+
+### RegenMana
+<img width="761" height="280" alt="image" src="https://github.com/user-attachments/assets/6f736b2a-a8b2-48ec-9030-e8358cd61d83" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/z7-kc_xy/)

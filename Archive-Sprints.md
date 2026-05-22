@@ -53,6 +53,8 @@ In deze sprint willen we aan de volgende punten werken:
 * sound-effects
 * Theme Music
 
+**Trello User stories**
+
 * [Selection UI Updaten](https://trello.com/c/Kh9asfgP/118-8-which-player-is-which-in-de-ability-selction)
 * [Haptic Feedback](https://trello.com/c/noz5jxgs/111-0-client-side-feedback)
 * [Status Effect Visuals](https://trello.com/c/qpDUEERs/112-11-status-effect-turn-counter)

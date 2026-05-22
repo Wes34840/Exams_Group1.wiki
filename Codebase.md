@@ -332,3 +332,29 @@
 <img width="1455" height="240" alt="image" src="https://github.com/user-attachments/assets/cec262cb-9fa0-4ee3-9314-7c6e7c611f16" />
 
 [BlueprintUE](https://blueprintue.com/blueprint/zm25-ap-/)
+
+## Comp_FlipbookVFX
+### EventGraph
+<img width="1547" height="791" alt="image" src="https://github.com/user-attachments/assets/86f457a7-544d-4655-a5f5-0ae8ec523377" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/zup0uqdq/)
+
+### RelativeToWorld
+<img width="958" height="327" alt="image" src="https://github.com/user-attachments/assets/8fce6757-4395-40d5-8de5-cd5557e12cab" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/67-agz0r/)
+
+### SpawnFlipbookHolders
+<img width="1577" height="282" alt="image" src="https://github.com/user-attachments/assets/7ee38ba4-cb3d-4607-b8ed-633ee7ca5b3c" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/fc761vw3/)
+
+### GetAvailableFlipbookHolders
+<img width="1714" height="611" alt="image" src="https://github.com/user-attachments/assets/076bacb3-cc9b-42dc-bc2b-ad138c170d10" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/4kq_30s1/)
+
+### GetSocketLocation_Enum
+<img width="1767" height="379" alt="image" src="https://github.com/user-attachments/assets/e133b0d5-93b5-4076-861d-5135ef0d598d" />
+
+<img width="1767" height="379" alt="image" src="https://github.com/user-attachments/assets/87d0907a-ade7-4b3d-a6d0-3d9053337181" />

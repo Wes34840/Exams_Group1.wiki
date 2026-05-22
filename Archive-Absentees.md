@@ -113,6 +113,7 @@ Vash — 07:30
 Ik werk vandaag thuis, heb migraine
 
 Isaac — 08:11
+
 Ik ben weer 20 min later🥀
 
 FelisHaus — 08:14

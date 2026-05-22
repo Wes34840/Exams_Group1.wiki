@@ -648,3 +648,15 @@
 <img width="1466" height="468" alt="image" src="https://github.com/user-attachments/assets/833c09ad-c183-4118-9c85-68ee4a79973e" />
 
 [BlueprintUE](https://blueprintue.com/blueprint/vkygk012/)
+
+## WBP_SessionButton
+### EventGraph
+<img width="1489" height="852" alt="image" src="https://github.com/user-attachments/assets/d87c8e15-6d90-4182-b13e-9c377fc74fde" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/a43tuv-z/)
+
+## WBP_SessionExplorerUI
+### EventGraph
+<img width="2379" height="1011" alt="image" src="https://github.com/user-attachments/assets/94c37bdd-e050-4869-b088-9854f85a5b1b" />
+
+[BlueprintUE](https://blueprintue.com/blueprint/oxw2l2uc/)

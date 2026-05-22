@@ -186,7 +186,7 @@ Video:
 
 * [Youtube](https://youtu.be/m36V0EMnC-A)
 
-* [File]()
+* [File](https://github.com/Wes34840/Exams_Group1/blob/release/0_UserTestMedia/Media/PlayTest3.mp4)
 
 Meeting:
 
@@ -244,7 +244,7 @@ Video:
 
 * [Youtube](https://youtu.be/qG8d_a-TfGo)
 
-* [File]()
+* [File](https://github.com/Wes34840/Exams_Group1/blob/release/0_UserTestMedia/Media/PlayTest4.mp4)
 
 Meeting:
 

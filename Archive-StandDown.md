@@ -1210,3 +1210,601 @@ Vandaag:
 * Attack animations voor Mimi en Orbit
 * Rigs and Weightpaint aangepast voor beide rigs
 * Beide characters along met hun textures in Unreal geimporteerd en gepushed
+
+## 23/4/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
+
+**Wies**
+Vandaag:
+* Properties van de Ranged Character aangepast.
+* Aanpassing is goedgekeurd door Felis.
+* Alle afgemaakte textures zijn gedeeld in de kanaal: Textures. Alle bestanden zijn ingeleverd in een ZIP-bestand.
+* Begonnen aan het texturen van de Environment Props: Rocket.
+* De texture van de Environment Props: Rocket afgemaakt.
+* Begonnen aan het texturen van de Environment Prop: Boombox.
+
+Niet Gelukt:
+* Ik wou verder gaan met het texturen van de Environment Prop: Boombox. Maar kon niet verder gaan door problemen met het 3D model.
+* Dus ik ben van plan om dit probleem morgen te fixen en verder te gaan met het texturen.
+
+***
+
+**Olesia**
+Vandaag:
+* UI kaartje frame van Mimi afgemaakt
+* -UI katje frame van Orbit afgemaakt 
+* lighting in Unreal toegevoegd
+* Global Volume toegevoegd
+* -Skybox verwerkt
+* Aan presentatie gewerkt samen met Jilenko
+
+Niet gelukt:
+* Volume werkt niet
+
+***
+
+**Wessel**
+Today:
+* Merging all currently added art- and dev branches into release/23-4-2026
+* Reverted changes in environment branch that made certain uassets unreadable by UE5.5
+* Made playable build
+* Made showcase video
+* Made a release page on github for v0.2.0
+* Added features to release/23-4-2026 that fixed certain nullref bugs
+* Added some temporary slides to the presentation for screenshots to show dev additions
+
+***
+
+**Vash**
+
+vandaag:
+* Attack animations voor Mimi en Orbit
+* Rigs and Weightpaint aangepast voor beide rigs
+* Beide characters along met hun textures in Unreal geimporteerd en gepushed
+
+## 24/4/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
+
+**Vash**
+
+vandaag:
+* Sprint review gehaad
+* Felis/Olesia geholpen met post process volume and lighting van de scene in unreal
+* Volgende sprint plan besproken met team
+
+***
+
+**Olesia**
+
+Vandaag:
+* Sprint 2 gedaan met de team
+* Met de klant verder gepraat over tops en tips
+* Nieuwe versie van unreal geinstaleerd en kopie gemaakt van de bild
+* over UI verder gepraat en Jilenko beetje geholpen een moodboard te maken
+* bellichting beetje uitgewerkt in unreal
+* verder met volume gewerkt
+
+***
+
+**Jilenko**
+
+Vandaag:
+* Sprint review
+* UI Elements gemaakt (HP bar van Mimi en Orbit en de Enemy/Boss HP bar)
+* Snelle Blockout van de Boss gemaakt
+
+***
+
+**Wessel**
+
+Vandaag:
+* Sprint review presentatie 2
+* post-sprint review meetings
+* Bugfixes in release build
+* Veranderingen die gemaakt zijn in de release branch, hun eigen branches gegeven en een MR voor gemaakt
+* Nederlands mondeling examen
+ 
+***
+
+**Wies**
+
+Vandaag:
+* Sprint 2 presentatie gedaan.
+* Feedback gekregen van de klant over de aanpak van de gameplay en character compositie.
+* Probleem met het model van de Environment Prop: Boombox opgelost.
+* Gewerkt aan het texturen van de Environment Prop: Boombox.
+
+Niet Gelukt:
+* Al mijn doelen voor vandaag zijn voltooid.
+
+***
+
+**Isaac**
+
+Vandaag:
+* Wiki updaten
+* play test
+
+## 06/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
+
+**Vash**
+
+Vandaag
+* Rapiers voor Orbit gemaakt
+
+***
+
+**Isaac**
+
+Vandaag:
+* Playtestvideo in de wiki zetten
+* Meeting opschrijven van de playtest
+* Merge request feedback geven op 'redesign-van-ui-implementatie'
+* PlayerNames
+
+***
+
+**Olesia**
+
+Vandaag
+* UI aangepaast
+* 2 vfx animaties doorgestuurd
+* verder gewerkt aan storyboard
+
+***
+
+**Wies**
+Vandaag:
+* UI Intro art: Ranged Character afgemaakt en ingeleverd.
+* Begonnen aan wat concepten maken voor poster designs voor de Environment Props: Billboards.
+* Begonnen aan het texturen van de Environment Prop: CD's.
+* Klaar met het texturen van de CD: Ranged character versie.
+* Gewerkt aan het texturen van de CD: Melee character versie.
+
+Niet gelukt:
+* Al mijn doelen voor vandaag zijn voltooid.
+* Alleen had meer aandacht aan de poster design willen besteden, maar kan hiermee morgen en vrijdag mee verder werken.
+
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/d051bad3-f13e-4769-8799-7f5738d92ad5" />
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/a0891ee5-16de-4073-9872-80271a9b6cac" />
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/c4941b1d-8a1a-446e-9b31-9f0bba7722f0" />
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/d389a5a2-185f-4f8e-8f13-7f549882b18c" />
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/54854dda-929b-4e0e-b604-783cf8e7957b" />
+
+***
+
+**Wessel**
+Vandaag:
+* Merge request feedback verwerken openstaande MR
+* Mana system opgezet
+
+Niet gelukt:
+* Bugs oplossen
+* player identifier/usernames zijn gemaakt door Isaac
+
+***
+
+**Jilenko**
+
+Vandaag:
+* De model van de Boss vanuit de Blockout gemaakt
+* De model van de Boss ge-uv unwrapped, dus ik zal hem morgen texturen
+
+## 7/5/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
+
+**Wies**
+
+Vandaag:
+* Klaar met het texturen van de CD: Melee character versie.
+* Klaar met het texturen van de Environment prop: broken CD. Allebeide versies Ranged & Melee.
+* Begonnen aan de Poster design van de Environment Prop: Billboard 2.
+
+Niet gelukt:
+* Al mijn doelen voor vandaag zijn voltooid.
+
+***
+
+**Isaac**
+
+Vandaag:
+* Merge request feedback geven
+* PlayerNames afmaken
+* less random targeting
+
+***
+
+**Jilenko**
+
+Vandaag:
+* Gewerkt aan de laatste beetjes uv-unwrapping van de Boss
+* De Boss helemaal getextured
+* De Boss een rig gegeven (nog geen weights)
+* UI icoontjes gemaakt voor de debuffs/buffs
+* Mockup gemaakt voor de UI plaatsing
+* Wat changes gemaakt voor de current healthbars van de player en enemy/boss
+
+***
+
+**Olesia**
+
+Vandaag: 
+* examen Nederlands
+* Orbit storybiard afgemaakt
+* Gesproken met Vash over animatie ideen
+* Mimi vfx van protect afgemaakt (nog niet door gestuurd aan dev)
+
+***
+
+**Vash**
+
+Vandaag:
+* Orbit rapiers UV unwrapped
+* Gesproken met Olesia over animatie ideen
+* Geholpen met Orbit storyboard
+
+***
+
+**Wessel**
+
+Vandaag:
+* Door met mana system
+* MR van Isaac checken
+
+## 08/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
+
+**Olesia**
+
+Vandaag: 
+* vfx van mimi (buff) af
+* vfx van mimi (stun) bijna af
+
+<img height="400" alt="Buff_mimi_2" src="https://github.com/user-attachments/assets/38182fb1-fafc-43be-bc51-c9cd13e2793d" />
+<img height="400" alt="Mimi_Stun" src="https://github.com/user-attachments/assets/7500aaa5-27fb-4351-8ec8-de9ea7e11c51" />
+
+***
+
+**Vash**
+
+Vandaag:
+Orbit weapons uitgetest in Unreal als weapons mee ga met animatie
+atk animatie for orbit keyframed
+
+***
+
+**Wies**
+
+Vandaag:
+* Verder gewerkt aan de Poster design van de Environment Prop: Billboard 2.
+* Poster design voor de Environment Prop: Billboard 2 afgemaakt.
+
+Niet Gelukt:
+* Ik wou beginnen aan een concept bedenken voor de Poster design van de Environment Prop: Billboard 3. Maar had hier niet genoeg tijd voor. Dus ik ga  maandag hiermee verder.
+
+***
+
+**Isaac**
+
+Vandaag:
+* Merge request feedback geven
+* gewerkt aan StatusEffect visuals
+
+***
+
+**Wessel**
+
+Vandaag: 
+* Merge request feedback verwerkt
+* Mana system MR gemerged
+
+## 11/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
+
+**vash**
+
+Vandaag:
+* Animaties voor Mimi gemaakt (af maar niet gepolished)
+* Hurt
+* Basic Atk
+* Protect
+* Stun
+* Buff
+* Ult van Mimi gekeyframed
+
+***
+
+**Olesia**
+Vandaag: 
+* Alle FVX van mimi doorgegeven aan dev in zip
+* Mimi FVX hurt af
+* Mimi FVX stun af
+* Orbit FVX Buff af
+* Orbit vfx stun af
+* Vash geholpen met ed animatief feedback
+
+<img height="400" alt="Damage" src="https://github.com/user-attachments/assets/ea3f8d57-7db6-45b8-a6dd-719e46cb5279" />
+<img height="400" alt="Orbit_Buff" src="https://github.com/user-attachments/assets/dcca54f4-dcb0-41de-bc77-794dc85a9885" />
+<img height="400" alt="Orbit_Block" src="https://github.com/user-attachments/assets/5785b58a-4f03-47b0-95d1-53c7f41105ea" />
+<img height="400" alt="Mimi_Stun_2" src="https://github.com/user-attachments/assets/76904525-ae7b-42cd-9532-0327ca8608e5" />
+
+***
+
+**Wies**
+
+Vandaag:
+* Klaar met het texturen van de Environment prop: Billboard2.
+* Begonnen aan een concept bedenken voor de poster design voor de Environment Props: Billboard3 & Pole.
+* Begonnen aan het implementeren van de Environment Props en hun textures in Unreal.
+* Environment Props die zijn geïmplementeerd zijn: Billboard1, Boombox (1 & 2) en Cables.
+
+***
+
+**Jilenko**
+
+Vandaag:
+* De boss helemaal geweightpaint
+* UI elements doorgestuurd, met name de healthbars
+* Healthbar UI gemaakt voor Orbit
+* Info Screen aangepast zodat alle nieuwe icons erin zitten en hem een nieuwe look gegeven
+
+Niet gelukt:
+* De animaties van de boss maken, maar daar ga ik vanavond en morgen mee verder
+
+***
+
+**Isaac**
+
+Vandaag:
+* Merge request feedback geven
+* StatusEffect visuals
+* engels examen om ~11:00
+
+***
+
+**Wessel**
+
+Vandaag:
+* Fix voor stun geïmplementeerd
+* haptics feedback geïmplementeerd
+
+Niet gelukt:
+* Door issues met een macro in de WBP_MobileUI werkt de visuele feedback voor damage in de UI nog niet
+
+***
+
+**Dylan**
+
+vandaag:
+* quick time sequence geinplement voor de attack van de enemy.
+
+niet gelukt:
+* had nog een paar bugs met sizing waar precies de qte spawned
+
+## 13/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
+
+**Vash**
+
+Vandaag:
+* Mimi Animaties af
+* Orbit animaties 3/7 af gemaakt
+* Mimi animaties in unreal geimporteerd
+
+***
+
+**Olesia**
+
+Vandaag:
+* Orbit VFX ult af
+* Alle VFX van Orbit gestuurd aan dev
+* gesproken over VFX van enemie en bos met Jilenko
+* beginnen assets bouwen in Unreal
+
+***
+
+**Wies**
+
+Vandaag:
+* Verder gewerkt aan de poster design voor de Environment Props: billboard3 & pole.
+* De poster designs voor de Environment Props: billboard3 & pole zijn afgemaakt.
+* De Environment Props: CD's, Broken CD's, Billboard3 & Pole zijn in Unreal geïmplementeerd.
+* Begonnen aan een sketch maken voor de UI Intro art voor de Melee Character.
+
+Niet Gelukt:
+* Al mijn doelen voor vandaag zijn voltooid.
+
+<img height="500" alt="image" src="https://github.com/user-attachments/assets/338c7fe5-6946-4827-9ce5-6442fd939c64" />
+<img height="500" alt="image" src="https://github.com/user-attachments/assets/60e5299a-3f52-4211-beb2-2d2d89ef1319" />
+<img height="500" alt="image" src="https://github.com/user-attachments/assets/dcbd201a-5f45-454a-a960-eed38c01769b" />
+<img height="500" alt="image" src="https://github.com/user-attachments/assets/b8e08557-c3dc-4ef0-b482-a3c36da31d20" />
+
+***
+
+**Isaac**
+
+Vandaag:
+* Merge request feedback geven
+* StatusEffect visuals afmaken
+* target-dead-players
+
+Niet Gelukt:
+* Technical-Design health comp updaten
+
+***
+
+**Dylan**
+
+Vandaag 
+* qte afgemaakt aleen nog hit animation veranders als je blocked of parried
+
+***
+
+**Wessel**
+
+Vandaag:
+* MR Feedback verwerkt
+* Bug gefixed waar een speler meerdere entities kon inspawnen
+* Action VFX system opgezet
+
+
+## 22/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
+
+**Olesia**
+
+Vandaag:
+* geholpen met documetatie
+* Eigen documentatie aan gewerkt
+* voorbereiden voor rekenen herkansing
+
+***
+
+**Vash**
+
+Vandaag:
+* Animaties geimporteerd met hulp van wessel
+* SFX van Jilenko aangepassed, speciefiek die van Orbit
+* Main theme aan gewerkt
+
+***
+
+**Wies**
+
+Vandaag:
+* De UI Intro art van Melee character afgemaakt en gedeeld met Olesia.
+* Taken verdeelt over plan van aanpak bij de Documentatie Formulier
+* Verder gewerkt aan mijn individuele documentatie.
+
+Niet gelukt:
+* Al mijn doelen voor vandaag zijn voltooid.
+
+***
+
+**Dylan**
+
+Vandaag: 
+* Code cleanup voor quick time event sequence
+* Develop in branch merge veel conflixt en dat gefixed
+* new anim notify gemaakt om parry the performen want hij pakt nu de data van de vorige action in plaats van zijn eigen action(parry).
+
+niet gelukt:
+* Merge request er van maken
+
+***
+
+**Isaac**
+Vandaag:
+* Merge request feedback geven
+* ui updaten
+* Technical-Design updaten
+* new status effects
+
+***
+
+**Wessel**
+
+Vandaag: 
+* Bug fixen in de VFXSystem die ervoor zorgt dat hij de socket op de skeleton niet kan vinden
+* Nieuwe animaties van Mimi en Orbit implementeren
+* VFX system updaten met de nieuwe MImi en Orbit animaties
+* Boss enemy textures en behavior implementeren
+
+## 20/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
+
+**Vash**
+
+Vandaag:
+* Shaders aangepast om laten werken maar uiteindelijk gekozen om niet door te gaan met de shaders sinds het te veel bugs heeft
+* Extra lighting in de scene toegevoeged
+* Eigen Documentatie
+
+***
+
+**Olesia**
+
+Vandaag:
+* gepraat over de lens flare  of het weg moet
+* documentatie
+* rekenen examen
+
+***
+
+**Wies**
+
+Vandaag:
+* Verder gewerkt aan mijn individuele documentatie.
+
+Niet Gelukt:
+* Al mijn doelen voor vandaag zijn voltooid.
+
+***
+
+**Wessel**
+
+Vandaag:
+* props, nieuwe camera angle en nieuwe lighting gemerged
+* 6_boss-enemy gemerged
+* vfx voor nieuwe animaties op orbit, basicEnemy en Boss enemy geïmplementeerd
+* CustomPostProcess plugin verwijderd
+* boss en basic enemy spawn locations veranderd
+
+Niet gelukt:
+* SFX
+
+***
+
+**Isaac**
+
+Vandaag:
+* Merge request feedback geven
+* info ui updaten
+* ability-selection ui updaten
+
+
+## 21/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
+
+**Vash**
+
+Vandaag:
+* Aan Documentatie gewerkt
+* Muziek doorgegeven aan Wessel
+
+***
+
+**Wies**
+
+Vandaag:
+* Verder gewerkt aan mijn individuele documentatie.
+* Artsheets gemaakt
+
+Niet Gelukt:
+* Al mijn doelen voor vandaag zijn voltooid.
+
+***
+
+**Olesia**
+
+Vandaag:
+* examen Nederlands
+* playtest
+* documentatie
+
+***
+
+**Isaac**
+Vandaag:
+* Merge request feedback geven
+* Technical-Design updaten
+* play test
+
+***
+
+**Jilenko**
+
+Vandaag:
+* Documentatie
+* Presentatie maken
+
+***
+
+**Wessel**
+
+
+
+## 22/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)
+
+## 22/05/2026 [↑](https://github.com/Wes34840/Exams_Group1/wiki/Archive-StandDown)

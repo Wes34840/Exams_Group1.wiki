@@ -1,48 +1,5 @@
 The technical design is the description of how a feature is made, such as the systems, logic, dependencies and required components behind it, so it is clear how it is going to be implemented.
 
-# SkillCheck Widget
-For the skill check, we wanted to have a system where we can easily edit the visuals. The system for creating the material works like this:<br>
-1. Create the bar donut and take out a slice.
-2. Add the small donut in the middle of the bar.
-3. Create another small donut and take out a slice.
-4. Take a slice from the newly created donut and subtract it from the total.
-
-<img height="250" src="https://github.com/user-attachments/assets/ff8c642d-508e-42d2-9bf1-24f0efa3c63a" />
-<img width="30" height="200" alt="Transparent" src="https://github.com/user-attachments/assets/7a8f7989-f488-4e30-9868-23de510dbe7a" />
-<img height="250" src="https://github.com/user-attachments/assets/45a2b8e9-af37-445e-89e2-40b94537b186" />
-
-We also wanted to be able to quickly change the difficulty of the skill check, so we added sliders and a test button in the editor to test the values. The arrow rotation works by using Unreal’s transform settings, setting the pivot and position so that the rotation happens on the left side of the images instead of the middle. When we want to start rotating, we start a timer on a loop that adds to the angle of the image to simulate rotation. When the arrow stops, we have a simple event dispatcher that sends out the result.
-
-<img width="450" src="https://github.com/user-attachments/assets/8e641a67-8086-461a-af09-7116d7a6b088" /><br>
-
-<img width="450" src="https://github.com/user-attachments/assets/eae22717-48e5-48dc-b8ef-94fa53a54bbb" />
-
-# Quick Time Event sequencer
-
-The Quick Time Event sequence uses the Skill Check widget. In each enemy attack, you can configure how the sequence spawns the skill checks. You can add one or multiple skill checks to a single attack when the sequence is complete you will can fail, Normal completion and perfect completion.
-
-Each skill check you can change these variables:
-
-|Variable name| info|
-|-|-|
-|SpawnTime| When the Skill check spawns inside the sequence|
-|LocationX| Location of the Height in the screen 0 is top of screen|
-|LocationY| Location of the Widht in the screen 0 is left of screen|
-|BarStartLocation| the start where the bar begins|
-|BarSize| size of the bar 1 is full circle|
-|NormalBarSize| the normal erea of the bar if 0.8, 0.2 is the perfect erea|
-|TotalSize| size of the skill check|
-|ArrowStartAngle| start of the angle|
-|ArrowFailRotation| how far the arrow can move if its 360 it stops after 1 full circle|
-|ArrowSpeed| speed of the arrow|
-
-<img height="250" alt="image" src="https://github.com/user-attachments/assets/18270cf1-e631-406c-b33f-37287675aebd" />
-
-Below is an example of a sequence containing three different skill checks.
-
-<img height="350" alt="ezgif com-video-to-gif-converter (2)" src="https://github.com/user-attachments/assets/a3568edb-6456-4d6f-a50f-91f95282746b" />
-
-
 # Comp_FlipbookVFX
 
 We wanted to add visual flair to the animations, but with the built in Niagara system you can't specify where the particles should lerp to, so we created a PlayVFX notify that communicates with a VFX component. We also wanted to use 2D particles to achieve the style of the game.
@@ -54,6 +11,8 @@ The Comp_FlipbookVFX works with object culling, so first we check if we already 
 <img width="800" src="https://github.com/user-attachments/assets/579647e6-74fb-456c-a04c-943d5e117e31" />
 
 After we spawn them, we use our custom timeline to move and scale them to the end.
+
+[Code](https://github.com/Wes34840/Exams_Group1/wiki/Codebase#comp_flipbookvfx)
 
 # Status Effects
 
@@ -78,7 +37,7 @@ When creating a status effect, we added these options to create more interesting
 <img height="300" src="https://github.com/user-attachments/assets/93b777c7-e507-4587-938b-8ee07acf790d" />
 <img height="300" src="https://github.com/user-attachments/assets/7f10ee43-81d0-4239-a275-1b94d97c5960" />
 
-
+[Code](https://github.com/Wes34840/Exams_Group1/wiki/Codebase#comp_statuseffects)
 
 # Server hosting
 
@@ -103,6 +62,8 @@ This allowed us to more easily playtest the game on actual phones instead of eit
 8. Once joined, the device is treated as a client.
 9. If an error occurs (network issues or map loading failure), the session is destroyed.
 
+[Code](https://github.com/Wes34840/Exams_Group1/wiki/Codebase#eventgraph-15)
+
 # EntitySpawning
 
 We wanted a way to easily edit the spawn transforms of the camera, enemies, and players. That’s why we have two arrays inside the GameManager that allow us to change the position, rotation, and size.
@@ -118,6 +79,7 @@ For the camera, we use the first index of the player array.
 <img width="30" height="250" alt="Transparent" src="https://github.com/user-attachments/assets/7a8f7989-f488-4e30-9868-23de510dbe7a" />
 <img height="300" src="https://github.com/user-attachments/assets/3422a096-71c3-432b-851a-cdd7c8150907" />
 
+[Code](https://github.com/Wes34840/Exams_Group1/wiki/Codebase#debugtransforms)
 
 # GameLoop
 
@@ -144,6 +106,7 @@ enemy_done -->|yes| check_end{All players or enemies defeated?}
 
 check_end -->|no| playerturn
 check_end -->|yes| end_game((End Game))
+
 ```
 
 ### Lobby
@@ -204,6 +167,8 @@ B -->|EnemyAction| E[Update Target List]
 - EnemyAction:
 	- Removes the player's character from the available targets for the enemies to perform their attacks on.
 
+[Code](https://github.com/Wes34840/Exams_Group1/wiki/Codebase#eventgraph_gameplayloop)
+
 # Health Component
 The health system is a simple component that is implemented on BP_BaseEntity.
 It has functions to set, get, and change the CurrentHealth and MaxHealth variables.
@@ -227,6 +192,7 @@ To display the health, we used the [Entity Display](https://github.com/Wes34840/
 
 It also has a damage resistance variable that is taken into account when the ApplyHealthChange function is called and the Amount parameter is a negative integer.
 
+[Code](https://github.com/Wes34840/Exams_Group1/wiki/Codebase#comp_entityhealth)
 
 # Entity Display
 
@@ -293,6 +259,8 @@ class WBP_BossHealthBar {
 }
 ```
 
+[Code](https://github.com/Wes34840/Exams_Group1/wiki/Codebase#wbp_entityhealthbar)
+
 # Mana Component
 The mana system is a simple component that is implemented on BP_BaseEntity. It has been bound to the GameManager, checking the GameState enum. If the GameState changes to PlayerTurn, the RegenMana function gets triggered.
 
@@ -310,6 +278,8 @@ To display the Mana, we used the [Entity Display](https://github.com/Wes34840/Ex
 * GetCurrentMana
 
 We have the mana stored server-side, and the client caches the current mana at the beginning of a new round to update the player UI and perform fast checks to see if there is enough mana to use a certain abilities. If not, the mana indicator turns off.
+
+[Code](https://github.com/Wes34840/Exams_Group1/wiki/Codebase#comp_mana)
 
 # Entities
 
@@ -369,3 +339,47 @@ class BP_Boss {
     Overrides attack AI
 }
 ```
+
+[Code](https://github.com/Wes34840/Exams_Group1/wiki/Codebase#bp_baseentity)
+
+# SkillCheck Widget
+For the skill check, we wanted to have a system where we can easily edit the visuals. The system for creating the material works like this:<br>
+1. Create the bar donut and take out a slice.
+2. Add the small donut in the middle of the bar.
+3. Create another small donut and take out a slice.
+4. Take a slice from the newly created donut and subtract it from the total.
+
+<img height="250" src="https://github.com/user-attachments/assets/ff8c642d-508e-42d2-9bf1-24f0efa3c63a" />
+<img width="30" height="200" alt="Transparent" src="https://github.com/user-attachments/assets/7a8f7989-f488-4e30-9868-23de510dbe7a" />
+<img height="250" src="https://github.com/user-attachments/assets/45a2b8e9-af37-445e-89e2-40b94537b186" />
+
+We also wanted to be able to quickly change the difficulty of the skill check, so we added sliders and a test button in the editor to test the values. The arrow rotation works by using Unreal’s transform settings, setting the pivot and position so that the rotation happens on the left side of the images instead of the middle. When we want to start rotating, we start a timer on a loop that adds to the angle of the image to simulate rotation. When the arrow stops, we have a simple event dispatcher that sends out the result.
+
+<img width="450" src="https://github.com/user-attachments/assets/8e641a67-8086-461a-af09-7116d7a6b088" /><br>
+
+<img width="450" src="https://github.com/user-attachments/assets/eae22717-48e5-48dc-b8ef-94fa53a54bbb" />
+
+# Quick Time Event sequencer
+
+The Quick Time Event sequence uses the Skill Check widget. In each enemy attack, you can configure how the sequence spawns the skill checks. You can add one or multiple skill checks to a single attack when the sequence is complete you will can fail, Normal completion and perfect completion.
+
+Each skill check you can change these variables:
+
+|Variable name| info|
+|-|-|
+|SpawnTime| When the Skill check spawns inside the sequence|
+|LocationX| Location of the Height in the screen 0 is top of screen|
+|LocationY| Location of the Widht in the screen 0 is left of screen|
+|BarStartLocation| the start where the bar begins|
+|BarSize| size of the bar 1 is full circle|
+|NormalBarSize| the normal erea of the bar if 0.8, 0.2 is the perfect erea|
+|TotalSize| size of the skill check|
+|ArrowStartAngle| start of the angle|
+|ArrowFailRotation| how far the arrow can move if its 360 it stops after 1 full circle|
+|ArrowSpeed| speed of the arrow|
+
+<img height="250" alt="image" src="https://github.com/user-attachments/assets/18270cf1-e631-406c-b33f-37287675aebd" />
+
+Below is an example of a sequence containing three different skill checks.
+
+<img height="350" alt="ezgif com-video-to-gif-converter (2)" src="https://github.com/user-attachments/assets/a3568edb-6456-4d6f-a50f-91f95282746b" />
